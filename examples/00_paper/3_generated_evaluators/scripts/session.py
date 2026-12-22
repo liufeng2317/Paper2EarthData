@@ -248,7 +248,7 @@ def prepare(label: str) -> Path:
     manifest = json.loads((DATA / "reference_manifest.json").read_text())[case]
     reads = json.loads((DATA / "reference_reads.json").read_text())[case]
     case_dir = Path(reads["case_dir"])
-    lines = [f"# Reference data\n\nEach file: its kind, what it is, and its structure.\n"]
+    lines = ["# Reference data\n\nEach file: its kind, what it is, and its structure.\n"]
     given, linked = [], []
     src_of = lambda r: GDB / r["path"][4:] if r["path"].startswith("gdb:") else case_dir / r["path"]
     names = [src_of(r).name for r in manifest["files"] if r["given"] and r["class"] != "E"]

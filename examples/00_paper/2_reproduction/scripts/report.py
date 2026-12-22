@@ -128,7 +128,7 @@ def text(rec: dict) -> str:
         lines.append(f"  Full metrics (whitelisted evaluator output): .evaluate/responses/{rec['request']}.json")
 
     r = L.get("regeneration") or {}
-    lines += ["", f"Layer 4 regeneration on changed input: "
+    lines += ["", "Layer 4 regeneration on changed input: "
                   + (_status(r.get("ok")) if r.get("run") else
                      f"not run in this call (runs once the level reaches {AUTHOR_LEVEL}, and from call {REGEN_FROM_CALL})")]
     if r.get("run"):

@@ -402,7 +402,6 @@ def schema(src: Path, rows: int = 5, lines: int = 20) -> dict:
     """The structure of one input file, to show what a workflow expects: a table's columns, types and first
     rows; a NetCDF file's dimensions, variables and attributes; a ZIP archive's members (with the structure of
     the first ones); otherwise the first lines of text."""
-    import io
     import zipfile
     name = src.name.lower()
     out: dict = {"file": src.name, "bytes": src.stat().st_size}

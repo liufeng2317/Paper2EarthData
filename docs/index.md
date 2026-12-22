@@ -11,7 +11,7 @@ pip install -e ".[data]"
 paper2earthdata check examples/01_paper2earthdata_case/product --input examples/01_paper2earthdata_case/input/data
 ```
 
-The check reruns the example product (daily snow water equivalent at Kühtai) from its input and reports its level (L3) in about a minute. [`examples/01_paper2earthdata_case/`](../examples/01_paper2earthdata_case/README.md) walks through every step, from the dataset paper and its data to the product.
+The check reruns the example product (daily snow water equivalent at Kühtai) from its input and reports its level (L3) in about ten seconds. [`examples/01_paper2earthdata_case/`](../examples/01_paper2earthdata_case/README.md) walks through every step, from the dataset paper and its data to the product.
 
 ## Commands
 

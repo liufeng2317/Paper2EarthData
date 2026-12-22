@@ -18,7 +18,7 @@ from pathlib import Path
 
 from ...common import isolation as ld
 
-from .config import CONTROL_FILES, DEV, RUNS
+from .config import CONTROL_FILES
 from .session import LAUNCH, run_dir
 
 STATE = LAUNCH / "lock_state.json"

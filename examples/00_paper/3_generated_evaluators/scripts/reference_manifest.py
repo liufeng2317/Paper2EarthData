@@ -18,7 +18,7 @@ import json
 from pathlib import Path
 
 from ...common.paths import get as location
-from .config import DATA, ROOT
+from .config import DATA
 
 GDB = location("earthdatabench")   # the EarthDataBench task packages (PAPER2EARTHDATA_EARTHDATABENCH)
 

@@ -9,7 +9,7 @@ pip install -e ".[data]"
 paper2earthdata check examples/01_paper2earthdata_case/product --input examples/01_paper2earthdata_case/input/data
 ```
 
-The example is a daily snow water equivalent product for the Kühtai station, built by a coding agent from the dataset paper and its data; [`examples/01_paper2earthdata_case/`](examples/01_paper2earthdata_case/README.md) walks through every step, from the paper to the product, with `run.sh`. The check validates its files, runs its workflow on the sample input, reruns it on the full input in a clean copy and compares the result with the delivered data. It takes about a minute and reports level L3; with `--fresh` it also rebuilds the product in a fresh conda environment (L4).
+The example is a daily snow water equivalent product for the Kühtai station, built by a coding agent from the dataset paper and its data; [`examples/01_paper2earthdata_case/`](examples/01_paper2earthdata_case/README.md) walks through every step, from the paper to the product, with `run.sh`. The check validates its files, runs its workflow on the sample input, reruns it on the full input in a clean copy and compares the result with the delivered data. It takes about ten seconds and reports level L3; with `--fresh` it also rebuilds the product in a fresh conda environment (L4).
 
 ## Build a product from an article
 
