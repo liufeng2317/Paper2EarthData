@@ -1,6 +1,6 @@
 # New dataset
 
-A new dataset built by reusing verified products and their method guides: a station snow drought index for the Canadian Prairies (Supplementary Note 3). The numbers of the paper are in `results.json` (tables in `results.md`), computed by `scripts/numbers.py` (run with `python -m examples.00_paper.common.final_numbers`).
+A new dataset built by reusing verified products and their method guides: a station snow drought index for the Canadian Prairies (Supplementary Note 3).
 
 ## Steps and data
 
@@ -29,4 +29,3 @@ Each step has three runs, labelled in the task texts and grades as follows; the 
 | `grade_swe.py` | Grades the runs of step 1 |
 | `grade_drought_index.py` | Grades the runs of steps 2 and 3 and builds the baselines |
 | `run_without_guides.sh` | Launches the three runs of step 3 |
-| `numbers.py` | Computes the numbers of the paper from `data/` |

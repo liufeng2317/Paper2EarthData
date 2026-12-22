@@ -13,14 +13,23 @@ import hashlib
 import json
 from pathlib import Path
 
-from ...common import parts, registry
+from ...common import registry
+from ...common.cases import CASES
 from ...common.evaluators import CASES as EVAL_CASES
 
 from .config import AUTHOR_LEVEL, ROOT, TESTS
 
-fn = parts.scripts("2_reproduction", "numbers")   # the final records of the contract, control and method-description runs
+REPRODUCTION = ROOT / "examples" / "00_paper" / "2_reproduction" / "data"
+REVISION_LOOP = REPRODUCTION / "revision_loop"
 
-REVISION_LOOP = ROOT / "examples" / "00_paper" / "2_reproduction" / "data" / "revision_loop"
+
+def _json(p):
+    return json.loads(p.read_text())
+
+
+def _runs() -> dict:
+    """The final records of every contract and control run."""
+    return {**_json(REPRODUCTION / "contract" / "runs.json"), **_json(REPRODUCTION / "control" / "runs.json")}
 PART3_GRADES = ROOT / "examples" / "00_paper" / "3_generated_evaluators" / "data" / "replacing_hand_written" / "grades.json"
 
 
@@ -51,9 +60,9 @@ def _contract_folders(d: Path) -> list[Path]:
 
 
 def products() -> list[dict]:
-    runs = fn.load_runs()
+    runs = _runs()
     rows = []
-    for c in fn.CASES:
+    for c in list(CASES):
         for k in (1, 2, 3):
             lb = f"rt2_{c}_{k}"
             rows.append({"label": lb, "case": c, "group": "contract", "score": runs[lb]["score"],
@@ -61,10 +70,10 @@ def products() -> list[dict]:
             lb = f"rt1_{c}_{k}"
             rows.append({"label": lb, "case": c, "group": "no_specification", "score": runs[lb]["score"],
                          "folders": [registry.run_dir(lb) / "graded" / "products"]})
-    for lb, r in fn.j(fn.LOOP / "method_descriptions.json").items():
+    for lb, r in _json(REVISION_LOOP / "method_descriptions.json").items():
         rows.append({"label": lb, "case": r["case"], "group": "curated", "score": r["score"],
                      "folders": _contract_folders(registry.run_dir(lb) / "graded")})
-    grades = {**fn.j(fn.LOOP / "sessions.json"), **{k: v for k, v in fn.j(PART3_GRADES).items() if k.startswith("lp_")}}
+    grades = {**_json(REVISION_LOOP / "sessions.json"), **{k: v for k, v in _json(PART3_GRADES).items() if k.startswith("lp_")}}
     for lb, g in grades.items():
         for k, level in enumerate(g["levels"], 1):
             snap = REVISION_LOOP / "runs" / lb / "snapshots" / str(k)
@@ -88,7 +97,7 @@ def main() -> dict:
         out.append(r)
     distinct = [r for r in out if not r["duplicate_of"] and r["files"]]
     per_case = {}
-    for c in fn.CASES:
+    for c in list(CASES):
         rs = [r for r in distinct if r["case"] == c]
         per_case[c] = {"distinct": len(rs), "author_level": sum((r["score"] or 0) >= AUTHOR_LEVEL for r in rs if r["score"] is not None),
                        "below": sum(r["score"] < AUTHOR_LEVEL for r in rs if r["score"] is not None),

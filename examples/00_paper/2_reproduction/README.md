@@ -1,6 +1,6 @@
 # Reproduction and revision
 
-The reproduction of the 15 datasets (Supplementary Note 2). The numbers of the paper are in `results.json` (tables in `results.md`), computed from the data below by `scripts/numbers.py` (run with `python -m examples.00_paper.common.final_numbers`); `scripts/` also holds the revision loop (sessions, evaluation service, isolation); `data/pass_rate_intervals.json` holds the 95% intervals of the share of runs passing each test, by condition. `data/article_calibration.json` counts the corrections made to the 15 articles before the experiments (text conversion, figures transcribed, method errors).
+The reproduction of the 15 datasets (Supplementary Note 2). `scripts/` holds the revision loop (sessions, evaluation service, isolation); `data/pass_rate_intervals.json` holds the 95% intervals of the share of runs passing each test, by condition. `data/article_calibration.json` counts the corrections made to the 15 articles before the experiments (text conversion, figures transcribed, method errors).
 
 Runs are labelled `rt2_<case>_<k>` (with the product contract) and `rt1_<case>_<k>` (control), k = 1 to 3; the released products are in the data archive.
 

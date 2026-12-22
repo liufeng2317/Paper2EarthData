@@ -115,11 +115,6 @@ footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
 </tbody>
 </table></div>
 <p>Each folder holds its data (task texts, grades, tests, measurements) in <code>data/</code> (<a href="../../examples/00_paper/README.md"><code>examples/00_paper/README.md</code></a>).</p>
-<h2 id="numbers">Numbers</h2>
-<p>Each folder with results holds <code>results.json</code> and <code>results.md</code>, recomputed from the grade files:</p>
-<pre><code class="language-bash">PYTHONPATH=. python -m examples.00_paper.common.final_numbers           # write
-PYTHONPATH=. python -m examples.00_paper.common.final_numbers --check   # compare
-</code></pre>
 <p>The 95% intervals of the share of runs passing each test are in <code>examples/00_paper/2_reproduction/data/pass_rate_intervals.json</code>.</p>
 <h2 id="data">Data</h2>
 <p>The inputs of the tasks, the evaluation references and the released products are in the data archive of the paper. Unpack it into <code>data/</code> (or set <code>PAPER2EARTHDATA_DATA_ARCHIVE_DIR</code>). The experiments take the general settings from <code>config.yaml</code> (the agent and its model, the reviewing agent, the conda environments); each dataset's own settings (its conda environments and where its article and inputs are in the archive) are in <code>examples/00_paper/cases/&lt;key&gt;/case.yaml</code>. The full texts of the corpus survey are not distributed.</p>

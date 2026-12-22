@@ -1,6 +1,6 @@
 # Survey of dataset papers
 
-The survey of the dataset papers of ESSD (2,119) and Scientific Data (2,100) behind the Introduction and Supplementary Note 1. The numbers of the paper are in `results.json` (tables in `results.md`), computed from the data below by `scripts/numbers.py` (run with `python -m examples.00_paper.common.final_numbers`).
+The survey of the dataset papers of ESSD (2,119) and Scientific Data (2,100) behind the Introduction and Supplementary Note 1.
 
 | File in `data/` | Content |
 | --- | --- |

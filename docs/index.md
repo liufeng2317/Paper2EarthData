@@ -34,7 +34,7 @@ The contract is described in [`paper2earthdata/contract/README.md`](../paper2ear
 | Path | Content |
 | --- | --- |
 | `paper2earthdata/` | The library and the command: the product contract given to an agent (`contract/`), the checks and release gate (`check/`), the evaluation and the evaluation loop (`evaluation/`), the use of products (`products/`), the MCP server (`server/`) and the method-guide generator (`guides/`) |
-| `examples/00_paper/` | Experiment code and the recomputed numbers of the paper ([Reproducing the paper](reproduce.md)) |
+| `examples/00_paper/` | The experiments of the paper: their data and code ([Reproducing the paper](reproduce.md)) |
 | `examples/00_paper/cases/` | The 18 datasets of the paper: settings, task text, hand-written and generated evaluators, method guide ([Datasets](cases.md)) |
 | `examples/01_paper2earthdata_case/` | One dataset step by step: the paper and data given to the agent (`input/`), the evaluator kept from it (`evaluation/`), the commands (`run.sh`) and a product built from them (`product/`) |
 | `examples/02_evaluator_generation/` | An evaluator for the same dataset step by step: what the writing agent is given (`input/`: the paper, the task, the data and the reference data), the evaluator written, reviewed and checked with the review's findings and the checklist (`output/`) and the commands (`run.sh`) |

@@ -13,15 +13,6 @@
 
 Each folder holds its data (task texts, grades, tests, measurements) in `data/` ([`examples/00_paper/README.md`](../examples/00_paper/README.md)).
 
-## Numbers
-
-Each folder with results holds `results.json` and `results.md`, recomputed from the grade files:
-
-```bash
-PYTHONPATH=. python -m examples.00_paper.common.final_numbers           # write
-PYTHONPATH=. python -m examples.00_paper.common.final_numbers --check   # compare
-```
-
 The 95% intervals of the share of runs passing each test are in `examples/00_paper/2_reproduction/data/pass_rate_intervals.json`.
 
 ## Data

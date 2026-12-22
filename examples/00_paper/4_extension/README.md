@@ -1,6 +1,6 @@
 # Extension
 
-Datasets extended to new data through their verified product over MCP (`a2_`, `a3_` runs) or from scratch from the data files (`c2_`, `c3_` runs), three runs each, for oxygen QC, GC-Net, NH-SWE and LUCAS (Supplementary Note 3). The numbers of the paper are in `results.json` (tables in `results.md`), computed by `scripts/numbers.py` (run with `python -m examples.00_paper.common.final_numbers`); the new data are prepared and the runs graded with the other scripts in `scripts/`.
+Datasets extended to new data through their verified product over MCP (`a2_`, `a3_` runs) or from scratch from the data files (`c2_`, `c3_` runs), three runs each, for oxygen QC, GC-Net, NH-SWE and LUCAS (Supplementary Note 3). The new data are prepared and the runs graded with the scripts in `scripts/`.
 
 | Folder | Content |
 | --- | --- |
