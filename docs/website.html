@@ -123,6 +123,15 @@ section { padding-block: clamp(3rem, 6vw, 4.5rem); }
   .pipeline li::after { top: 1.9rem; bottom: 0; left: 0.95rem; right: auto; border-top: 0; border-left: 1.5px dashed var(--line); }
 }
 
+/* findings */
+.findings { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 0 2rem; }
+.findings li { border-top: 1px solid var(--line); padding: 1.1rem 0 1.5rem; display: grid; gap: 0.5rem; align-content: start; }
+.findings .part { font: 500 0.72rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); }
+.findings .stat { font: 800 1.6rem/1.05 var(--display); letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.findings h3 { font-size: 1.02rem; line-height: 1.3; }
+.findings p { font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+.findings a { font: 400 0.8rem/1.3 var(--mono); }
+
 /* strata and score */
 .two-col { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(2rem, 5vw, 4rem); align-items: start; }
 @media (max-width: 56rem) { .two-col { grid-template-columns: minmax(0, 1fr); } }
@@ -343,48 +352,17 @@ footer .wrap { display: flex; gap: 1rem; justify-content: space-between; flex-wr
   <section style="padding-top:0">
     <div class="wrap">
       <div class="section-head">
-        <span class="eyebrow">Commands</span>
-        <h2>One command for each step</h2>
+        <span class="eyebrow">Results</span>
+        <h2>What the paper found</h2>
+        <p>Each finding has its folder in <code>examples/00_paper/</code>, with its data and the code that produced them.</p>
       </div>
-      <div class="table">
-        <table>
-          <thead><tr><th>Command</th><th>What it does</th></tr></thead>
-          <tbody>
-            <tr><td><code>init DIR --article FILE --input DIR</code></td><td>Prepares a working folder for a coding agent: the article, the inputs, the contract and the task (<code>AGENTS.md</code>); <code>--evaluate</code> adds the evaluation loop (<code>./evaluate</code>)</td></tr>
-            <tr><td><code>agent DIR</code></td><td>Runs the coding agent of <code>config.yaml</code> (Codex or Claude Code, signed in by subscription or API key) in such a folder until it is done, in a sandbox that sees only the folder; <code>--review</code> runs the agent that reviews a generated evaluator</td></tr>
-            <tr><td><code>check PRODUCT --input DIR</code></td><td>Assigns the product its level (L0–L4) without writing anything; <code>--fresh</code> adds the rebuild in a fresh conda environment (L4)</td></tr>
-            <tr><td><code>release PRODUCT --input DIR --name NAME</code></td><td>Runs the same checks and writes <code>manifest.json</code></td></tr>
-            <tr><td><code>evaluate PRODUCT --evaluator DIR</code></td><td>Scores the product's data with an evaluator of the dataset (author level 0.6) and reruns the workflow on its changed inputs</td></tr>
-            <tr><td><code>evaluation-service DIR --evaluator DIR</code></td><td>Answers an agent's <code>./evaluate</code> requests: checks, scores and reports, up to <code>evaluation.max_calls</code> times</td></tr>
-            <tr><td><code>evaluator init | review | test</code></td><td>Prepares the folders of an agent that writes an evaluator and of a second agent that reviews it; runs the tests C1–C5</td></tr>
-            <tr><td><code>run PRODUCT --input DIR --output DIR</code></td><td>Reruns the workflow on new input of the same kind</td></tr>
-            <tr><td><code>serve DIR</code></td><td>Serves the products in <code>DIR</code> over MCP (<code>pip install -e ".[server]"</code>)</td></tr>
-            <tr><td><code>guide PRODUCT --out DIR</code></td><td>Compiles the product into a method guide</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="caption">Every command starts with <code>paper2earthdata</code>. The product contract is described in <a href="https://github.com/liufeng2317/Paper2EarthData/blob/main/paper2earthdata/contract/README.md"><code>paper2earthdata/contract/README.md</code></a>.</p>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">Repository</span>
-        <h2>What is where</h2>
-      </div>
-      <div class="table">
-        <table>
-          <thead><tr><th>Path</th><th>Content</th></tr></thead>
-          <tbody>
-            <tr><td><code>paper2earthdata/</code></td><td>The library and the command: the product contract (<code>contract/</code>), the checks and release gate (<code>check/</code>), the evaluation and its loop (<code>evaluation/</code>), the use of products (<code>products/</code>), the MCP server (<code>server/</code>), the method-guide generator (<code>guides/</code>) and the launch of the coding agent in its sandbox (<code>agent.py</code>, <code>landlock.py</code>)</td></tr>
-            <tr><td><code>examples/00_paper/</code></td><td>The experiments of the paper with their data and code (<a href="#reproduce">Reproducing the paper</a>); the 18 datasets in <code>cases/</code> (<a href="#datasets">Datasets</a>)</td></tr>
-            <tr><td><code>examples/01_paper2earthdata_case/</code></td><td>One dataset step by step: the paper and data given to the agent, the evaluator kept from it, the commands (<code>run.sh</code>; <code>--build</code>: the agent builds a new product) and a product built from them</td></tr>
-            <tr><td><code>examples/02_evaluator_generation/</code></td><td>An evaluator for the same dataset step by step: what the writing agent is given, and the evaluator written, reviewed and checked (<code>run.sh --build</code>: two agents write and review a new one)</td></tr>
-            <tr><td><code>config.yaml</code>, <code>.env.example</code></td><td>General settings, read by the command and the examples: the agents, how they sign in and whether they run in the sandbox; API keys go in <code>.env</code></td></tr>
-          </tbody>
-        </table>
-      </div>
+      <ol class="findings">
+        <li><span class="part">Reproduction</span><span class="stat">44 vs 22 of 45</span><h3>Reproducing a dataset does not make its workflow reusable</h3><p>Asked only for reusable code, the agent matched the published data about as often, but its workflows regenerated consistent data from changed inputs in 22 of 45 runs, against 44 of 45 under the product contract.</p><a href="https://github.com/liufeng2317/Paper2EarthData/tree/main/examples/00_paper/2_reproduction">2_reproduction/</a></li>
+        <li><span class="part">Revision</span><span class="stat">45 of 45</span><h3>Evaluation feedback resolves reconstruction failures</h3><p>38 of 45 contract runs reached author level on the first attempt; after revision from the evaluation reports, all 45 met the fidelity and reproducibility criteria.</p><a href="https://github.com/liufeng2317/Paper2EarthData/tree/main/examples/00_paper/2_reproduction/data/revision_loop">2_reproduction/data/revision_loop/</a></li>
+        <li><span class="part">Evaluators</span><span class="stat">3 more datasets</span><h3>Agent-generated evaluators reduce manual development</h3><p>Evaluators written by the agent, reviewed by a second model and checked by domain experts extended the framework to three datasets without hand-written ones.</p><a href="https://github.com/liufeng2317/Paper2EarthData/tree/main/examples/00_paper/3_generated_evaluators">3_generated_evaluators/</a></li>
+        <li><span class="part">Extension</span><span class="stat">4 products</span><h3>Verified workflows support consistent dataset extension</h3><p>Called through MCP, four verified products extended their datasets consistently in time and space, whereas workflows rebuilt from the papers diverged.</p><a href="https://github.com/liufeng2317/Paper2EarthData/tree/main/examples/00_paper/4_extension">4_extension/</a></li>
+        <li><span class="part">New dataset</span><span class="stat">0.76 vs 0.71</span><h3>Reusing verified methods to build a new dataset</h3><p>With method guides distilled from verified workflows, the agent built a station snow drought index for the Canadian Prairies that matched independent snow surveys better than one built without them (median Spearman correlation).</p><a href="https://github.com/liufeng2317/Paper2EarthData/tree/main/examples/00_paper/5_new_dataset">5_new_dataset/</a></li>
+      </ol>
     </div>
   </section>
 </div>
