@@ -2,11 +2,13 @@
 
     python docs/build_html.py            # needs the python-markdown package (pip install markdown)
     python docs/build_html.py --check    # build, then only check the links
+    python docs/build_html.py --out _site --repo-url https://github.com/<owner>/<repo>/blob/main   # the website
 
 One shared template: a left navigation with every page, the page title from its first heading, light and dark mode
 (prefers-color-scheme), no external resources. Links between pages (x.md, x.md#anchor) become x.html; other relative
-links (repository files and folders) are rewritten relative to docs/html/. After the build every internal link and
-anchor is checked; the script exits 1 if one does not resolve.
+links (repository files and folders) are rewritten relative to docs/html/, or, with --repo-url, to the repository
+on GitHub, so that the pages can be published on their own (GitHub Pages, .github/workflows/pages.yml). After the
+build every internal link and anchor is checked; the script exits 1 if one does not resolve.
 """
 from __future__ import annotations
 
@@ -128,18 +130,24 @@ def title_of(text: str, fallback: str) -> str:
 HREF = re.compile(r'(href|src)="([^"]*)"')
 
 
-def rewrite_link(url: str, page_names: set[str]) -> str:
-    """A link of a docs page, as it must read from docs/html/."""
+def rewrite_link(url: str, page_names: set[str], repo_url: str | None = None) -> str:
+    """A link of a docs page, as it must read from the output folder: from docs/html/, or with ``repo_url`` as a link
+    to the repository file on GitHub (which shows a folder as well)."""
     if not url or url.startswith(("#", "http://", "https://", "mailto:", "//")):
         return url
     path, sep, frag = url.partition("#")
     if "/" not in path and path.endswith(".md") and path[:-3] in page_names:
         return f"{path[:-3]}.html{sep}{frag}"
+    if repo_url:
+        target = (DOCS / unquote(path)).resolve()
+        if not target.exists():
+            raise SystemExit(f"docs link to a missing file: {url}")
+        return f"{repo_url.rstrip('/')}/{target.relative_to(DOCS.parent).as_posix()}{sep}{frag}"
     return f"../{path}{sep}{frag}"
 
 
-def build() -> list[Path]:
-    OUT.mkdir(exist_ok=True)
+def build(out_dir: Path = OUT, repo_url: str | None = None) -> list[Path]:
+    out_dir.mkdir(parents=True, exist_ok=True)
     srcs = pages()
     names = {p.stem for p in srcs}
     titles = {p.stem: title_of(p.read_text(encoding="utf-8"), p.stem) for p in srcs}
@@ -148,16 +156,16 @@ def build() -> list[Path]:
         text = src.read_text(encoding="utf-8")
         md = markdown.Markdown(extensions=["tables", "fenced_code", "toc", "sane_lists"])
         body = md.convert(text)
-        body = HREF.sub(lambda m: f'{m.group(1)}="{rewrite_link(html.unescape(m.group(2)), names)}"', body)
+        body = HREF.sub(lambda m: f'{m.group(1)}="{rewrite_link(html.unescape(m.group(2)), names, repo_url)}"', body)
         body = body.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
         current = ' class="current" aria-current="page"'
         nav = "\n".join(f'<li><a href="{n}.html"{current if n == src.stem else ""}>{html.escape(titles[n])}</a></li>'
                         for n in (p.stem for p in srcs))
-        out = OUT / f"{src.stem}.html"
+        out = out_dir / f"{src.stem}.html"
         out.write_text(TEMPLATE.format(title=html.escape(titles[src.stem]), css=CSS, nav=nav, body=body,
                                        source=src.name), encoding="utf-8")
         written.append(out)
-    for stale in OUT.glob("*.html"):
+    for stale in out_dir.glob("*.html"):
         if stale.stem not in names:
             stale.unlink()
     return written
@@ -203,11 +211,13 @@ def check(files: list[Path]) -> list[str]:
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--check", action="store_true", help="only report the link check")
+    ap.add_argument("--out", type=Path, default=OUT, help="output folder (default: docs/html)")
+    ap.add_argument("--repo-url", help="link repository files to this GitHub URL (…/blob/<branch>) instead of relative paths")
     a = ap.parse_args()
-    files = build()
+    files = build(a.out.resolve(), a.repo_url)
     if not a.check:
         for f in files:
-            print("wrote", f.relative_to(DOCS.parent))
+            print("wrote", f)
     problems = check(files)
     for p in problems:
         print("BROKEN", p)
