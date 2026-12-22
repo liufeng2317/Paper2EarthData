@@ -6,9 +6,25 @@ build-backend = "setuptools.build_meta"
 name = "paper2earthdata"
 version = "0.1.0"
 description = "Executable data products: Earth-science datasets as rerunnable, regenerable, callable products"
+readme = "README.md"
 requires-python = ">=3.9"
 license = {text = "MIT"}
+authors = [
+    {name = "Feng Liu"},
+    {name = "S. Mostafa Mousavi"},
+    {name = "Kaiyi Xu"},
+    {name = "Haobo Li"},
+    {name = "Hao Chen"},
+    {name = "Fenghua Ling"},
+    {name = "Lei Bai"},
+]
 dependencies = ["jsonschema", "PyYAML"]
+
+[project.urls]
+Homepage = "https://github.com/liufeng2317/Paper2EarthData"
+Documentation = "https://github.com/liufeng2317/Paper2EarthData/blob/main/docs/index.md"
+Repository = "https://github.com/liufeng2317/Paper2EarthData"
+Issues = "https://github.com/liufeng2317/Paper2EarthData/issues"
 
 [project.scripts]
 paper2earthdata = "paper2earthdata.cli:main"
