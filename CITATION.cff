@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use Paper2EarthData, please cite it as below."
+title: "Paper2EarthData: AI agents turn Earth science dataset papers into executable data products"
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/liufeng2317/Paper2EarthData"
+url: "https://liufeng2317.github.io/Paper2EarthData/"
+abstract: >-
+  Paper2EarthData turns a published Earth-science dataset into an executable data product: the data together with
+  the workflow that produces them, its software environment and its validation records, so that anyone (or any
+  agent) can rerun the dataset, check it and apply it to new data. A general coding agent builds the product from
+  the dataset article and its input data; Paper2EarthData gives the agent the product contract, checks the result,
+  scores it with an evaluator of the dataset and serves verified products over the Model Context Protocol. The
+  repository holds the library, the experiments of the paper with its 18 datasets, and worked examples.
+keywords:
+  - Earth science
+  - datasets
+  - reproducibility
+  - AI agents
+  - executable data products
+  - workflows
+authors:
+  - given-names: Feng
+    family-names: Liu
+    affiliation: "Harvard University; Shanghai Artificial Intelligence Laboratory"
+  - given-names: S. Mostafa
+    family-names: Mousavi
+    affiliation: "Harvard University"
+  - given-names: Kaiyi
+    family-names: Xu
+    affiliation: "Shanghai Artificial Intelligence Laboratory"
+  - given-names: Haobo
+    family-names: Li
+    affiliation: "Shanghai Artificial Intelligence Laboratory"
+  - given-names: Hao
+    family-names: Chen
+    affiliation: "Shanghai Artificial Intelligence Laboratory"
+  - given-names: Fenghua
+    family-names: Ling
+    affiliation: "Shanghai Artificial Intelligence Laboratory"
+  - given-names: Lei
+    family-names: Bai
+    affiliation: "Shanghai Artificial Intelligence Laboratory"
