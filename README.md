@@ -1,14 +1,16 @@
-<div align="center">
+<h1 align="center">Paper2EarthData</h1>
 
-# Paper2EarthData
+<p align="center"><b>AI agents turn Earth science dataset papers into executable data products</b></p>
 
-**AI agents turn Earth science dataset papers into executable data products**
+<p align="center">
+  <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-%E2%89%A53.9-blue" alt="Python"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+  <a href="docs/index.md"><img src="https://img.shields.io/badge/docs-Markdown%20%7C%20HTML-informational" alt="Docs"></a>
+</p>
 
-[![Python](https://img.shields.io/badge/python-%E2%89%A53.9-blue)](pyproject.toml) [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE) [![Docs](https://img.shields.io/badge/docs-Markdown%20%7C%20HTML-informational)](docs/index.md)
-
-[Overview](#overview) · [Installation](#installation) · [Quick start](#quick-start) · [Usage](#usage) · [Reproducing the paper](#reproducing-the-paper)
-
-</div>
+<p align="center">
+  <a href="#overview">Overview</a> · <a href="#installation">Installation</a> · <a href="#quick-start">Quick start</a> · <a href="#usage">Usage</a> · <a href="#reproducing-the-paper">Reproducing the paper</a>
+</p>
 
 <p align="center">
   <img src="docs/assets/fig1.png" width="100%" alt="Paper2EarthData: a general AI agent builds an executable data product from a dataset article and its raw inputs, checked by a release gate, a regeneration test and a scientific evaluator">
