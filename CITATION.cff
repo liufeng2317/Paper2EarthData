@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you use Paper2EarthData, please cite it as below."
+message: "If you use Paper2EarthData, please cite it with its DOI."
 title: "Paper2EarthData: AI agents turn Earth science dataset papers into executable data products"
 type: software
 version: 0.1.0
+doi: 10.5281/zenodo.25546066
 license: MIT
 repository-code: "https://github.com/liufeng2317/Paper2EarthData"
 url: "https://liufeng2317.github.io/Paper2EarthData/"

@@ -6,6 +6,7 @@
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-%E2%89%A53.9-blue" alt="Python"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
   <a href="https://liufeng2317.github.io/Paper2EarthData/"><img src="https://img.shields.io/badge/docs-website-informational" alt="Website"></a>
+  <a href="https://doi.org/10.5281/zenodo.25546066"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25546066-blue" alt="DOI 10.5281/zenodo.25546066"></a>
 </p>
 
 <p align="center">
