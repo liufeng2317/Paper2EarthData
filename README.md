@@ -38,7 +38,7 @@ pip install -e ".[server]"   # optional: serve products to agents over MCP
 cp .env.example .env         # optional: API keys of the agents (never committed)
 ```
 
-Python ≥ 3.9. Building products needs a coding agent (Codex, Claude Code or another); the fresh-environment check (`check --fresh`, level L4) needs conda.
+Python ≥ 3.9. Building products needs a coding agent (Codex, Claude Code or another), signed in by subscription or API key (see [Settings](#settings)); the fresh-environment check (`check --fresh`, level L4) needs conda.
 
 ## Quick start
 
@@ -48,6 +48,15 @@ paper2earthdata check examples/01_paper2earthdata_case/product --input examples/
 
 The example is a daily snow water equivalent product for the Kühtai station, built by a coding agent from the dataset paper and its data; [`examples/01_paper2earthdata_case/`](examples/01_paper2earthdata_case/README.md) walks through every step, from the paper to the product, with `run.sh`. The check validates its files, runs its workflow on the sample input, reruns it on the full input in a clean copy and compares the result with the delivered data. It takes about ten seconds and reports level L3; with `--fresh` it also rebuilds the product in a fresh conda environment (L4).
 
+To run the whole example:
+
+```bash
+bash examples/01_paper2earthdata_case/run.sh           # check, evaluate, rerun and reuse the delivered product, in under a minute
+bash examples/01_paper2earthdata_case/run.sh --build   # first let the coding agent of config.yaml build a new product from the paper
+```
+
+With `--build`, the agent builds, evaluates and revises the product in its sandbox while the evaluation service answers its `./evaluate`; this takes from minutes to an hour and needs the agent signed in (see [Settings](#settings)).
+
 ## Usage
 
 ### Build a product from an article
@@ -56,7 +65,7 @@ The example is a daily snow water equivalent product for the Kühtai station, bu
 paper2earthdata init my_dataset --article paper.pdf --input raw_data/
 ```
 
-Open `my_dataset/` with a coding agent. `AGENTS.md` tells it what to build, which rules to follow and how to check its work: the agent revises the product until `paper2earthdata check` reports L3 or higher, then writes its manifest with `paper2earthdata release`. To describe the dataset more precisely than the article does, pass a text file with `--task`.
+Run the coding agent of `config.yaml` in it with `paper2earthdata agent my_dataset` (Codex or Claude Code, its model and reasoning effort, signed in by subscription or API key; see [Settings](#settings)), or open `my_dataset/` with a coding agent yourself. `AGENTS.md` tells it what to build, which rules to follow and how to check its work: the agent revises the product until `paper2earthdata check` reports L3 or higher, then writes its manifest with `paper2earthdata release`. To describe the dataset more precisely than the article does, pass a text file with `--task`.
 
 ### Evaluate a product and revise it from the reports
 
@@ -76,11 +85,13 @@ A new dataset needs its own evaluator. An agent writes it from the article, the 
 
 ```bash
 paper2earthdata evaluator init gen --article paper.pdf --task task.md --input raw_data/ --reference reference/
+paper2earthdata agent gen                      # the agent of config.yaml writes the evaluator
 paper2earthdata evaluator review gen --out review
+paper2earthdata agent review --review          # or open review/ with a second coding agent yourself
 paper2earthdata evaluator test review/output/evaluator --base PRODUCT
 ```
 
-[`examples/02_evaluator_generation/`](examples/02_evaluator_generation/README.md) walks through these steps for the dataset of the Paper2EarthData case, with the evaluator they produced.
+[`examples/02_evaluator_generation/`](examples/02_evaluator_generation/README.md) walks through these steps for the dataset of the Paper2EarthData case, with the evaluator they produced; its `run.sh --build` has the two agents of `config.yaml` write and review a new one.
 
 ### Use a product
 
@@ -94,7 +105,18 @@ paper2earthdata guide examples/01_paper2earthdata_case/product --out guides/    
 
 ### Settings
 
-`config.yaml` holds the general settings: the agents and their models, conda (used by `check --fresh`) and the conda environments, and the Python interpreter that serves products. The command reads the `config.yaml` of the current folder or the nearest folder above it, and the API keys from `.env` beside it (`cp .env.example .env`; never committed). Command-line options and environment variables take precedence.
+`config.yaml` holds the general settings: the agents (the one that builds products and the one that reviews generated evaluators), their models, how they sign in and whether they run in the sandbox, conda (used by `check --fresh`) and the conda environments, and the Python interpreter that serves products. The command reads the `config.yaml` of the current folder or the nearest folder above it, and the API keys from `.env` beside it (`cp .env.example .env`; never committed). Command-line options and environment variables take precedence.
+
+`paper2earthdata agent` signs the agent in one of two ways, set by `agent.auth` in `config.yaml`:
+
+| `auth` | Set up once | When the agent runs |
+| --- | --- | --- |
+| `subscription` | `codex login` (ChatGPT account) or `claude auth login` (Claude account); on a server without a browser, `claude setup-token` and its token in `CLAUDE_CODE_OAUTH_TOKEN` in `.env` | API keys in the environment are not passed on, so that the subscription is used |
+| `api` | `OPENAI_API_KEY` (Codex) or `ANTHROPIC_API_KEY` (Claude Code) in `.env` | the run stops if the key is missing |
+
+Left empty, `auth` takes the API key where one is set, else the subscription. `codex login status` and `claude auth status` show the login.
+
+With `sandbox: true` (the default), `paper2earthdata agent` confines the agent with Landlock (Linux 5.13+, no privileges needed): it writes only its working folder and its own folder beside it (`<folder>.agent/`: home, temporary files, its sessions), and reads only these, the system, the Python environment, the `paper2earthdata` package, `config.yaml` and the inputs linked into its folder. The evaluator and its reference data, the rest of the repository, `.env` and the agent's other sessions stay out of its reach; the network is not restricted. Inside the sandbox conda is not available, so the agent releases with `--no-fresh` and the fresh-environment check (`check --fresh`, L4) runs afterwards. `--no-sandbox` (or `sandbox: false`) runs the agent without it.
 
 ## Product levels
 
@@ -128,6 +150,7 @@ The 18 datasets (15 in the study, 3 built with generated evaluators only) are in
 ```text
 Paper2EarthData/
 ├── paper2earthdata/               the library and the paper2earthdata command
+│   ├── agent.py, landlock.py      launching the coding agent of config.yaml, in its sandbox
 │   ├── contract/                  the product contract given to an agent: runner, path helper, schemas
 │   ├── check/                     the levels L0–L4 and the release gate
 │   ├── evaluation/                scoring, the evaluation service and loop, writing and testing evaluators

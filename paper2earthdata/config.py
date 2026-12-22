@@ -22,10 +22,13 @@ def find(start: Path | str | None = None) -> Path | None:
 
 
 def load_env(path: Path) -> None:
-    """KEY=VALUE lines of a .env file into the environment; variables already set are kept."""
-    if not path.is_file():
+    """KEY=VALUE lines of a .env file into the environment; variables already set are kept. An unreadable file (as in
+    the sandbox of ``paper2earthdata agent``) is skipped."""
+    try:
+        text = path.read_text() if path.is_file() else ""
+    except OSError:
         return
-    for line in path.read_text().splitlines():
+    for line in text.splitlines():
         line = line.strip()
         line = line[len("export "):].strip() if line.startswith("export ") else line
         if "=" in line and not line.startswith("#"):

@@ -1,6 +1,7 @@
 """The ``paper2earthdata`` command.
 
     paper2earthdata init    <dir> --article FILE --input DIR [--task FILE] [--link]
+    paper2earthdata agent   <dir> [--task TEXT] [--review] [--no-sandbox]
     paper2earthdata check   <product> [--input DIR] [--python PY] [--fresh] [--json]
     paper2earthdata release <product> --input DIR --name NAME [--version V] [--description TEXT] [--python PY] [--no-fresh]
     paper2earthdata run     <product> --input DIR --output DIR [--params FILE] [--sample] [--python PY]
@@ -8,7 +9,7 @@
     paper2earthdata guide   <product> --out DIR [--name NAME]
 
 ``init`` prepares a working folder for a coding agent (article, inputs, the contract kit and the task in
-``AGENTS.md``); ``check`` assigns a product its level (L0-L4) without writing anything; ``release`` runs the same
+``AGENTS.md``); ``agent`` runs the coding agent of config.yaml in such a folder; ``check`` assigns a product its level (L0-L4) without writing anything; ``release`` runs the same
 checks and writes ``manifest.json``; ``run`` reruns a product's workflow on new input; ``serve`` serves products over
 the Model Context Protocol; ``guide`` compiles a product into a method guide.
 """
@@ -57,8 +58,13 @@ def init(a) -> int:
         (root / "evaluate").chmod(0o755)
     (root / "AGENTS.md").write_text(text)
     (root / "CLAUDE.md").write_text("@AGENTS.md\n")
-    print(f"{root}: open it with a coding agent (the task is in AGENTS.md)")
+    print(f"{root}: open it with a coding agent (the task is in AGENTS.md), or run: paper2earthdata agent {root}")
     return 0
+
+
+def agent(a) -> int:
+    from .agent import TASK, run
+    return run(a.dir, a.task or TASK, "review_agent" if a.review else "agent", False if a.no_sandbox else None)
 
 
 def _report(r: dict) -> None:
@@ -89,11 +95,13 @@ def evaluator(a) -> int:
     from .evaluation import generation
     if a.action == "init":
         root = generation.init(a.dir, a.article, a.task, a.input, a.reference, a.link)
-        print(f"{root}: open it with a coding agent; it writes the evaluator into output/evaluator/. Then:\n"
+        print(f"{root}: open it with a coding agent, or run: paper2earthdata agent {root}\n"
+              f"It writes the evaluator into output/evaluator/. Then:\n"
               f"  paper2earthdata evaluator review {root} --out <review folder>   # a second agent reviews it")
     elif a.action == "review":
         root = generation.review(a.dir, a.out)
-        print(f"{root}: open it with a second coding agent; it corrects output/evaluator/ and writes output/FINDINGS.md.\n"
+        print(f"{root}: open it with a second coding agent, or run: paper2earthdata agent {root} --review\n"
+              f"It corrects output/evaluator/ and writes output/FINDINGS.md.\n"
               f"Check the result against {generation.HERE / 'templates' / 'CHECKLIST.md'}, then test it:\n"
               f"  paper2earthdata evaluator test {root}/output/evaluator --base <a product known to be right>")
     else:
@@ -167,6 +175,15 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--evaluate", action="store_true",
                    help="add the evaluation loop: ./evaluate in the folder, answered by evaluation-service")
     p.set_defaults(fn=init)
+
+    p = sub.add_parser("agent", help="run the coding agent of config.yaml in a folder prepared with init")
+    p.add_argument("dir", type=Path)
+    p.add_argument("--task", help='what the agent is asked (default: "Carry out AGENTS.md.")')
+    p.add_argument("--review", action="store_true",
+                   help="run the review_agent of config.yaml, for a folder prepared with evaluator review")
+    p.add_argument("--no-sandbox", action="store_true",
+                   help="run the agent without the sandbox (by default it sees only its folder; see config.yaml)")
+    p.set_defaults(fn=agent)
 
     p = sub.add_parser("check", help="assign a product its level (L0-L4); writes nothing")
     p.add_argument("product", type=Path)
