@@ -1,12 +1,12 @@
 """Grading of the regional NH-SWE extension (nd_ runs).
 
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_regional grade <label> [...]     # M1-M3 of finished sessions -> data/grades.json
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_regional repeat                  # M4 over runs 1-3 -> data/grades.json["m4"]
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_regional selftest                # M2/M3 on a simulated delivery (the reference itself)
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_swe grade <label> [...]     # M1-M3 of finished sessions -> data/grades.json
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_swe repeat                  # M4 over runs 1-3 -> data/grades.json["m4"]
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_swe selftest                # M2/M3 on a simulated delivery (the reference itself)
 
 M1: the release gate and the regeneration test of the conversions on a copy of the delivery (regeneration case
 `prairie_swe`: 9 stations removed, the other periods shortened). M2: every station's delivered SWE series against the
-reference (reference.py), 0.001 mm; differences traced to data preparation (the prepared daily input against
+reference (swe_reference.py), 0.001 mm; differences traced to data preparation (the prepared daily input against
 ours) or to construction. M3: MAE and bias against the held-out CanSWE observations. M4: identical series in runs 1-3.
 """
 from __future__ import annotations
@@ -20,7 +20,7 @@ from pathlib import Path
 
 import pandas as pd
 
-HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "regional_swe"
+HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "1_swe_from_product"
 ROOT = HERE.parents[4]                       # the repository
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -30,7 +30,7 @@ from ...common.grade import gate_reproduction, grading_environment  # noqa: E402
 from ...common.registry import read_json  # noqa: E402
 from ...common.tools import REGENERATION_TEST  # noqa: E402
 from ...common.tools import regeneration_test as rt  # noqa: E402
-from . import reference as ref  # noqa: E402
+from . import swe_reference as ref  # noqa: E402
 
 REFS = HERE / "references"
 TOL = rt.PRAIRIE_TOL_MM

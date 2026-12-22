@@ -14,8 +14,8 @@ Grades (``grade``), on a copy of the delivery (the session's own folder stays un
   evaluator.
 
 The extensions and the new datasets are graded by their experiments' scripts (examples/00_paper/4_extension/scripts/
-grade_oxygen_gcnet.py, grade_nh_swe_lucas.py; examples/00_paper/5_new_dataset/scripts/grade_regional.py,
-snow_drought/scripts/grade_drought.py).
+grade_oxygen_gcnet.py, grade_nh_swe_lucas.py; examples/00_paper/5_new_dataset/scripts/grade_swe.py,
+grade_drought_index.py).
 
 Further measures of the contract and control runs, each into a file of 2_reproduction/data/contract/ or control/data/:
 
@@ -490,9 +490,9 @@ GRADED_ELSEWHERE = {"a2": "examples/00_paper/4_extension/scripts/grade_oxygen_gc
                     "c2": "examples/00_paper/4_extension/scripts/grade_oxygen_gcnet.py",
                     "a3": "examples/00_paper/4_extension/scripts/grade_nh_swe_lucas.py",
                     "c3": "examples/00_paper/4_extension/scripts/grade_nh_swe_lucas.py",
-                    "nd": "examples/00_paper/5_new_dataset/scripts/grade_regional.py",
-                    "sd": "examples/00_paper/5_new_dataset/scripts/grade_drought.py",
-                    "ns": "examples/00_paper/5_new_dataset/scripts/grade_drought.py"}
+                    "nd": "examples/00_paper/5_new_dataset/scripts/grade_swe.py",
+                    "sd": "examples/00_paper/5_new_dataset/scripts/grade_drought_index.py",
+                    "ns": "examples/00_paper/5_new_dataset/scripts/grade_drought_index.py"}
 
 
 def grade(label: str) -> dict:

@@ -31,7 +31,7 @@ import netCDF4
 import numpy as np
 import pandas as pd
 
-HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "regional_swe"
+HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "1_swe_from_product"
 from ...common.paths import get as location  # noqa: E402  (PAPER2EARTHDATA_<KEY>)
 RAW = location("regional_swe")
 NC = RAW / "canswe" / "CanSWE-CanEEN_1928-2025_v8.nc"
@@ -274,7 +274,7 @@ def drought_inputs() -> dict:
            "periods": periods,
            "files": {str(q.relative_to(AGENT_SD)): _sha(q) for q in sorted(AGENT_SD.rglob("*")) if q.is_file()},
            "prepared_full": {str(q.relative_to(REFS)): _sha(q) for q in sorted((REFS / "prepared_full").glob("*"))}}
-    (HERE.parent / "snow_drought" / "inputs_manifest.json").write_text(json.dumps(rec, indent=1) + "\n")
+    (HERE.parent / "2_drought_index_with_guides" / "inputs_manifest.json").write_text(json.dumps(rec, indent=1) + "\n")
     return rec
 
 

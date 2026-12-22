@@ -1,7 +1,7 @@
 """M2 reference and M3 check of the measures of the regional NH-SWE extension.
 
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.reference build [<ghcn_id> ...]   # NH-SWE product (regenerate) on our prepared inputs
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.reference score                   # M3 on the reference and the fixed-density baseline
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.swe_reference build [<ghcn_id> ...]   # NH-SWE product (regenerate) on our prepared inputs
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.swe_reference score                   # M3 on the reference and the fixed-density baseline
 
 `build` runs the served NH-SWE product, unchanged, once per station on data/references/prepared/<id>.csv.gz with
 {"input_file": ..., "site_label": <station name>, "date_windows": []} and keeps the SWE table as
@@ -18,7 +18,7 @@ from pathlib import Path
 
 import pandas as pd
 
-HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "regional_swe"
+HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "1_swe_from_product"
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "4_extension" / "scripts"))
 from ...common.parts import scripts  # noqa: E402
 

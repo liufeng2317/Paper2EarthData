@@ -14,9 +14,9 @@ A label is ``<case>`` (a reproduction with the delivery specification, run 1), `
                                                                   scratch (c)
     a3, c3       4_extension/data/extensions                            the same for the cases with a new station or new survey
                                                                   years
-    nd           5_new_dataset/data/regional_swe                  a regional dataset built with the NH-SWE product
-    sd           5_new_dataset/data/snow_drought                  a snow drought index built with the method guides
-    ns           5_new_dataset/data/without_guides                the same without the guides
+    nd           5_new_dataset/data/1_swe_from_product                 snow water equivalent at the Prairie stations, with the NH-SWE product
+    sd           5_new_dataset/data/2_drought_index_with_guides        a snow drought index built with the method guides
+    ns           5_new_dataset/data/3_drought_index_without_guides     the same without the guides
 
 The pipeline writes ``grades.json`` and ``check.json`` (keyed by label) into these folders, and the working directories
 into ``runs/<label>`` (not distributed). Runs kept elsewhere are reached through links; they are read,
@@ -41,9 +41,9 @@ DATA_OF = {
     "scope": "4_extension/data/served_products",
     "a2": "4_extension/data/extensions", "c2": "4_extension/data/extensions",
     "a3": "4_extension/data/extensions", "c3": "4_extension/data/extensions",
-    "nd": "5_new_dataset/data/regional_swe",
-    "sd": "5_new_dataset/data/snow_drought",
-    "ns": "5_new_dataset/data/without_guides",
+    "nd": "5_new_dataset/data/1_swe_from_product",
+    "sd": "5_new_dataset/data/2_drought_index_with_guides",
+    "ns": "5_new_dataset/data/3_drought_index_without_guides",
 }
 REPEATS = EXPERIMENTS / DATA_OF["rt1"]                     # records of the repeated runs
 PREPARATION = EXPERIMENTS / "4_extension" / "data" / "served_products"  # the products prepared and served for extension

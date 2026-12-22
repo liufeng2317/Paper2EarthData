@@ -1,8 +1,8 @@
 """Measures of the snow drought index runs (sd_, ns_).
 
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought grade <label> [...]   # finished sessions -> grades.json of their records (registry)
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought baselines             # the two constructions beside Q -> baselines.json
-    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought selftest              # a simulated delivery (the NH-SWE baseline index)
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought_index grade <label> [...]   # finished sessions -> grades.json of their records (registry)
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought_index baselines             # the two constructions beside Q -> baselines.json
+    <python with mcp> -m examples.00_paper.5_new_dataset.scripts.grade_drought_index selftest              # a simulated delivery (the NH-SWE baseline index)
 
 Observed index (fixed): per station and target date, the CanSWE survey nearest the date within 10 days, standardized
 empirically (Gringorten, ties averaged) over all survey years of the station; at least 10 years. Q on the held-out
@@ -24,13 +24,13 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "snow_drought"
+HERE = Path(__file__).resolve().parents[4] / "examples" / "00_paper" / "5_new_dataset" / "data" / "2_drought_index_with_guides"
 EXP = HERE.parent
 ROOT = EXP.parents[3]                        # the repository
 sys.path.insert(0, str(ROOT))
 from ...common import registry  # noqa: E402
 
-REFS = EXP / "regional_swe" / "references"   # prepared by prepare_inputs.py
+REFS = EXP / "1_swe_from_product" / "references"   # prepared by prepare_inputs.py
 from ...common.paths import get as location, method_guides  # noqa: E402
 AGENT = location("regional_swe") / "agent_inputs_drought"
 SKILLS = method_guides()                     # skill name -> the case's method guide

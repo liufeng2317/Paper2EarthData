@@ -1,5 +1,8 @@
-"""Match CanSWE sites to GHCN-Daily stations with snow depth (SNWD): distance <= 10 km, |dz| <= 100 m.
-Counts, per pair, the snow years (Sep-Aug) in which CanSWE has >= 3 SWE observations (qc flag 0) and GHCN reports SNWD."""
+"""Pair CanSWE snow-survey sites with GHCN-Daily stations that report snow depth (SNWD): distance <= 10 km, |dz| <= 100 m.
+Counts, per pair, the snow years (Sep-Aug) in which CanSWE has >= 3 SWE observations (qc flag 0) and GHCN reports SNWD.
+
+    python pair_stations.py <CanSWE netCDF> <ghcnd-stations.txt> <ghcnd-inventory.txt> ../data/1_swe_from_product/canswe_ghcn_matches.csv.gz
+"""
 import sys, json, math
 import numpy as np, netCDF4, pandas as pd
 nc, stations, inventory, out = sys.argv[1:5]

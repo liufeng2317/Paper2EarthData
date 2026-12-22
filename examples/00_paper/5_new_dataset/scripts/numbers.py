@@ -1,4 +1,4 @@
-"""The numbers of the new dataset, from regional_swe/, snow_drought/ and without_guides/ (run by
+"""The numbers of the new dataset, from data/1_swe_from_product/, data/2_drought_index_with_guides/ and data/3_drought_index_without_guides/ (run by
 examples.00_paper.common.final_numbers)."""
 from __future__ import annotations
 
@@ -11,12 +11,12 @@ from ...common.numbers import EXPERIMENTS, j, pct
 
 
 NEW = EXPERIMENTS / "5_new_dataset"
-REGIONAL_GRADES = NEW / "data" / "regional_swe" / "grades.json"
-REGIONAL_MANIFEST = NEW / "data" / "regional_swe" / "inputs_manifest.json"
-DROUGHT_GRADES = NEW / "data" / "snow_drought" / "grades.json"
-DROUGHT_MANIFEST = NEW / "data" / "snow_drought" / "inputs_manifest.json"
-DROUGHT_SUMMARY = NEW / "data" / "snow_drought" / "summary.json"
-DROUGHT_HISTORY = NEW / "data" / "snow_drought" / "application.json"
+REGIONAL_GRADES = NEW / "data" / "1_swe_from_product" / "grades.json"
+REGIONAL_MANIFEST = NEW / "data" / "1_swe_from_product" / "inputs_manifest.json"
+DROUGHT_GRADES = NEW / "data" / "2_drought_index_with_guides" / "grades.json"
+DROUGHT_MANIFEST = NEW / "data" / "2_drought_index_with_guides" / "inputs_manifest.json"
+DROUGHT_SUMMARY = NEW / "data" / "2_drought_index_with_guides" / "summary.json"
+DROUGHT_HISTORY = NEW / "data" / "2_drought_index_with_guides" / "documented_droughts.json"
 
 
 def new_dataset() -> dict:

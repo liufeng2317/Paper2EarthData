@@ -6,7 +6,7 @@ ROOT=<data>/Paper2EarthData
 cd "$ROOT"
 PY=<conda_envs>/seismoagent/bin/python
 export PYTHONPATH="$ROOT"
-RUNS=examples/00_paper/5_new_dataset/data/without_guides/runs
+RUNS=examples/00_paper/5_new_dataset/data/3_drought_index_without_guides/runs
 LABELS="ns_nh_swe_1 ns_nh_swe_2 ns_nh_swe_3"
 mkdir -p examples/00_paper/launch/logs
 LOG=examples/00_paper/launch/logs/ns_control_$(date +%m%d_%H%M).log

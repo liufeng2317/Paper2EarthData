@@ -3,7 +3,7 @@ CanSWE site (most overlapping snow years first, then the shorter distance), in t
 code AB, SK or MB), with
 >= 15 overlapping snow years.
 
-    python select_stations.py ../data/canswe_ghcn_matches.csv.gz ../data/stations_prairies.csv
+    python select_stations.py ../data/1_swe_from_product/canswe_ghcn_matches.csv.gz ../data/1_swe_from_product/stations_prairies.csv
 """
 import sys
 import pandas as pd
