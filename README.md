@@ -5,7 +5,7 @@
 <p align="center">
   <a href="pyproject.toml"><img src="https://img.shields.io/badge/python-%E2%89%A53.9-blue" alt="Python"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
-  <a href="docs/index.md"><img src="https://img.shields.io/badge/docs-Markdown%20%7C%20HTML-informational" alt="Docs"></a>
+  <a href="https://liufeng2317.github.io/Paper2EarthData/"><img src="https://img.shields.io/badge/docs-website-informational" alt="Website"></a>
 </p>
 
 <p align="center">
@@ -163,7 +163,7 @@ Paper2EarthData/
 │   ├── 00_paper/                  the experiments of the paper and its 18 datasets (cases/)
 │   ├── 01_paper2earthdata_case/   one dataset from its paper and data to the product, step by step
 │   └── 02_evaluator_generation/   an evaluator written for the same dataset, step by step
-├── docs/                          documentation (Markdown, and HTML in docs/html/)
+├── docs/                          documentation (Markdown, HTML in docs/html/) and the website (website.html)
 ├── config.yaml                    general settings, read by the command and the examples
 └── .env.example                   template of the API keys (.env)
 ```

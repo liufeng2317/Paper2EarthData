@@ -42,5 +42,6 @@ The contract is described in [`paper2earthdata/contract/README.md`](../paper2ear
 
 ## Pages
 
+- [Website](https://liufeng2317.github.io/Paper2EarthData/) (`docs/website.html`)
 - [Datasets](cases.md)
 - [Reproducing the paper](reproduce.md)

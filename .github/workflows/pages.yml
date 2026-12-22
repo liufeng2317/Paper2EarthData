@@ -1,5 +1,5 @@
-# The documentation website: docs/*.md built into HTML by docs/build_html.py and published on GitHub Pages, with the
-# links to repository files pointing to the repository on GitHub. Needs Settings > Pages > Source: GitHub Actions.
+# The website of the repository: docs/website.html, published on GitHub Pages as its index page with docs/assets/
+# beside it. Needs Settings > Pages > Source: GitHub Actions.
 name: Documentation
 
 on:
@@ -25,11 +25,7 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
-      - uses: actions/setup-python@v7
-        with:
-          python-version: "3.12"
-      - run: pip install markdown
-      - run: python docs/build_html.py --out _site --repo-url "${{ github.server_url }}/${{ github.repository }}/blob/${{ github.ref_name }}"
+      - run: mkdir _site && cp docs/website.html _site/index.html && cp -r docs/assets _site/assets
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

@@ -7,7 +7,7 @@
 One shared template: a left navigation with every page, the page title from its first heading, light and dark mode
 (prefers-color-scheme), no external resources. Links between pages (x.md, x.md#anchor) become x.html; other relative
 links (repository files and folders) are rewritten relative to docs/html/, or, with --repo-url, to the repository
-on GitHub, so that the pages can be published on their own (GitHub Pages, .github/workflows/pages.yml). After the
+on GitHub, so that the pages can be published on their own. After the
 build every internal link and anchor is checked; the script exits 1 if one does not resolve.
 """
 from __future__ import annotations
