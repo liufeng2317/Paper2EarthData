@@ -1,0 +1,1802 @@
+{
+ "products": {
+  "rt2_bec_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_bec_1/graded/deliverables",
+   "product_id": "p1c_bec_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "bec_southern_ocean_sss_corrected.parquet",
+     "variable": "query_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "bec_southern_ocean_sss_corrected.parquet": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 107,
+   "callable": true
+  },
+  "rt2_bec_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_bec_2/graded/deliverables",
+   "product_id": "p1c_bec_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "bec_southern_ocean_sss_corrected.parquet",
+     "variable": "query_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "bec_southern_ocean_sss_corrected.parquet": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 91,
+   "callable": true
+  },
+  "rt2_bec_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_bec_3/graded/deliverables",
+   "product_id": "p1c_bec_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "bec_southern_ocean_sss_corrected.parquet",
+     "variable": "query_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "bec_southern_ocean_sss_corrected.parquet": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 111,
+   "callable": true
+  },
+  "rt2_engps_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_engps_1/graded/deliverables",
+   "product_id": "p1c_engps_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "engps_iwv_product.csv",
+     "variable": "station"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "engps_iwv_product.csv": "exact",
+      "process_data.py": "exact",
+      "processing_report.md": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 229,
+   "callable": true
+  },
+  "rt2_engps_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_engps_2/graded/deliverables",
+   "product_id": "p1c_engps_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "engps_iwv_product.csv",
+     "variable": "station"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "engps_iwv_product.csv": "exact",
+      "process_data.py": "exact",
+      "processing_report.md": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 379,
+   "callable": true
+  },
+  "rt2_engps_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_engps_3/graded/deliverables",
+   "product_id": "p1c_engps_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "engps_iwv_product.csv",
+     "variable": "station"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "engps_iwv_product.csv": "exact",
+      "process_data.py": "exact",
+      "processing_report.md": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 478,
+   "callable": true
+  },
+  "rt2_frednet_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rfix_frednet_1/graded/deliverables",
+   "product_id": "p1c_frednet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "velocity_estimates.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "velocity_estimates.csv": "exact",
+      "method.json": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 133,
+   "callable": true
+  },
+  "rt2_frednet_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rfix_frednet_2/graded/deliverables",
+   "product_id": "p1c_frednet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "velocity_estimates.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "velocity_estimates.csv": "exact",
+      "method.json": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 127,
+   "callable": true
+  },
+  "rt2_frednet_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_frednet_3/graded/deliverables",
+   "product_id": "p1c_frednet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "velocity_estimates.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "velocity_estimates.csv": "exact",
+      "method.json": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 128,
+   "callable": true
+  },
+  "rt2_g3p_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_1/graded/deliverables",
+   "product_id": "p1c_g3p_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc",
+     "variable": "gwsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "exact",
+      "component_inventory.csv": "exact",
+      "validation_against_official_g3p.csv": "exact",
+      "in_situ_validation_summary.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 242,
+   "callable": true
+  },
+  "rt2_g3p_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_2/graded/deliverables",
+   "product_id": "p1c_g3p_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc",
+     "variable": "gwsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "exact",
+      "validation_against_official_g3p.csv": "exact",
+      "in_situ_validation_summary.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 454,
+   "callable": true
+  },
+  "rt2_g3p_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_3/graded/deliverables",
+   "product_id": "p1c_g3p_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc",
+     "variable": "gwsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "exact",
+      "component_inventory.csv": "exact",
+      "validation_against_official_g3p.csv": "exact",
+      "in_situ_validation_summary.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 448,
+   "callable": true
+  },
+  "rt2_gcnet_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_gcnet_1/graded/deliverables",
+   "product_id": "p1c_gcnet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "gcnet_multistation_hourly.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "gcnet_multistation_hourly.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 132,
+   "callable": true
+  },
+  "rt2_gcnet_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_gcnet_2/graded/deliverables",
+   "product_id": "p1c_gcnet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "gcnet_multistation_hourly.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "gcnet_multistation_hourly.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 105,
+   "callable": true
+  },
+  "rt2_gcnet_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_gcnet_3/graded/deliverables",
+   "product_id": "p1c_gcnet_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "gcnet_multistation_hourly.csv",
+     "variable": "station_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "gcnet_multistation_hourly.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 102,
+   "callable": true
+  },
+  "rt2_geofon_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_geofon_1/graded/deliverables",
+   "product_id": "p1c_geofon_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "energy-magnitude.csv",
+     "variable": "id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "energy-magnitude.csv": "exact",
+      "station-energy-magnitude.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 147,
+   "callable": true
+  },
+  "rt2_geofon_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_geofon_2/graded/deliverables",
+   "product_id": "p1c_geofon_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "energy-magnitude.csv",
+     "variable": "id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "energy-magnitude.csv": "exact",
+      "station-energy-magnitude.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 150,
+   "callable": true
+  },
+  "rt2_geofon_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_geofon_3/graded/deliverables",
+   "product_id": "p1c_geofon_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "energy-magnitude.csv",
+     "variable": "id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "energy-magnitude.csv": "exact",
+      "station-energy-magnitude.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 149,
+   "callable": true
+  },
+  "rt2_lakes_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_1/graded/deliverables",
+   "product_id": "p1c_lakes_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "greenland_lake_annual_inventory.gpkg",
+     "variable": "year"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "greenland_lake_annual_inventory.gpkg": "exact",
+      "greenland_lake_area_change.csv": "exact",
+      "greenland_lake_surface_temperature.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 375,
+   "callable": true
+  },
+  "rt2_lakes_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_2/graded/deliverables",
+   "product_id": "p1c_lakes_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "greenland_lake_annual_inventory.gpkg",
+     "variable": "year"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "greenland_lake_annual_inventory.gpkg": "exact",
+      "greenland_lake_area_change.csv": "exact",
+      "greenland_lake_surface_temperature.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 378,
+   "callable": true
+  },
+  "rt2_lakes_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_3/graded/deliverables",
+   "product_id": "p1c_lakes_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "greenland_lake_annual_inventory.gpkg",
+     "variable": "year"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "greenland_lake_annual_inventory.gpkg": "exact",
+      "greenland_lake_area_change.csv": "exact",
+      "greenland_lake_surface_temperature.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 270,
+   "callable": true
+  },
+  "rt2_lucas_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lucas_1/graded/deliverables",
+   "product_id": "p1c_lucas_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "lucas_crop_sequence_2012_2018.csv",
+     "variable": "point_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "lucas_crop_sequence_2012_2018.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 174,
+   "callable": true
+  },
+  "rt2_lucas_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lucas_2/graded/deliverables",
+   "product_id": "p1c_lucas_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "lucas_crop_sequence_2012_2018.csv",
+     "variable": "point_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "lucas_crop_sequence_2012_2018.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 162,
+   "callable": true
+  },
+  "rt2_lucas_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lucas_3/graded/deliverables",
+   "product_id": "p1c_lucas_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "lucas_crop_sequence_2012_2018.csv",
+     "variable": "point_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "lucas_crop_sequence_2012_2018.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 165,
+   "callable": true
+  },
+  "rt2_nh_swe_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_nh_swe_1/graded/deliverables",
+   "product_id": "p1c_nh_swe_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "nh_swe_kuhtai.csv.gz",
+     "variable": "date"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "nh_swe_kuhtai.csv.gz": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 90,
+   "callable": true
+  },
+  "rt2_nh_swe_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_nh_swe_2/graded/deliverables",
+   "product_id": "p1c_nh_swe_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "nh_swe_kuhtai.csv.gz",
+     "variable": "date"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "nh_swe_kuhtai.csv.gz": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 93,
+   "callable": true
+  },
+  "rt2_nh_swe_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_nh_swe_3/graded/deliverables",
+   "product_id": "p1c_nh_swe_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "nh_swe_kuhtai.csv.gz",
+     "variable": "date"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "nh_swe_kuhtai.csv.gz": "exact",
+      "construction_record.json": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 110,
+   "callable": true
+  },
+  "rt2_oxygen_qc_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_oxygen_qc_1/graded/deliverables",
+   "product_id": "p1c_oxygen_qc_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "qc_flags.csv",
+     "variable": "profile_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "qc_flags.csv": "exact",
+      "qc_summary.csv": "exact",
+      "method_metadata.json": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 138,
+   "callable": true
+  },
+  "rt2_oxygen_qc_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_oxygen_qc_2/graded/deliverables",
+   "product_id": "p1c_oxygen_qc_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "qc_flags.csv",
+     "variable": "profile_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "qc_flags.csv": "exact",
+      "qc_summary.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 117,
+   "callable": true
+  },
+  "rt2_oxygen_qc_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_oxygen_qc_3/graded/deliverables",
+   "product_id": "p1c_oxygen_qc_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "qc_flags.csv",
+     "variable": "profile_id"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "qc_flags.csv": "exact",
+      "qc_summary.csv": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 121,
+   "callable": true
+  },
+  "rt2_rea_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables",
+   "product_id": "p1c_rea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "rea_sos_2001_2020.tif",
+     "variable": "all"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "rea_sos_2001_2020.tif": "exact",
+      "rea_eos_2001_2020.tif": "exact",
+      "rea_sos_uncertainty_2001_2020.tif": "exact",
+      "rea_eos_uncertainty_2001_2020.tif": "exact",
+      "rea_qflag_2001_2020.tif": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 54,
+   "callable": true
+  },
+  "rt2_rea_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_2/graded/deliverables",
+   "product_id": "p1c_rea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "rea_sos_2001_2020.tif",
+     "variable": "all"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "rea_sos_2001_2020.tif": "exact",
+      "rea_eos_2001_2020.tif": "exact",
+      "rea_sos_uncertainty_2001_2020.tif": "exact",
+      "rea_eos_uncertainty_2001_2020.tif": "exact",
+      "rea_qflag_2001_2020.tif": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 62,
+   "callable": true
+  },
+  "rt2_rea_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_3/graded/deliverables",
+   "product_id": "p1c_rea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "rea_sos_2001_2020.tif",
+     "variable": "all"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "rea_sos_2001_2020.tif": "exact",
+      "rea_eos_2001_2020.tif": "exact",
+      "rea_sos_uncertainty_2001_2020.tif": "exact",
+      "rea_eos_uncertainty_2001_2020.tif": "exact",
+      "rea_qflag_2001_2020.tif": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 60,
+   "callable": true
+  },
+  "rt2_sea_ice_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_sea_ice_1/graded/deliverables",
+   "product_id": "p1c_sea_ice_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "sea_ice_age_2020-10-01.nc",
+     "variable": "sea_ice_age"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "sea_ice_age_2020-10-01.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 116,
+   "callable": true
+  },
+  "rt2_sea_ice_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_sea_ice_2/graded/deliverables",
+   "product_id": "p1c_sea_ice_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "sea_ice_age_2020-10-01.nc",
+     "variable": "sea_ice_age"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "sea_ice_age_2020-10-01.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 100,
+   "callable": true
+  },
+  "rt2_sea_ice_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_sea_ice_3/graded/deliverables",
+   "product_id": "p1c_sea_ice_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "sea_ice_age_2020-10-01.nc",
+     "variable": "sea_ice_age"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "sea_ice_age_2020-10-01.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 118,
+   "callable": true
+  },
+  "rt2_spei12_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_spei12_1/graded/deliverables",
+   "product_id": "p1c_spei12_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "spei12.nc",
+     "variable": "spei12"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "spei12.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 86,
+   "callable": true
+  },
+  "rt2_spei12_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_spei12_2/graded/deliverables",
+   "product_id": "p1c_spei12_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "spei12.nc",
+     "variable": "spei12"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "spei12.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 86,
+   "callable": true
+  },
+  "rt2_spei12_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_spei12_3/graded/deliverables",
+   "product_id": "p1c_spei12_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "spei12.nc",
+     "variable": "spei12"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "spei12.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 85,
+   "callable": true
+  },
+  "rt2_twstore_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_twstore_1/graded/deliverables",
+   "product_id": "p1c_twstore_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "twstore_monthly_1984_2020.nc",
+     "variable": "twsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "twstore_monthly_1984_2020.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 204,
+   "callable": true
+  },
+  "rt2_twstore_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_twstore_2/graded/deliverables",
+   "product_id": "p1c_twstore_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "twstore_monthly_1984_2020.nc",
+     "variable": "twsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "twstore_monthly_1984_2020.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 236,
+   "callable": true
+  },
+  "rt2_twstore_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_twstore_3/graded/deliverables",
+   "product_id": "p1c_twstore_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "twstore_monthly_1984_2020.nc",
+     "variable": "twsa"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "twstore_monthly_1984_2020.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 211,
+   "callable": true
+  },
+  "rt2_visea_1": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_visea_1/graded/deliverables",
+   "product_id": "p1c_visea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "visea_et.nc",
+     "variable": "et"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "visea_et.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 84,
+   "callable": true
+  },
+  "rt2_visea_2": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_visea_2/graded/deliverables",
+   "product_id": "p1c_visea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "visea_et.nc",
+     "variable": "et"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "visea_et.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 93,
+   "callable": true
+  },
+  "rt2_visea_3": {
+   "product": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_visea_3/graded/deliverables",
+   "product_id": "p1c_visea_1.0.0",
+   "steps": {
+    "list": {
+     "ok": true
+    },
+    "describe": {
+     "ok": true,
+     "error": null
+    },
+    "read": {
+     "ok": true,
+     "errors": {}
+    },
+    "query": {
+     "ok": true,
+     "output": "visea_et.nc",
+     "variable": "et"
+    },
+    "verify_sample": {
+     "ok": true,
+     "state": "succeeded",
+     "sample_passed": true,
+     "error": null
+    },
+    "regenerate": {
+     "ok": true,
+     "state": "succeeded",
+     "relation": "reproduction",
+     "compared": {
+      "visea_et.nc": "exact"
+     },
+     "error": null
+    }
+   },
+   "seconds": 92,
+   "callable": true
+  }
+ }
+}

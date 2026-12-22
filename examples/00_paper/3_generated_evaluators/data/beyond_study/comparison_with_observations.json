@@ -1,0 +1,284 @@
+{
+ "lg_fluxnet_et_1": {
+  "calls": [
+   0.6
+  ],
+  "released": 1,
+  "final_check": {
+   "level": "L4",
+   "score": 0.6,
+   "regeneration": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "portable": "ok_exact"
+  },
+  "outside": {
+   "covered_site_days": 8766,
+   "author_site_days": 8766,
+   "towers": {
+    "US-MMS": {
+     "days": 2874,
+     "product": {
+      "rmse": 14.06,
+      "mae": 9.27,
+      "bias": -1.41,
+      "r": 0.938
+     },
+     "authors": {
+      "rmse": 14.04,
+      "mae": 9.27,
+      "bias": -1.51,
+      "r": 0.939
+     },
+     "rmse_ratio": 1.001
+    },
+    "US-Ne1": {
+     "days": 2867,
+     "product": {
+      "rmse": 20.3,
+      "mae": 14.47,
+      "bias": 0.62,
+      "r": 0.917
+     },
+     "authors": {
+      "rmse": 20.49,
+      "mae": 14.54,
+      "bias": 0.52,
+      "r": 0.916
+     },
+     "rmse_ratio": 0.991
+    },
+    "US-NR1": {
+     "days": 1722,
+     "product": {
+      "rmse": 23.06,
+      "mae": 18.53,
+      "bias": 12.69,
+      "r": 0.762
+     },
+     "authors": {
+      "rmse": 23.02,
+      "mae": 18.97,
+      "bias": 13.54,
+      "r": 0.78
+     },
+     "rmse_ratio": 1.002
+    },
+    "all": {
+     "days": 7463,
+     "product": {
+      "rmse": 18.9,
+      "mae": 13.4,
+      "bias": 2.62,
+      "r": 0.903
+     },
+     "authors": {
+      "rmse": 18.96,
+      "mae": 13.53,
+      "bias": 2.74,
+      "r": 0.903
+     },
+     "rmse_ratio": 0.997
+    }
+   },
+   "vs_authors": {
+    "US-MMS": {
+     "r": 0.994,
+     "rmse": 4.07,
+     "nrmse": 0.107,
+     "bias": 0.08
+    },
+    "US-Ne1": {
+     "r": 0.993,
+     "rmse": 5.83,
+     "nrmse": 0.12,
+     "bias": 0.14
+    },
+    "US-NR1": {
+     "r": 0.96,
+     "rmse": 6.79,
+     "nrmse": 0.301,
+     "bias": -0.48
+    }
+   }
+  }
+ },
+ "lg_barium_1": {
+  "calls": [
+   0.2,
+   0.2,
+   0.6
+  ],
+  "released": 3,
+  "final_check": {
+   "level": "L4",
+   "score": 0.6,
+   "regeneration": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "portable": "ok_exact"
+  },
+  "outside": {
+   "observations": {
+    "gp17": {
+     "profiles": 31,
+     "samples": 569,
+     "product": {
+      "mae": 4.2,
+      "mape": 6.31,
+      "bias": -1.4
+     },
+     "authors": {
+      "mae": 4.26,
+      "mape": 6.47,
+      "bias": -0.82
+     }
+    },
+    "indian_withheld": {
+     "profiles": 60,
+     "samples": 1153,
+     "product": {
+      "mae": 4.5,
+      "mape": 6.57,
+      "bias": -0.51
+     },
+     "authors": {
+      "mae": 4.24,
+      "mape": 5.97,
+      "bias": 0.37
+     }
+    }
+   },
+   "vs_authors": {
+    "barium_nmol_kg": {
+     "r": 0.998,
+     "rmse": 2.157,
+     "nrmse": 0.07,
+     "bias": -0.405
+    },
+    "ba_star_nmol_kg": {
+     "r": 0.973,
+     "rmse": 2.158,
+     "nrmse": 0.235,
+     "bias": -0.412
+    },
+    "barite_saturation": {
+     "r": 0.991,
+     "rmse": 0.06,
+     "nrmse": 0.161,
+     "bias": -0.029
+    }
+   }
+  }
+ },
+ "lg_beach_topo_1": {
+  "calls": [
+   0.6,
+   0.0,
+   0.6
+  ],
+  "released": 3,
+  "final_check": {
+   "level": "L4",
+   "score": 0.6,
+   "regeneration": {
+    "reproduction": "ok_within_tolerance",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "portable": "ok_exact"
+  },
+  "outside": {
+   "R1_north_westcoast": {
+    "coverage": 1.0,
+    "all": {
+     "n": 13702,
+     "rmse": 1.422,
+     "mae": 0.719,
+     "bias": 0.311
+    },
+    "void_-2_10": {
+     "n": 12727,
+     "rmse": 0.87,
+     "mae": 0.635,
+     "bias": 0.37
+    },
+    "author_covered": {
+     "product": {
+      "n": 6241,
+      "rmse": 1.485,
+      "mae": 0.772,
+      "bias": 0.091
+     },
+     "authors": {
+      "n": 6241,
+      "rmse": 1.528,
+      "mae": 0.881,
+      "bias": 0.357
+     }
+    },
+    "author_covered_void": {
+     "product": {
+      "n": 5646,
+      "rmse": 1.387,
+      "mae": 0.741,
+      "bias": 0.113
+     },
+     "authors": {
+      "n": 5646,
+      "rmse": 1.418,
+      "mae": 0.857,
+      "bias": 0.415
+     }
+    }
+   },
+   "R2_south_westcoast": {
+    "coverage": 1.0,
+    "all": {
+     "n": 12826,
+     "rmse": 1.398,
+     "mae": 0.801,
+     "bias": 0.13
+    },
+    "void_-2_10": {
+     "n": 10062,
+     "rmse": 0.962,
+     "mae": 0.72,
+     "bias": 0.075
+    },
+    "author_covered": {
+     "product": {
+      "n": 10090,
+      "rmse": 1.44,
+      "mae": 0.788,
+      "bias": 0.222
+     },
+     "authors": {
+      "n": 10090,
+      "rmse": 1.548,
+      "mae": 0.912,
+      "bias": 0.299
+     }
+    },
+    "author_covered_void": {
+     "product": {
+      "n": 8262,
+      "rmse": 0.916,
+      "mae": 0.672,
+      "bias": 0.174
+     },
+     "authors": {
+      "n": 8262,
+      "rmse": 1.072,
+      "mae": 0.811,
+      "bias": 0.285
+     }
+    }
+   }
+  }
+ }
+}

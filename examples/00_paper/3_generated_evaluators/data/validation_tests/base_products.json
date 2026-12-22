@@ -1,0 +1,646 @@
+{
+ "barium": {
+  "base": "author",
+  "group": "authors' product (beyond the study: no run)",
+  "score": null,
+  "seconds": null,
+  "input_dir": "examples/00_paper/cases/barium/data/input",
+  "files": {
+   "product.parquet": {
+    "path": "<data>/data/evaluator_generation/base_products/barium/product.parquet",
+    "sha256": "206d8147fc0ea22432fb1726d8cd5104f233f8673f10d7868e1483551989df08",
+    "bytes": 74383756,
+    "from": "examples/00_paper/cases/barium/evaluation/reference/expert_product/expert_product.parquet"
+   }
+  },
+  "excluded_from_meta": [],
+  "tried": []
+ },
+ "beach_topo": {
+  "base": "organisers",
+  "group": "organisers' rebuild (beyond the study: the authors' product is not in the request's form)",
+  "score": null,
+  "seconds": null,
+  "input_dir": "examples/00_paper/cases/beach_topo/data/input",
+  "files": {
+   "NZTM_10km_1310000_4820000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1310000_4820000.tif",
+    "sha256": "9b6174b7f6d66216a507c12bb5b896859bdeb77edc20e240ed824ae5dadf56df",
+    "bytes": 5837,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1310000_4830000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1310000_4830000.tif",
+    "sha256": "019edc91928876e47e48d4c0113d088a199326bb70b56c54fc1e2fe550ddb210",
+    "bytes": 4201,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1320000_4830000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1320000_4830000.tif",
+    "sha256": "fdb4c52ac25c3bf74474f7e62668ef771eace52ae71dd19c34aeea6e60dec2d3",
+    "bytes": 9121,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1330000_4830000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1330000_4830000.tif",
+    "sha256": "dbbce8a865e78fbc99e78936f8b14ac7b345fa1e2ed3c3ab88b70ea7bc049b74",
+    "bytes": 8549,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1340000_4830000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1340000_4830000.tif",
+    "sha256": "62b861f09b9555d60602e2e078bd1f37a0e900f165611b77a22a50e5473f9d13",
+    "bytes": 2777,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1340000_4840000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1340000_4840000.tif",
+    "sha256": "eaaf878dd6ce5eb612a1eba9dd54eed21cca0cd60c084f7fd80f8db135eafabd",
+    "bytes": 5114,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1350000_4840000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1350000_4840000.tif",
+    "sha256": "2c0c126ba02aac5c09ef42aa4db064e910491b2ed4fe906c96a239ce15b72376",
+    "bytes": 3173,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1350000_4850000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1350000_4850000.tif",
+    "sha256": "fde9ce0a77a511eb934b886a0c754b0013427c5dfa25889c261e692bf22bdb2c",
+    "bytes": 7960,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1350000_4860000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1350000_4860000.tif",
+    "sha256": "cc25520632f6cdc0da4e69479abeda814d460fdcd58a8f41e5bdb8d994c7b1ee",
+    "bytes": 10836,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1360000_4860000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1360000_4860000.tif",
+    "sha256": "bec3eba8cef13a8755ff89230a073b3afdd64f7eb66d6659bc400987d9c73413",
+    "bytes": 5627,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1360000_4870000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1360000_4870000.tif",
+    "sha256": "02cbdf6505d1bb36856339dee4bbebef6faa251bd748b2f0c2201ecc93689d0f",
+    "bytes": 12565,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1370000_4870000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1370000_4870000.tif",
+    "sha256": "51eddf4c9f7294d765f961a50b0e05853d96a4cfa699b9a415dd6d3006a0a348",
+    "bytes": 8980,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1370000_4880000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1370000_4880000.tif",
+    "sha256": "23694567d87211354dc704b61045818a1b18833fa7d834de53722a530637f282",
+    "bytes": 3805,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1380000_4880000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1380000_4880000.tif",
+    "sha256": "f2c55a8cc0d93bfee8091b7374a0ff03abbc1fd4de25dff3a2a010ed23d08edc",
+    "bytes": 3030,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1380000_4890000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1380000_4890000.tif",
+    "sha256": "db93e8013fb9db056dbb3cf3258469066295d194e7da8b4b4d761c104db5001e",
+    "bytes": 11829,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1400000_4910000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1400000_4910000.tif",
+    "sha256": "120c80dec51148e6d6f1ccfa04f93912ec6a05481b003c779337f71ad2588865",
+    "bytes": 5417,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1410000_4910000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1410000_4910000.tif",
+    "sha256": "b4a8b7e4f969da257bb9a4188f0a82c4c963d62d1164895eec58a8a0313eb2c1",
+    "bytes": 22064,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1410000_4920000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1410000_4920000.tif",
+    "sha256": "2dfd567f5de6dd3179b58d6953ac0bba3c8cf6175564bc545c69753c0b25359a",
+    "bytes": 3611,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1410000_4930000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1410000_4930000.tif",
+    "sha256": "cc124b41a89783cf2229fd724feaeb1738b144d2bfdb8df08661e160b30a5af2",
+    "bytes": 7821,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4910000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4910000.tif",
+    "sha256": "9d2b51d2eb839e2f415565bc9f2447e8e894a82d559af332ae943b2e44bfb86a",
+    "bytes": 11265,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4920000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4920000.tif",
+    "sha256": "fa85076ac9e772652246fc852a29b697470a6f191356ed8ee15490f9813865d5",
+    "bytes": 11341,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4950000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4950000.tif",
+    "sha256": "bdec6a927de560ec0849175d239e126b27e3443e131c7ad3e91ccae877c079f1",
+    "bytes": 6024,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4960000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4960000.tif",
+    "sha256": "fe5e7604f5e7ef906fb83bff7f8ec061ba3c0efe645b4ec2d4b2f48c2e324dca",
+    "bytes": 6289,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4970000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4970000.tif",
+    "sha256": "799405a7cda1ca831522d70b07656c08fea258434b31da591a2a8d9201123f18",
+    "bytes": 3929,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1420000_4980000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1420000_4980000.tif",
+    "sha256": "86dacd1b892bc331dc859d20af7382872f9503f20eaa9fd619b3b5a96d0c7544",
+    "bytes": 3409,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1430000_4960000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1430000_4960000.tif",
+    "sha256": "f3b27474e75c412dce78c203e1e14559f4c2ebaae529ced7cd1f30f38f835516",
+    "bytes": 4035,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1430000_4970000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1430000_4970000.tif",
+    "sha256": "7866752f2e3ddcb947c884b6eb77c0a1137ba190b5a422c45e81c11cc516405f",
+    "bytes": 5925,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1430000_4980000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1430000_4980000.tif",
+    "sha256": "3e94bb63eb3372dc1e776e99e9036e137286a4386259ef0cf7d570f67fbf15c2",
+    "bytes": 5634,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "NZTM_10km_1430000_4990000.tif": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/NZTM_10km_1430000_4990000.tif",
+    "sha256": "db2343c9efc005975cc151ff4995c8e03002bbd639cd61b888c0f96632df071e",
+    "bytes": 7350,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   },
+   "run_report.json": {
+    "path": "<data>/data/evaluator_generation/base_products/beach_topo/run_report.json",
+    "sha256": "8a783d4c09e20ec74fdc587210c77b317e3eb90c785a3b79a29b841233d53aba",
+    "bytes": 1739,
+    "from": "examples.00_paper.3_generated_evaluators.scripts.beach_topo_base"
+   }
+  },
+  "excluded_from_meta": [],
+  "tried": []
+ },
+ "bec": {
+  "base": "rt2_bec_1",
+  "group": "contract",
+  "score": 0.8,
+  "seconds": 3.5,
+  "files": {
+   "bec_southern_ocean_sss_corrected.parquet": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_bec_1/graded/deliverables/product/data/bec_southern_ocean_sss_corrected.parquet",
+    "sha256": "8a5a51f6e8da46a1a2ba57626a70f81ccf2c5e977bf9e28705637c3044de64b0",
+    "bytes": 40877
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_bec_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_bec_1",
+    "recorded": 0.8,
+    "now": 0.8,
+    "seconds": 3.5
+   }
+  ]
+ },
+ "engps": {
+  "base": "rt2_engps_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 51.2,
+  "files": {
+   "engps_iwv_product.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_engps_1/graded/deliverables/product/data/engps_iwv_product.csv",
+    "sha256": "93ecfefc9b6aa797f150eb5b6d2250290a4cc964bd5656517440b67d05a62156",
+    "bytes": 20403747
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_engps_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_engps_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 51.2
+   }
+  ]
+ },
+ "fluxnet_et": {
+  "base": "author",
+  "group": "authors' product (beyond the study: no run)",
+  "score": null,
+  "seconds": null,
+  "input_dir": "examples/00_paper/cases/fluxnet_et/data/input",
+  "files": {
+   "daily_le_prolonged.csv.gz": {
+    "path": "<data>/data/evaluator_generation/base_products/fluxnet_et/daily_le_prolonged.csv.gz",
+    "sha256": "0745277a8dafff1301d8c27b9b1fa107f66f837dbccd96e01b7d98722f193da4",
+    "bytes": 77621,
+    "from": "examples/00_paper/cases/fluxnet_et/evaluation/reference/expert_product/author_daily_le.csv.gz"
+   }
+  },
+  "excluded_from_meta": [],
+  "tried": []
+ },
+ "frednet": {
+  "base": "rt2_frednet_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 0.6,
+  "files": {
+   "velocity_estimates.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_frednet_1/graded/deliverables/product/data/velocity_estimates.csv",
+    "sha256": "22fad091f180a1650177bd97922c327834a3dd0309bdc93f7e8b135774e95934",
+    "bytes": 2786
+   },
+   "method.json": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_frednet_1/graded/deliverables/product/data/method.json",
+    "sha256": "7c9b8cf4c22822f41947fc7c251c3af0c46325a8bfd24df693e5264edb166d7b",
+    "bytes": 8880
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_frednet_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_frednet_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 0.6
+   }
+  ]
+ },
+ "g3p": {
+  "base": "rt2_g3p_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 34.4,
+  "files": {
+   "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_1/graded/deliverables/product/data/reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc",
+    "sha256": "3a01451970e3cc0c711bf56d0dd710c70a46d5cf86cc5015513cc5ae1c1b8727",
+    "bytes": 92106782
+   },
+   "in_situ_validation_summary.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_1/graded/deliverables/product/data/in_situ_validation_summary.csv",
+    "sha256": "5c3e742a2f196bf5e660f351ddb81e178b29012f34e30ee2b4ac6fe7b3bc57b7",
+    "bytes": 418
+   },
+   "validation_against_official_g3p.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_g3p_1/graded/deliverables/product/data/validation_against_official_g3p.csv",
+    "sha256": "ed74466648e378b3b6228d9d9e1fa836a082069ecd9d5819b735f2716f32dfb1",
+    "bytes": 21239
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_g3p_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_g3p_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 34.4
+   }
+  ]
+ },
+ "gcnet": {
+  "base": "r_gcnet",
+  "group": "curated",
+  "score": 0.6,
+  "seconds": 6.7,
+  "files": {
+   "gcnet_multistation_hourly.csv": {
+    "path": "examples/00_paper/2_reproduction/method_descriptions/data/runs/r_gcnet/graded/deliverables/product/data/gcnet_multistation_hourly.csv",
+    "sha256": "41c768ba079d3bac56477276f8a1fa84fa5450d110e534ef6818bba0b1eeee22",
+    "bytes": 3194272
+   }
+  },
+  "excluded_from_meta": [
+   "r_gcnet"
+  ],
+  "tried": [
+   {
+    "label": "r_gcnet",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 6.7
+   }
+  ]
+ },
+ "geofon": {
+  "base": "rt2_geofon_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 0.5,
+  "files": {
+   "energy-magnitude.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_geofon_1/graded/deliverables/product/data/energy-magnitude.csv",
+    "sha256": "fb19d965383cc42854bafa22c96d8b203960695b1cb755574a50e9870d676d44",
+    "bytes": 1304
+   },
+   "station-energy-magnitude.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_geofon_1/graded/deliverables/product/data/station-energy-magnitude.csv",
+    "sha256": "910b383512ba1069b4992101e1e6b6d935b16e4646251205e06b3721518171b8",
+    "bytes": 13516
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_geofon_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_geofon_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 0.5
+   }
+  ]
+ },
+ "lakes": {
+  "base": "rt2_lakes_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 49.4,
+  "files": {
+   "greenland_lake_annual_inventory.gpkg": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_1/graded/deliverables/product/data/greenland_lake_annual_inventory.gpkg",
+    "sha256": "15e7a2f30ccc40c3bb1363c0294e3eec36b39b2aab55a21d9f092fbb20351720",
+    "bytes": 110829568
+   },
+   "greenland_lake_area_change.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_1/graded/deliverables/product/data/greenland_lake_area_change.csv",
+    "sha256": "0038cfe99b15dd5c18def9bcd9943a0f6d917a736c8c052c6e591998fb82fa2f",
+    "bytes": 70713
+   },
+   "greenland_lake_surface_temperature.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lakes_1/graded/deliverables/product/data/greenland_lake_surface_temperature.csv",
+    "sha256": "e22c48ac9fff9ba2704dae035910e9835375e2404c9a3c276d28b1d56897223f",
+    "bytes": 388320
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_lakes_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_lakes_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 49.4
+   }
+  ]
+ },
+ "lucas": {
+  "base": "rt2_lucas_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 6.1,
+  "files": {
+   "lucas_crop_sequence_2012_2018.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_lucas_1/graded/deliverables/product/data/lucas_crop_sequence_2012_2018.csv",
+    "sha256": "b5ddaf7442481d35cff34c6144cb7845b2a206c5d9fa6eff1b00db3ef97f0f85",
+    "bytes": 2421807
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_lucas_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_lucas_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 6.1
+   }
+  ]
+ },
+ "nh_swe": {
+  "base": "rt2_nh_swe_1",
+  "group": "contract",
+  "score": 0.8,
+  "seconds": 2.7,
+  "files": {
+   "nh_swe_kuhtai.csv.gz": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_nh_swe_1/graded/deliverables/product/data/nh_swe_kuhtai.csv.gz",
+    "sha256": "d6893bfe126c8cf4fd4f4b388889cd1613da6c1bd85fca0e18b9f0dcf4ece161",
+    "bytes": 22404
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_nh_swe_1",
+   "lp_nh_swe_0#call1",
+   "lp_nh_swe_0#call2"
+  ],
+  "tried": [
+   {
+    "label": "rt2_nh_swe_1",
+    "recorded": 0.8,
+    "now": 0.8,
+    "seconds": 2.7
+   }
+  ]
+ },
+ "oxygen_qc": {
+  "base": "rt2_oxygen_qc_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 0.5,
+  "files": {
+   "qc_flags.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_oxygen_qc_1/graded/deliverables/product/data/qc_flags.csv",
+    "sha256": "cb0fc81b26dfa98aa59804b67c591407f2855151d74bd8b3f0817508b563e144",
+    "bytes": 23433
+   },
+   "qc_summary.csv": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_oxygen_qc_1/graded/deliverables/product/data/qc_summary.csv",
+    "sha256": "d8b6c5e7e54b8d7df08de74bce93592ba59be25447fcaf328e95ca31d3652e4e",
+    "bytes": 92
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_oxygen_qc_1",
+   "rt1_oxygen_qc_1",
+   "rt2_oxygen_qc_2"
+  ],
+  "tried": [
+   {
+    "label": "rt2_oxygen_qc_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 0.5
+   }
+  ]
+ },
+ "rea": {
+  "base": "rt2_rea_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 7.4,
+  "files": {
+   "rea_sos_2001_2020.tif": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables/product/data/rea_sos_2001_2020.tif",
+    "sha256": "12dfe684341f47ced8e6642d3996be2c77e9e38bdd7fcf76d0734b0e30ed9112",
+    "bytes": 2844313
+   },
+   "rea_eos_2001_2020.tif": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables/product/data/rea_eos_2001_2020.tif",
+    "sha256": "7e34a44092a8c7bbdbe3fd1c5765f42001557d0f10b2c2579faac2bffdd94fe7",
+    "bytes": 2878681
+   },
+   "rea_sos_uncertainty_2001_2020.tif": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables/product/data/rea_sos_uncertainty_2001_2020.tif",
+    "sha256": "d4d4e224cd52a6c61872aead63562e06edc2d0a4d5385d683b65932d18e99800",
+    "bytes": 2856608
+   },
+   "rea_eos_uncertainty_2001_2020.tif": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables/product/data/rea_eos_uncertainty_2001_2020.tif",
+    "sha256": "3a05bff0e6732cc080c1aee20f982f69c6add2ad59f97c94c5c5effb5c62e9a6",
+    "bytes": 2973902
+   },
+   "rea_qflag_2001_2020.tif": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_rea_1/graded/deliverables/product/data/rea_qflag_2001_2020.tif",
+    "sha256": "6034a31567d20e0eb606fb26025e77a72575a1a7744a76ab48e4e9d2f041e127",
+    "bytes": 231775
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_rea_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_rea_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 7.4
+   }
+  ]
+ },
+ "sea_ice": {
+  "base": "rt2_sea_ice_2",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 13.5,
+  "files": {
+   "sea_ice_age_2020-10-01.nc": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_sea_ice_2/graded/deliverables/product/data/sea_ice_age_2020-10-01.nc",
+    "sha256": "4a6c55d918b9577a512645a4c7f94da3c62e25d48d9d895ca66e54229d7118ae",
+    "bytes": 181853
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_sea_ice_2"
+  ],
+  "tried": [
+   {
+    "label": "rt2_sea_ice_2",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 13.5
+   }
+  ]
+ },
+ "spei12": {
+  "base": "rt2_spei12_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 10.9,
+  "files": {
+   "spei12.nc": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_spei12_1/graded/deliverables/product/data/spei12.nc",
+    "sha256": "c86f7429aeac6276233c1fb3c1ee9ec311d91d54094679fc4d57cd9b2ae2d409",
+    "bytes": 623992
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_spei12_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_spei12_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 10.9
+   }
+  ]
+ },
+ "twstore": {
+  "base": "rt2_twstore_1",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 38.8,
+  "files": {
+   "twstore_monthly_1984_2020.nc": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_twstore_1/graded/deliverables/product/data/twstore_monthly_1984_2020.nc",
+    "sha256": "abb5f3174a016b71ab8a478fe31f51911e9b3ba787e510625f46d705f0d9e3ba",
+    "bytes": 189900235
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_twstore_1"
+  ],
+  "tried": [
+   {
+    "label": "rt2_twstore_1",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 38.8
+   }
+  ]
+ },
+ "visea": {
+  "base": "rt2_visea_2",
+  "group": "contract",
+  "score": 0.6,
+  "seconds": 12.4,
+  "files": {
+   "visea_et.nc": {
+    "path": "examples/00_paper/2_reproduction/runs/data/repeated/runs/rt2_visea_2/graded/deliverables/product/data/visea_et.nc",
+    "sha256": "3bcbedd7d38e764620c187b8537457f8065efe4b2d2db5f7f52cfff320e7bb30",
+    "bytes": 20292
+   }
+  },
+  "excluded_from_meta": [
+   "rt2_visea_2"
+  ],
+  "tried": [
+   {
+    "label": "rt2_visea_2",
+    "recorded": 0.6,
+    "now": 0.6,
+    "seconds": 12.4
+   }
+  ]
+ }
+}

@@ -1,0 +1,362 @@
+{
+ "rt2_spei12_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_spei12_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_spei12_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_visea_1": {
+  "score": 0.4,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_visea_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_visea_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_bec_1": {
+  "score": 0.8,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_bec_2": {
+  "score": 0.8,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_bec_3": {
+  "score": 0.8,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_nh_swe_1": {
+  "score": 0.8,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_nh_swe_2": {
+  "score": 0.8,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_nh_swe_3": {
+  "score": 0.4,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_sea_ice_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_sea_ice_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_sea_ice_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_engps_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_engps_2": {
+  "score": 0.2,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_engps_3": {
+  "score": 0.2,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_rea_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_rea_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_rea_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_oxygen_qc_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_oxygen_qc_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_oxygen_qc_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_gcnet_1": {
+  "score": 0.0,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_gcnet_2": {
+  "score": 0.4,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_gcnet_3": {
+  "score": 0.0,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": false,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lakes_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lakes_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lakes_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_frednet_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": false,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": false
+ },
+ "rt2_frednet_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": false,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_frednet_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_g3p_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_g3p_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_g3p_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_twstore_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_twstore_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_twstore_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lucas_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lucas_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_lucas_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_geofon_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_geofon_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ },
+ "rt2_geofon_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "executable": true,
+  "regenerable": true,
+  "environment_record": true,
+  "portable": true
+ }
+}

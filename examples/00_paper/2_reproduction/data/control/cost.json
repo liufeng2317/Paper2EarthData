@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "sessions": 15,
+  "median_minutes": 6.88,
+  "median_input_tokens": 1465281
+ },
+ "sessions": [
+  {
+   "run": "rt1_spei12_1",
+   "case": "spei12",
+   "minutes": 4.13,
+   "input_tokens": 493495,
+   "cached_input_tokens": 466432,
+   "output_tokens": 9811,
+   "reasoning_output_tokens": 2281
+  },
+  {
+   "run": "rt1_visea_1",
+   "case": "visea",
+   "minutes": 5.8,
+   "input_tokens": 991250,
+   "cached_input_tokens": 928768,
+   "output_tokens": 18273,
+   "reasoning_output_tokens": 2927
+  },
+  {
+   "run": "rt1_bec_1",
+   "case": "bec",
+   "minutes": 5.72,
+   "input_tokens": 450321,
+   "cached_input_tokens": 428416,
+   "output_tokens": 13274,
+   "reasoning_output_tokens": 2446
+  },
+  {
+   "run": "rt1_nh_swe_1",
+   "case": "nh_swe",
+   "minutes": 6.25,
+   "input_tokens": 1152423,
+   "cached_input_tokens": 1111296,
+   "output_tokens": 17543,
+   "reasoning_output_tokens": 3311
+  },
+  {
+   "run": "rt1_sea_ice_1",
+   "case": "sea_ice",
+   "minutes": 6.98,
+   "input_tokens": 1647573,
+   "cached_input_tokens": 1609344,
+   "output_tokens": 17353,
+   "reasoning_output_tokens": 3120
+  },
+  {
+   "run": "rt1_engps_1",
+   "case": "engps",
+   "minutes": 15.83,
+   "input_tokens": 2512289,
+   "cached_input_tokens": 2452992,
+   "output_tokens": 20603,
+   "reasoning_output_tokens": 5281
+  },
+  {
+   "run": "rt1_rea_1",
+   "case": "rea",
+   "minutes": 4.87,
+   "input_tokens": 1784794,
+   "cached_input_tokens": 1731328,
+   "output_tokens": 16035,
+   "reasoning_output_tokens": 2812
+  },
+  {
+   "run": "rt1_oxygen_qc_1",
+   "case": "oxygen_qc",
+   "minutes": 5.33,
+   "input_tokens": 1006259,
+   "cached_input_tokens": 955904,
+   "output_tokens": 15648,
+   "reasoning_output_tokens": 3143
+  },
+  {
+   "run": "rt1_gcnet_1",
+   "case": "gcnet",
+   "minutes": 6.88,
+   "input_tokens": 1228662,
+   "cached_input_tokens": 1169792,
+   "output_tokens": 16711,
+   "reasoning_output_tokens": 3680
+  },
+  {
+   "run": "rt1_lakes_1",
+   "case": "lakes",
+   "minutes": 22.65,
+   "input_tokens": 2588408,
+   "cached_input_tokens": 2540288,
+   "output_tokens": 21214,
+   "reasoning_output_tokens": 3712
+  },
+  {
+   "run": "rt1_frednet_1",
+   "case": "frednet",
+   "minutes": 6.13,
+   "input_tokens": 1465281,
+   "cached_input_tokens": 1411456,
+   "output_tokens": 16970,
+   "reasoning_output_tokens": 3596
+  },
+  {
+   "run": "rt1_g3p_1",
+   "case": "g3p",
+   "minutes": 11.62,
+   "input_tokens": 1758224,
+   "cached_input_tokens": 1702912,
+   "output_tokens": 18444,
+   "reasoning_output_tokens": 2633
+  },
+  {
+   "run": "rt1_twstore_1",
+   "case": "twstore",
+   "minutes": 8.18,
+   "input_tokens": 1449445,
+   "cached_input_tokens": 1399424,
+   "output_tokens": 20933,
+   "reasoning_output_tokens": 3574
+  },
+  {
+   "run": "rt1_lucas_1",
+   "case": "lucas",
+   "minutes": 21.98,
+   "input_tokens": 2217022,
+   "cached_input_tokens": 2169600,
+   "output_tokens": 18975,
+   "reasoning_output_tokens": 4690
+  },
+  {
+   "run": "rt1_geofon_1",
+   "case": "geofon",
+   "minutes": 8.45,
+   "input_tokens": 1962770,
+   "cached_input_tokens": 1899648,
+   "output_tokens": 18018,
+   "reasoning_output_tokens": 3794
+  }
+ ]
+}

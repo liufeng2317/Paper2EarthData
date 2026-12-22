@@ -1,0 +1,107 @@
+{
+ "case": "sea_ice",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_sea_ice_2",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "ec290951752f67558aad64aedfb3419a1ba2212856ef215eefbf87c659a1e9e7"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "61a418ad550fd78041c992b608a4f1dfd1953a498d79a3843b55a980785689d1"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "05beed2149a4f0f2188930dc6afa5e9a6e27dbcf8d61ac75f648b6193a42e049"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "b955689e4517af9073b3a5d4235ac31f3ea8416bebb16eb43b74a5dbe08e2225"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "9c0553ec39037936b0f6fde966430fab31bb5bdb71fc4f7c056a25b0792ea7ba"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "f26b2b26bb1a57698b65ad01a5824cde905411cd72575ecd94948c8d081723d8"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "8ad77148d00a36e69f0298bc5421c6c9c3e134c06d6ee05b27b22de753f7ffcb"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "713149cb7dda33649f029e783968f5fc9d8ee2c108dd4ef91d9d5752c5e12c91"
+   }
+  },
+  {
+   "id": "space_shift_weak_medium",
+   "family": "space_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "94cf1ef37c4ad90a9f46a72f74eebfe12b2824c1f9dad2677d2db40d92ddd59d"
+   }
+  },
+  {
+   "id": "space_shift_medium_strong",
+   "family": "space_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "c451550604793b973f0346c37f5a35a59477a6d0ad67c05ab619fe633015c36f"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "sea_ice_age_2020-10-01.nc": "f53d2faace50d6d69ccb33cb3a3d82ed54597dc8df16baa5c2c22d9a06a96c68"
+   }
+  }
+ ]
+}

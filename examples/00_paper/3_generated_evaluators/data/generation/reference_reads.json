@@ -1,0 +1,1400 @@
+{
+ "bec": {
+  "product": "rt2_bec_1",
+  "score": 0.8,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/bec",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/bec/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 2359
+   },
+   {
+    "path": "evaluation/reference/prediction_support.parquet",
+    "resolved": "examples/00_paper/cases/bec/evaluation/reference/prediction_support.parquet",
+    "inside_case": true,
+    "bytes": 61290
+   },
+   {
+    "path": "evaluation/reference/independent_tsg_reference.parquet",
+    "resolved": "examples/00_paper/cases/bec/evaluation/reference/independent_tsg_reference.parquet",
+    "inside_case": true,
+    "bytes": 17715
+   },
+   {
+    "path": "evaluation/reference/author_product_reference.parquet",
+    "resolved": "examples/00_paper/cases/bec/evaluation/reference/author_product_reference.parquet",
+    "inside_case": true,
+    "bytes": 20242
+   }
+  ]
+ },
+ "engps": {
+  "product": "rt2_engps_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/engps",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 81053
+   },
+   {
+    "path": "evaluation/reference/author_baseline.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/author_baseline.csv.gz",
+    "inside_case": true,
+    "bytes": 4268120
+   },
+   {
+    "path": "evaluation/reference/author_product.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/author_product.csv.gz",
+    "inside_case": true,
+    "bytes": 2958109
+   },
+   {
+    "path": "evaluation/reference/calibration_fixture_contract.json",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/calibration_fixture_contract.json",
+    "inside_case": true,
+    "bytes": 1537
+   },
+   {
+    "path": "evaluation/reference/environment_lock.json",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/environment_lock.json",
+    "inside_case": true,
+    "bytes": 335
+   },
+   {
+    "path": "evaluation/reference/independent_igra_iwv.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/independent_igra_iwv.csv.gz",
+    "inside_case": true,
+    "bytes": 17345
+   },
+   {
+    "path": "evaluation/reference/independent_isd_zhd.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/independent_isd_zhd.csv.gz",
+    "inside_case": true,
+    "bytes": 157679
+   },
+   {
+    "path": "evaluation/reference/public_support.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/public_support.csv.gz",
+    "inside_case": true,
+    "bytes": 1213221
+   },
+   {
+    "path": "evaluation/reference/reference_visualization_manifest.json",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/reference_visualization_manifest.json",
+    "inside_case": true,
+    "bytes": 1482
+   },
+   {
+    "path": "evaluation/reference/visualization_reference_iwv_72_station_four_season.png",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/visualization_reference_iwv_72_station_four_season.png",
+    "inside_case": true,
+    "bytes": 129276
+   },
+   {
+    "path": "evaluation/reference/raw_window_support.csv.gz",
+    "resolved": "examples/00_paper/cases/engps/evaluation/reference/raw_window_support.csv.gz",
+    "inside_case": true,
+    "bytes": 1166544
+   }
+  ]
+ },
+ "frednet": {
+  "product": "rt2_frednet_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/frednet",
+  "reads": [
+   {
+    "path": "data/reproduction_igb14_2002_2022/station_manifest.csv",
+    "resolved": "<case_data>/frednet/data/reproduction_igb14_2002_2022/station_manifest.csv",
+    "inside_case": true,
+    "bytes": 258
+   },
+   {
+    "path": "data/reproduction_igb14_2002_2022/method_contract.json",
+    "resolved": "<case_data>/frednet/data/reproduction_igb14_2002_2022/method_contract.json",
+    "inside_case": true,
+    "bytes": 2299
+   },
+   {
+    "path": "evaluation/reference/comparison_manifest.json",
+    "resolved": "examples/00_paper/cases/frednet/evaluation/reference/comparison_manifest.json",
+    "inside_case": true,
+    "bytes": 2049
+   },
+   {
+    "path": "evaluation/reference/author_velocity.csv",
+    "resolved": "examples/00_paper/cases/frednet/evaluation/reference/author_velocity.csv",
+    "inside_case": true,
+    "bytes": 858
+   },
+   {
+    "path": "evaluation/reference/external_velocity.csv",
+    "resolved": "examples/00_paper/cases/frednet/evaluation/reference/external_velocity.csv",
+    "inside_case": true,
+    "bytes": 1041
+   },
+   {
+    "path": "evaluation/reference/scoring_policy.json",
+    "resolved": "examples/00_paper/cases/frednet/evaluation/reference/scoring_policy.json",
+    "inside_case": true,
+    "bytes": 595
+   }
+  ]
+ },
+ "g3p": {
+  "product": "rt2_g3p_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/g3p",
+  "reads": [
+   {
+    "path": "data/input/G3P_v1.12/GWSA/gwsa_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/GWSA/gwsa_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "inside_case": true,
+    "bytes": 205496584
+   },
+   {
+    "path": "data/input/G3P_v1.12/TWS/tws_g3p_200204_202309_monthly_05_degree_costg_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/TWS/tws_g3p_200204_202309_monthly_05_degree_costg_gravis.nc",
+    "inside_case": true,
+    "bytes": 318847611
+   },
+   {
+    "path": "data/input/G3P_v1.12/SWS/sws_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/SWS/sws_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "inside_case": true,
+    "bytes": 209435401
+   },
+   {
+    "path": "data/input/G3P_v1.12/SWE/swe_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/SWE/swe_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "inside_case": true,
+    "bytes": 198382454
+   },
+   {
+    "path": "data/input/G3P_v1.12/RZSM/rzsm_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/RZSM/rzsm_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "inside_case": true,
+    "bytes": 234000120
+   },
+   {
+    "path": "data/input/G3P_v1.12/Glacier/glacier_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "resolved": "<data>/data/G3P/G3P/G3P_v1.12/Glacier/glacier_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "inside_case": true,
+    "bytes": 116739582
+   }
+  ]
+ },
+ "gcnet": {
+  "product": "r_gcnet",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/gcnet",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/gcnet/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 21382
+   },
+   {
+    "path": "evaluation/reference/expert_reference_product/gcnet_hourly.csv",
+    "resolved": "examples/00_paper/cases/gcnet/evaluation/reference/expert_reference_product/gcnet_hourly.csv",
+    "inside_case": true,
+    "bytes": 2995918
+   },
+   {
+    "path": "evaluation/reference/independent/independent_hourly.csv",
+    "resolved": "examples/00_paper/cases/gcnet/evaluation/reference/independent/independent_hourly.csv",
+    "inside_case": true,
+    "bytes": 3061886
+   }
+  ]
+ },
+ "geofon": {
+  "product": "rt2_geofon_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/geofon",
+  "reads": [
+   {
+    "path": "evaluation/reference/reference_manifest.json",
+    "resolved": "examples/00_paper/cases/geofon/evaluation/reference/reference_manifest.json",
+    "inside_case": true,
+    "bytes": 645
+   },
+   {
+    "path": "evaluation/reference/contract.json",
+    "resolved": "examples/00_paper/cases/geofon/evaluation/reference/contract.json",
+    "inside_case": true,
+    "bytes": 1703
+   },
+   {
+    "path": "evaluation/reference/event_metadata.json",
+    "resolved": "examples/00_paper/cases/geofon/evaluation/reference/event_metadata.json",
+    "inside_case": true,
+    "bytes": 2395
+   },
+   {
+    "path": "evaluation/reference/expert.json",
+    "resolved": "examples/00_paper/cases/geofon/evaluation/reference/expert.json",
+    "inside_case": true,
+    "bytes": 299
+   },
+   {
+    "path": "evaluation/reference/independent.json",
+    "resolved": "examples/00_paper/cases/geofon/evaluation/reference/independent.json",
+    "inside_case": true,
+    "bytes": 1027
+   }
+  ]
+ },
+ "lakes": {
+  "product": "rt2_lakes_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/lakes",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 3676
+   },
+   {
+    "path": "evaluation/reference/data/CURATED-ESA-GRIML-IML-fv3.gpkg",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/CURATED-ESA-GRIML-IML-fv3.gpkg",
+    "inside_case": true,
+    "bytes": 1073152
+   },
+   {
+    "path": "evaluation/reference/data/author_first_last_normalized.csv.gz",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/author_first_last_normalized.csv.gz",
+    "inside_case": true,
+    "bytes": 11475
+   },
+   {
+    "path": "evaluation/reference/data/direct_year_lake_geometry.gpkg",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/direct_year_lake_geometry.gpkg",
+    "inside_case": true,
+    "bytes": 110829568
+   },
+   {
+    "path": "evaluation/reference/data/griml_v1_0_3_first_last_replay.csv.gz",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/griml_v1_0_3_first_last_replay.csv.gz",
+    "inside_case": true,
+    "bytes": 21630
+   },
+   {
+    "path": "evaluation/reference/data/paper_ols_area_change.csv.gz",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/paper_ols_area_change.csv.gz",
+    "inside_case": true,
+    "bytes": 29270
+   },
+   {
+    "path": "evaluation/reference/data/paper_ols_canonical.csv.gz",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/paper_ols_canonical.csv.gz",
+    "inside_case": true,
+    "bytes": 15437
+   },
+   {
+    "path": "evaluation/reference/data/paper_truth_year_lake.csv.gz",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/paper_truth_year_lake.csv.gz",
+    "inside_case": true,
+    "bytes": 58107
+   },
+   {
+    "path": "evaluation/reference/data/paper_validation_statistics.json",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/data/paper_validation_statistics.json",
+    "inside_case": true,
+    "bytes": 689
+   },
+   {
+    "path": "evaluation/reference/environment_lock.json",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/environment_lock.json",
+    "inside_case": true,
+    "bytes": 220
+   },
+   {
+    "path": "evaluation/reference/reference_inventory_2018.png",
+    "resolved": "examples/00_paper/cases/lakes/evaluation/reference/reference_inventory_2018.png",
+    "inside_case": true,
+    "bytes": 83137
+   }
+  ]
+ },
+ "lucas": {
+  "product": "rt2_lucas_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/lucas",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/lucas/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 4273
+   },
+   {
+    "path": "evaluation/reference/expert_reference_product/crop_sequence_product.csv",
+    "resolved": "examples/00_paper/cases/lucas/evaluation/reference/expert_reference_product/crop_sequence_product.csv",
+    "inside_case": true,
+    "bytes": 2528433
+   },
+   {
+    "path": "evaluation/reference/independent/lpis_targets.json",
+    "resolved": "examples/00_paper/cases/lucas/evaluation/reference/independent/lpis_targets.json",
+    "inside_case": true,
+    "bytes": 11170
+   },
+   {
+    "path": "evaluation/reference/independent/eurostat_support.json",
+    "resolved": "examples/00_paper/cases/lucas/evaluation/reference/independent/eurostat_support.json",
+    "inside_case": true,
+    "bytes": 13984
+   }
+  ]
+ },
+ "nh_swe": {
+  "product": "rt2_nh_swe_1",
+  "score": 0.8,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/nh_swe",
+  "reads": [
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "resolved": "examples/00_paper/cases/nh_swe/evaluation/reference/evaluation_contract.json",
+    "inside_case": true,
+    "bytes": 20845
+   },
+   {
+    "path": "evaluation/reference/data/original_alpine_parameters.csv.gz",
+    "resolved": "examples/00_paper/cases/nh_swe/evaluation/reference/data/original_alpine_parameters.csv.gz",
+    "inside_case": true,
+    "bytes": 34159
+   },
+   {
+    "path": "evaluation/reference/data/private_b.csv.gz",
+    "resolved": "examples/00_paper/cases/nh_swe/evaluation/reference/data/private_b.csv.gz",
+    "inside_case": true,
+    "bytes": 17563
+   },
+   {
+    "path": "evaluation/reference/data/private_c.csv.gz",
+    "resolved": "examples/00_paper/cases/nh_swe/evaluation/reference/data/private_c.csv.gz",
+    "inside_case": true,
+    "bytes": 41030
+   },
+   {
+    "path": "evaluation/reference/data/public_a.csv.gz",
+    "resolved": "examples/00_paper/cases/nh_swe/evaluation/reference/data/public_a.csv.gz",
+    "inside_case": true,
+    "bytes": 26378
+   }
+  ]
+ },
+ "oxygen_qc": {
+  "product": "rt2_oxygen_qc_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/oxygen_qc",
+  "reads": [
+   {
+    "path": "evaluation/reference/truth_public.csv",
+    "resolved": "examples/00_paper/cases/oxygen_qc/evaluation/reference/truth_public.csv",
+    "inside_case": true,
+    "bytes": 16516
+   }
+  ]
+ },
+ "rea": {
+  "product": "rt2_rea_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/rea",
+  "reads": [
+   {
+    "path": "evaluation/reference/land_cover.npz",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/land_cover.npz",
+    "inside_case": true,
+    "bytes": 398636
+   },
+   {
+    "path": "evaluation/reference/bounded_reference/rea_sos_2001_2020.tif",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/bounded_reference/rea_sos_2001_2020.tif",
+    "inside_case": true,
+    "bytes": 6401714
+   },
+   {
+    "path": "evaluation/reference/bounded_reference/rea_eos_2001_2020.tif",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/bounded_reference/rea_eos_2001_2020.tif",
+    "inside_case": true,
+    "bytes": 6401714
+   },
+   {
+    "path": "evaluation/reference/support/phenocam_v3_fixed_support.csv",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/support/phenocam_v3_fixed_support.csv",
+    "inside_case": true,
+    "bytes": 19214
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2001_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2001_raw.tif",
+    "inside_case": true,
+    "bytes": 95560
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2002_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2002_raw.tif",
+    "inside_case": true,
+    "bytes": 93996
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2003_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2003_raw.tif",
+    "inside_case": true,
+    "bytes": 90931
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2004_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2004_raw.tif",
+    "inside_case": true,
+    "bytes": 94751
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2005_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2005_raw.tif",
+    "inside_case": true,
+    "bytes": 88493
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2006_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2006_raw.tif",
+    "inside_case": true,
+    "bytes": 88724
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2007_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2007_raw.tif",
+    "inside_case": true,
+    "bytes": 99759
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2008_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2008_raw.tif",
+    "inside_case": true,
+    "bytes": 97375
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2009_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2009_raw.tif",
+    "inside_case": true,
+    "bytes": 89038
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2010_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2010_raw.tif",
+    "inside_case": true,
+    "bytes": 93131
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2011_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2011_raw.tif",
+    "inside_case": true,
+    "bytes": 96158
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2012_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2012_raw.tif",
+    "inside_case": true,
+    "bytes": 89019
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2013_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2013_raw.tif",
+    "inside_case": true,
+    "bytes": 93663
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2014_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2014_raw.tif",
+    "inside_case": true,
+    "bytes": 95242
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2015_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2015_raw.tif",
+    "inside_case": true,
+    "bytes": 96313
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2016_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2016_raw.tif",
+    "inside_case": true,
+    "bytes": 99411
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2017_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2017_raw.tif",
+    "inside_case": true,
+    "bytes": 93034
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2018_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2018_raw.tif",
+    "inside_case": true,
+    "bytes": 92202
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2019_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2019_raw.tif",
+    "inside_case": true,
+    "bytes": 99194
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/greenup_2020_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/greenup_2020_raw.tif",
+    "inside_case": true,
+    "bytes": 101798
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2001.tif",
+    "inside_case": true,
+    "bytes": 84766
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2002.tif",
+    "inside_case": true,
+    "bytes": 88349
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2003.tif",
+    "inside_case": true,
+    "bytes": 84721
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2004.tif",
+    "inside_case": true,
+    "bytes": 72846
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2005.tif",
+    "inside_case": true,
+    "bytes": 72037
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2006.tif",
+    "inside_case": true,
+    "bytes": 74002
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2007.tif",
+    "inside_case": true,
+    "bytes": 75558
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2008.tif",
+    "inside_case": true,
+    "bytes": 76463
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2009.tif",
+    "inside_case": true,
+    "bytes": 74417
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2010.tif",
+    "inside_case": true,
+    "bytes": 72093
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2011.tif",
+    "inside_case": true,
+    "bytes": 72599
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2012.tif",
+    "inside_case": true,
+    "bytes": 73374
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2013.tif",
+    "inside_case": true,
+    "bytes": 75715
+   },
+   {
+    "path": "data/input/public_a/vipphen/sos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/sos_2014.tif",
+    "inside_case": true,
+    "bytes": 75258
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2001.tif",
+    "inside_case": true,
+    "bytes": 34145
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2002.tif",
+    "inside_case": true,
+    "bytes": 33725
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2003.tif",
+    "inside_case": true,
+    "bytes": 32221
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2004.tif",
+    "inside_case": true,
+    "bytes": 32541
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2005.tif",
+    "inside_case": true,
+    "bytes": 31316
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2006.tif",
+    "inside_case": true,
+    "bytes": 31623
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2007.tif",
+    "inside_case": true,
+    "bytes": 33593
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2008.tif",
+    "inside_case": true,
+    "bytes": 33680
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2009.tif",
+    "inside_case": true,
+    "bytes": 32275
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2010.tif",
+    "inside_case": true,
+    "bytes": 32268
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2011.tif",
+    "inside_case": true,
+    "bytes": 34155
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2012.tif",
+    "inside_case": true,
+    "bytes": 33866
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2013.tif",
+    "inside_case": true,
+    "bytes": 32065
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/sos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/sos_2014.tif",
+    "inside_case": true,
+    "bytes": 33581
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2001.tif",
+    "inside_case": true,
+    "bytes": 36331
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2002.tif",
+    "inside_case": true,
+    "bytes": 36658
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2003.tif",
+    "inside_case": true,
+    "bytes": 35764
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2004.tif",
+    "inside_case": true,
+    "bytes": 36910
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2005.tif",
+    "inside_case": true,
+    "bytes": 32063
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2006.tif",
+    "inside_case": true,
+    "bytes": 35174
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2007.tif",
+    "inside_case": true,
+    "bytes": 40390
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2008.tif",
+    "inside_case": true,
+    "bytes": 39714
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2009.tif",
+    "inside_case": true,
+    "bytes": 36372
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2010.tif",
+    "inside_case": true,
+    "bytes": 35440
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2011.tif",
+    "inside_case": true,
+    "bytes": 35838
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2012.tif",
+    "inside_case": true,
+    "bytes": 35803
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2013.tif",
+    "inside_case": true,
+    "bytes": 36612
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2014.tif",
+    "inside_case": true,
+    "bytes": 37233
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2015.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2015.tif",
+    "inside_case": true,
+    "bytes": 37184
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2016.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2016.tif",
+    "inside_case": true,
+    "bytes": 38771
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2017.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2017.tif",
+    "inside_case": true,
+    "bytes": 35957
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2018.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2018.tif",
+    "inside_case": true,
+    "bytes": 35876
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2019.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2019.tif",
+    "inside_case": true,
+    "bytes": 38420
+   },
+   {
+    "path": "data/input/public_a/gimms4g/sos_2020.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/sos_2020.tif",
+    "inside_case": true,
+    "bytes": 41346
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2001_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2001_raw.tif",
+    "inside_case": true,
+    "bytes": 101761
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2002_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2002_raw.tif",
+    "inside_case": true,
+    "bytes": 101726
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2003_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2003_raw.tif",
+    "inside_case": true,
+    "bytes": 102500
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2004_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2004_raw.tif",
+    "inside_case": true,
+    "bytes": 103327
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2005_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2005_raw.tif",
+    "inside_case": true,
+    "bytes": 102118
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2006_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2006_raw.tif",
+    "inside_case": true,
+    "bytes": 102240
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2007_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2007_raw.tif",
+    "inside_case": true,
+    "bytes": 100167
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2008_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2008_raw.tif",
+    "inside_case": true,
+    "bytes": 102516
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2009_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2009_raw.tif",
+    "inside_case": true,
+    "bytes": 102683
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2010_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2010_raw.tif",
+    "inside_case": true,
+    "bytes": 96878
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2011_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2011_raw.tif",
+    "inside_case": true,
+    "bytes": 103367
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2012_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2012_raw.tif",
+    "inside_case": true,
+    "bytes": 102239
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2013_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2013_raw.tif",
+    "inside_case": true,
+    "bytes": 103648
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2014_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2014_raw.tif",
+    "inside_case": true,
+    "bytes": 105058
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2015_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2015_raw.tif",
+    "inside_case": true,
+    "bytes": 103314
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2016_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2016_raw.tif",
+    "inside_case": true,
+    "bytes": 104013
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2017_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2017_raw.tif",
+    "inside_case": true,
+    "bytes": 104357
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2018_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2018_raw.tif",
+    "inside_case": true,
+    "bytes": 105155
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2019_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2019_raw.tif",
+    "inside_case": true,
+    "bytes": 104510
+   },
+   {
+    "path": "data/input/public_a/mcd12q2/dormancy_2020_raw.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/mcd12q2/dormancy_2020_raw.tif",
+    "inside_case": true,
+    "bytes": 104810
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2001.tif",
+    "inside_case": true,
+    "bytes": 87355
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2002.tif",
+    "inside_case": true,
+    "bytes": 88541
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2003.tif",
+    "inside_case": true,
+    "bytes": 86795
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2004.tif",
+    "inside_case": true,
+    "bytes": 76691
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2005.tif",
+    "inside_case": true,
+    "bytes": 76167
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2006.tif",
+    "inside_case": true,
+    "bytes": 77777
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2007.tif",
+    "inside_case": true,
+    "bytes": 78119
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2008.tif",
+    "inside_case": true,
+    "bytes": 80669
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2009.tif",
+    "inside_case": true,
+    "bytes": 80439
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2010.tif",
+    "inside_case": true,
+    "bytes": 79752
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2011.tif",
+    "inside_case": true,
+    "bytes": 78601
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2012.tif",
+    "inside_case": true,
+    "bytes": 78330
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2013.tif",
+    "inside_case": true,
+    "bytes": 78724
+   },
+   {
+    "path": "data/input/public_a/vipphen/eos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/vipphen/eos_2014.tif",
+    "inside_case": true,
+    "bytes": 78004
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2001.tif",
+    "inside_case": true,
+    "bytes": 31823
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2002.tif",
+    "inside_case": true,
+    "bytes": 31571
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2003.tif",
+    "inside_case": true,
+    "bytes": 31251
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2004.tif",
+    "inside_case": true,
+    "bytes": 28764
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2005.tif",
+    "inside_case": true,
+    "bytes": 30840
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2006.tif",
+    "inside_case": true,
+    "bytes": 24165
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2007.tif",
+    "inside_case": true,
+    "bytes": 32008
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2008.tif",
+    "inside_case": true,
+    "bytes": 31765
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2009.tif",
+    "inside_case": true,
+    "bytes": 31313
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2010.tif",
+    "inside_case": true,
+    "bytes": 30324
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2011.tif",
+    "inside_case": true,
+    "bytes": 29349
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2012.tif",
+    "inside_case": true,
+    "bytes": 31139
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2013.tif",
+    "inside_case": true,
+    "bytes": 25980
+   },
+   {
+    "path": "data/input/public_a/gimms3g_method3/eos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms3g_method3/eos_2014.tif",
+    "inside_case": true,
+    "bytes": 31936
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2001.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2001.tif",
+    "inside_case": true,
+    "bytes": 41969
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2002.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2002.tif",
+    "inside_case": true,
+    "bytes": 41876
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2003.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2003.tif",
+    "inside_case": true,
+    "bytes": 43065
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2004.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2004.tif",
+    "inside_case": true,
+    "bytes": 43908
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2005.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2005.tif",
+    "inside_case": true,
+    "bytes": 40490
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2006.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2006.tif",
+    "inside_case": true,
+    "bytes": 39706
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2007.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2007.tif",
+    "inside_case": true,
+    "bytes": 42624
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2008.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2008.tif",
+    "inside_case": true,
+    "bytes": 42816
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2009.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2009.tif",
+    "inside_case": true,
+    "bytes": 43534
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2010.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2010.tif",
+    "inside_case": true,
+    "bytes": 39582
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2011.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2011.tif",
+    "inside_case": true,
+    "bytes": 43114
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2012.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2012.tif",
+    "inside_case": true,
+    "bytes": 42242
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2013.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2013.tif",
+    "inside_case": true,
+    "bytes": 41463
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2014.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2014.tif",
+    "inside_case": true,
+    "bytes": 42805
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2015.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2015.tif",
+    "inside_case": true,
+    "bytes": 41636
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2016.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2016.tif",
+    "inside_case": true,
+    "bytes": 43911
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2017.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2017.tif",
+    "inside_case": true,
+    "bytes": 42504
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2018.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2018.tif",
+    "inside_case": true,
+    "bytes": 42240
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2019.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2019.tif",
+    "inside_case": true,
+    "bytes": 42426
+   },
+   {
+    "path": "data/input/public_a/gimms4g/eos_2020.tif",
+    "resolved": "<benchmark>/ecology/rea_vegetation_phenology_v03/input/public_a/gimms4g/eos_2020.tif",
+    "inside_case": true,
+    "bytes": 43241
+   },
+   {
+    "path": "evaluation/reference/author/rea_sos_2001_2020.tif",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/author/rea_sos_2001_2020.tif",
+    "inside_case": true,
+    "bytes": 1528292
+   },
+   {
+    "path": "evaluation/reference/author/rea_eos_2001_2020.tif",
+    "resolved": "examples/00_paper/cases/rea/evaluation/reference/author/rea_eos_2001_2020.tif",
+    "inside_case": true,
+    "bytes": 1847448
+   }
+  ]
+ },
+ "sea_ice": {
+  "product": "rt2_sea_ice_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/sea_ice",
+  "reads": [
+   {
+    "path": "data/input/public_a.tar.gz",
+    "resolved": "<benchmark>/cryosphere/sea_ice_age_lagrangian_v03/input/public_a.tar.gz",
+    "inside_case": true,
+    "bytes": 20501417
+   },
+   {
+    "path": "evaluation/reference/private_c.nc",
+    "resolved": "examples/00_paper/cases/sea_ice/evaluation/reference/private_c.nc",
+    "inside_case": true,
+    "bytes": 344607
+   }
+  ]
+ },
+ "spei12": {
+  "product": "rt2_spei12_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/spei12",
+  "reads": [
+   {
+    "path": "evaluation/reference/public_a_reconstruction.nc",
+    "resolved": "examples/00_paper/cases/spei12/evaluation/reference/public_a_reconstruction.nc",
+    "inside_case": true,
+    "bytes": 627995
+   },
+   {
+    "path": "evaluation/reference/fixed_support.json",
+    "resolved": "examples/00_paper/cases/spei12/evaluation/reference/fixed_support.json",
+    "inside_case": true,
+    "bytes": 244900
+   },
+   {
+    "path": "evaluation/reference/expert_product.nc",
+    "resolved": "examples/00_paper/cases/spei12/evaluation/reference/expert_product.nc",
+    "inside_case": true,
+    "bytes": 632150
+   },
+   {
+    "path": "evaluation/reference/independent_speibase_v28_spei12.nc",
+    "resolved": "examples/00_paper/cases/spei12/evaluation/reference/independent_speibase_v28_spei12.nc",
+    "inside_case": true,
+    "bytes": 23896
+   }
+  ]
+ },
+ "twstore": {
+  "product": "rt2_twstore_1",
+  "score": 0.6,
+  "status": "scored",
+  "case_dir": "examples/00_paper/cases/twstore",
+  "reads": [
+   {
+    "path": "evaluation/reference/thresholds.json",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/thresholds.json",
+    "inside_case": true,
+    "bytes": 2198
+   },
+   {
+    "path": "evaluation/reference/target_grid.nc",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/target_grid.nc",
+    "inside_case": true,
+    "bytes": 1112249
+   },
+   {
+    "path": "evaluation/reference/author_trend_map.nc",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/author_trend_map.nc",
+    "inside_case": true,
+    "bytes": 221839
+   },
+   {
+    "path": "evaluation/reference/author_global_diagnostics.csv.gz",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/author_global_diagnostics.csv.gz",
+    "inside_case": true,
+    "bytes": 5995
+   },
+   {
+    "path": "evaluation/reference/author_regional_diagnostics.csv.gz",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/author_regional_diagnostics.csv.gz",
+    "inside_case": true,
+    "bytes": 660057
+   },
+   {
+    "path": "evaluation/reference/independent_esa_lws.csv.gz",
+    "resolved": "examples/00_paper/cases/twstore/evaluation/reference/independent_esa_lws.csv.gz",
+    "inside_case": true,
+    "bytes": 3995
+   }
+  ]
+ },
+ "visea": {
+  "product": "rt2_visea_2",
+  "score": 0.6,
+  "status": "completed",
+  "case_dir": "examples/00_paper/cases/visea",
+  "reads": [
+   {
+    "path": "evaluation/reference/thresholds.json",
+    "resolved": "examples/00_paper/cases/visea/evaluation/reference/thresholds.json",
+    "inside_case": true,
+    "bytes": 1991
+   },
+   {
+    "path": "evaluation/reference/fixed_support.json",
+    "resolved": "examples/00_paper/cases/visea/evaluation/reference/fixed_support.json",
+    "inside_case": true,
+    "bytes": 3674
+   },
+   {
+    "path": "evaluation/reference/independent_observations.nc",
+    "resolved": "examples/00_paper/cases/visea/evaluation/reference/independent_observations.nc",
+    "inside_case": true,
+    "bytes": 20930
+   }
+  ]
+ }
+}

@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022jsxr|2022-05-19T10:13:32.84|-54.036|159.183|10.0|||GFZ|gfz2022jsxr|Mw|6.82||Macquarie Island Region|

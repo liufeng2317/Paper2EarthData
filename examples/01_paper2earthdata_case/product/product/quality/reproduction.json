@@ -1,0 +1,134 @@
+{
+ "assigned_utc": "2026-12-21T19:50:16Z",
+ "level": "L4",
+ "blocking": null,
+ "checks": {
+  "data": {
+   "ok": true,
+   "level": "L0",
+   "reason": "1 data files"
+  },
+  "product_readme": {
+   "ok": true,
+   "level": "L1",
+   "reason": "ok"
+  },
+  "quality_report": {
+   "ok": true,
+   "level": "L1",
+   "reason": "ok"
+  },
+  "evidence_records": {
+   "ok": true,
+   "level": "L1",
+   "reason": "9 valid records"
+  },
+  "io_spec_schema": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "params_schema": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "pipeline_schema": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "decisions_schema": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "template_run.py": {
+   "ok": true,
+   "level": "L2",
+   "reason": "identical to released library template v6"
+  },
+  "template_edp_io.py": {
+   "ok": true,
+   "level": "L2",
+   "reason": "identical to released library template v2"
+  },
+  "stages": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "params_defaults": {
+   "ok": true,
+   "level": "L2",
+   "reason": "defaults satisfy their constraints"
+  },
+  "sample_present": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "no_absolute_paths": {
+   "ok": true,
+   "level": "L2",
+   "reason": "ok"
+  },
+  "product_paths": {
+   "ok": true,
+   "level": "info",
+   "reason": "none"
+  },
+  "full_reproduction": {
+   "ok": true,
+   "level": "L3",
+   "reason": "data outputs: {'nh_swe_kuhtai.csv.gz': 'exact'}"
+  },
+  "evidence_rerun": {
+   "ok": true,
+   "level": "info",
+   "reason": "9 records re-run, none failed"
+  },
+  "run_warnings": {
+   "ok": true,
+   "level": "info",
+   "reason": "none"
+  },
+  "independent_environment": {
+   "ok": true,
+   "level": "L4",
+   "reason": "built from environment.yml (python=3.9, 3 conda and 0 pip packages); removed after the check"
+  },
+  "independent_reproduction": {
+   "ok": true,
+   "level": "L4",
+   "reason": "data outputs: {'nh_swe_kuhtai.csv.gz': 'exact'}"
+  },
+  "input_checksums": {
+   "ok": true,
+   "level": "L4",
+   "reason": "declared input checksums match"
+  },
+  "independent_evidence": {
+   "ok": true,
+   "level": "L4",
+   "reason": "9 evidence records reproduced with the same status, none failed"
+  },
+  "sample_check": {
+   "ok": true,
+   "level": "L4",
+   "reason": "ok"
+  },
+  "changed_support": {
+   "ok": false,
+   "level": "info",
+   "reason": "sample not declared locality-preserving"
+  }
+ },
+ "test_machine": {
+  "platform": "Linux-5.15.0-25-generic-aarch64-with-glibc2.35",
+  "machine": "aarch64",
+  "system": "Linux",
+  "cpu_count": 192,
+  "conda": "conda 26.1.1"
+ }
+}

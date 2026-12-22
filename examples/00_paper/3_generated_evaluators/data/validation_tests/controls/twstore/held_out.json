@@ -1,0 +1,125 @@
+{
+ "case": "twstore",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_twstore_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "3e269f6d94ab13c131637725a9c1e195c00682e2eef4058ef20dc295c57c7eef"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "406f14203006202e54880d76515744c831789254b180d3ffed14edd90ebdac89"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "ad74927e883ddae6537f1b53933771b4cc1c8dd2ba307fd41b96d247664d935f"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "944608218ffe0aa42f34204c759797f92bc28b2cb5e7f1a9cf5b458c4c78b46b"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "fb8bc369a4a64429bff664d80b67fbe95c787303a8625e43795dbeaa91550b40"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "44fdaac39619492ecd5f5ffacf4956fe6b3a68669feefc2393a877d6a9468fce"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "7d3522abe2a45151a277621c7968bb1a55f40b6f962751d96995b58cabcb2cc4"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "76a3b984ca00874ba3c56fc7dae433ee479c1c5d645cccffd17f03539b36d597"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "a2e43e5c99832b002ad9a847bc613bdd37c65e0cce49a5cbda085a4139360cd6"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 5,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "a7a12c434341a11c3679d9f348d10b6d01b5887dd73ff9df6520d422efaa4416"
+   }
+  },
+  {
+   "id": "space_shift_weak_medium",
+   "family": "space_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "aea32e7bd1d5c58c51ca0dd2b63f3415330d4cb57add4785692968ff33975723"
+   }
+  },
+  {
+   "id": "space_shift_medium_strong",
+   "family": "space_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "c497db80694c417f9516efae8025e7f7a3ddff65d296f6b38a08f5197cb5ead4"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "4a1fd58847e29bc4e86501eddcb8178080231a1c3962d7886d0f93d61013c600"
+   }
+  }
+ ]
+}

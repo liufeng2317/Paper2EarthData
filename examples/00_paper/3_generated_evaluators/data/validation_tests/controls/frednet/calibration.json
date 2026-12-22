@@ -1,0 +1,158 @@
+{
+ "case": "frednet",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_frednet_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "d69af174b0787b1c956b56d8a04c84e15da38d6ea1b5b59124ccfe5df040056f"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "4152e635a84bd8e15d9316c4fb307e67d9e0f32bad40749cce5d7ace87223c96"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "b8b3d82aa66667316e426f87df3923a0b199acd549b84e641bbadc01bc5380f4"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "efdc9325b2c64c91729d0aedaa316dd9cb4948d592b3e8f12734adb0a21c4087"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "a6cee54b674a1320866c51a423e420b981d53db50563b87520db2e297813edfe"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "17c97b842a60372e29d7be391ffc130c484b9bc989cf0a8b1ddfaa5b8573a30f"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "a11cbe94752b6b8aba72ea9c31778ec3869200a211d5d98fe18d1641d6be0e6e"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "dcc49513fc0655ee9a1ca76f4a1f59e0b25e4c1e9b94b2f504cc225872891f33"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "2260a7289f194c73c5058b752aadb0f62ec540705692d2bac26d3596cf4a45e1"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "e50990efd93223bcb7b7be09014e480c3b190faabfec2c84e855fac7b9d8807a"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "4df4841d6281ae3e1e7d18c78291bc9c7376faefbda8d51bb95da11f5017cfe3"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "c1944f5f8a9e4051efaee8322a4de754d4aad5edff83675ca4fb1142f7001fcd"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "a7bccc7e10d0e04b0f66ab1d6c40f8fba149ecdccbe4af48c8367f3b37ec9dd3"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "9066af8dabf7cdef63efef9c3417c52e7bf0f11a10fafc29a65d1df505ce0d84"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "method.json": "18008165e211907672e07a7f8c57c636112d5f1ffa9e7ec0c6c4da8822df0e08",
+    "velocity_estimates.csv": "09bf7991a3399a2b72c2fd0c47124ddc18b3cca3220dd314553d740518a17021"
+   }
+  }
+ ]
+}

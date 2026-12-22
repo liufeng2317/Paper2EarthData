@@ -1,0 +1,33 @@
+{
+ "case": "geofon",
+ "form": "catalogue",
+ "unit": "id",
+ "primary": {
+  "file": "energy-magnitude.csv",
+  "variables": {
+   "Me": "magnitude"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "drop_units",
+  "input_copy"
+ ],
+ "input_copy": {
+  "source": "the event's moment magnitude (column magnitude, Mw)",
+  "variable": "magnitude",
+  "as": "Me",
+  "note": "Mw taken as the energy magnitude"
+ },
+ "secondary": {
+  "station-energy-magnitude.csv": "station_energy_magnitude shifted by the same per-event change as Me; rows of dropped events removed"
+ },
+ "held_out_method": "each event takes the median value of all events",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

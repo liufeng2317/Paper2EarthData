@@ -1,0 +1,13 @@
+station_id,variable,check,removed_R2_total,removed_R2_extension,L1_missing_product_value_before,L1_missing_product_value_after
+DYE2,P,pressure_outside_isa_tolerance_100_hpa,18368,17732,29882,12150
+DYE2,RH1,rh_above_105_percent,0,0,0,0
+DYE2,VW2,wind_speed_zero_ge_24h,0,0,0,0
+DYE2,DW2,wind_speed_zero_ge_24h,0,0,5285,5285
+GITS,P,pressure_outside_isa_tolerance_100_hpa,2,2,527,525
+GITS,RH1,rh_above_105_percent,0,0,517,517
+GITS,VW2,wind_speed_zero_ge_24h,883,883,1762,883
+GITS,DW2,wind_speed_zero_ge_24h,883,883,1841,958
+SWISS_CAMP,P,pressure_outside_isa_tolerance_100_hpa,8446,7969,17327,9358
+SWISS_CAMP,RH1,rh_above_105_percent,6,6,16766,16766
+SWISS_CAMP,VW2,wind_speed_zero_ge_24h,0,0,17777,17777
+SWISS_CAMP,DW2,wind_speed_zero_ge_24h,0,0,17776,17776

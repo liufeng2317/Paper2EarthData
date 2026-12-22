@@ -1,0 +1,122 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "deliverables manifest.json \u2014 index of an executable data product (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "product",
+  "maturity",
+  "files",
+  "checksums"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "deliverables/v1"
+  },
+  "product": {
+   "type": "object",
+   "required": [
+    "name",
+    "version",
+    "created_utc",
+    "description"
+   ],
+   "properties": {
+    "name": {
+     "type": "string"
+    },
+    "version": {
+     "type": "string"
+    },
+    "created_utc": {
+     "type": "string"
+    },
+    "description": {
+     "type": "string"
+    },
+    "previous_version": {
+     "type": "string"
+    }
+   }
+  },
+  "maturity": {
+   "type": "object",
+   "required": [
+    "level",
+    "assigned_by",
+    "checks"
+   ],
+   "properties": {
+    "level": {
+     "enum": [
+      "L0",
+      "L1",
+      "L2",
+      "L3",
+      "L4"
+     ]
+    },
+    "assigned_by": {
+     "const": "release_gate"
+    },
+    "checks": {
+     "type": "object"
+    },
+    "assigned_utc": {
+     "type": "string"
+    }
+   }
+  },
+  "files": {
+   "type": "object",
+   "required": [
+    "product",
+    "workflow"
+   ],
+   "properties": {
+    "product": {
+     "type": "string",
+     "minLength": 1,
+     "not": {
+      "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+     }
+    },
+    "workflow": {
+     "type": "string",
+     "minLength": 1,
+     "not": {
+      "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+     }
+    },
+    "audit": {
+     "type": "string",
+     "minLength": 1,
+     "not": {
+      "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+     }
+    }
+   },
+   "additionalProperties": {
+    "type": "string",
+    "minLength": 1,
+    "not": {
+     "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+    }
+   }
+  },
+  "checksums": {
+   "type": "object",
+   "propertyNames": {
+    "type": "string",
+    "minLength": 1,
+    "not": {
+     "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+    }
+   },
+   "additionalProperties": {
+    "type": "string",
+    "pattern": "^[0-9a-f]{64}$"
+   }
+  }
+ }
+}

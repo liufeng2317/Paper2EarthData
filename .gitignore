@@ -1,0 +1,43 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# API keys (.env.example is the template)
+.env
+
+# the data archive (task inputs, evaluation references, released products)
+/data/
+
+# run folders and served product copies (links into the data archive)
+examples/00_paper/**/data/**/runs
+examples/00_paper/**/data/**/served
+examples/00_paper/2_reproduction/data/revision_loop/runs/
+examples/00_paper/3_generated_evaluators/runs/
+examples/00_paper/**/checks/work/
+examples/00_paper/3_generated_evaluators/data/validation_tests/controls/*/calibration/
+examples/00_paper/3_generated_evaluators/data/validation_tests/controls/*/held_out/
+
+# evaluation references, held-out and raw new data (in the data archive): only manifests and evaluation contracts are committed
+examples/00_paper/**/data/**/references/**
+!examples/00_paper/**/data/**/references/**/
+!examples/00_paper/**/data/**/references/**/manifest.json
+!examples/00_paper/**/data/**/references/**/*_data.json
+examples/00_paper/**/data/**/new_data/
+examples/00_paper/**/data/**/inputs/
+examples/00_paper/**/data/**/mcp_formats.json
+examples/00_paper/cases/**/evaluation/reference/**
+
+# regeneration outputs and logs
+examples/00_paper/**/regeneration/
+examples/00_paper/**/*.log
+
+# generated launch scripts, STOP file, launch logs and lock state
+examples/00_paper/launch/
+examples/00_paper/**/launch/
+
+# code downloaded from the corpus papers' repositories (third-party, never executed)
+examples/00_paper/1_paper_survey/**/repos/
+paper2earthdata-state/

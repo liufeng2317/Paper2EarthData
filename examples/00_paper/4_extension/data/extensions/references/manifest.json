@@ -1,0 +1,34 @@
+{
+ "rule": "original construction (served product workflow, unchanged) on the new data; only mechanical preparation of the input",
+ "oxygen_qc": {
+  "preparation": "columns profile_id,level_index,latitude,longitude,depth_m,temperature_c,salinity_psu,oxygen_umol_kg of oxygen_observations.csv.gz (row order kept); public_support copied; article.md copied from the original input",
+  "input": "the prepared oxygen_qc input (data archive)",
+  "relation": "changed"
+ },
+ "files": {
+  "gcnet/gcnet_multistation_hourly.csv": "e4147f76833ee58a",
+  "manifest.json": "b6b5e723ca504069",
+  "oxygen_qc/method_metadata.json": "70b4e14325283a70",
+  "oxygen_qc/qc_flags.csv": "84cfe62074c0c07e",
+  "oxygen_qc/qc_summary.csv": "ca427a90b6d62af4",
+  "oxygen_qc_input/paired_profiles.csv": "90935a1d7ad26264"
+ },
+ "gcnet": {
+  "preparation": "none; the scoped product's scope_windows with the task's periods (first and last source record hours)",
+  "windows": {
+   "Swiss Camp": [
+    "2019-05-04T00:00:00Z",
+    "2021-08-05T14:00:00Z"
+   ],
+   "DYE2 2016": [
+    "2011-05-29T23:00:00Z",
+    "2016-10-15T13:00:00Z"
+   ],
+   "GITS 2018": [
+    "2014-05-21T16:00:00Z",
+    "2019-04-29T01:00:00Z"
+   ]
+  },
+  "input": "examples/00_paper/4_extension/data/served_products/runs/scope_gcnet/work/input"
+ }
+}

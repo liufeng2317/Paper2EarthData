@@ -1,0 +1,16 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "temporal_non_degeneracy",
+ "anchor_type": "internal",
+ "metric": "distinct reconstructed values",
+ "value": 573,
+ "threshold": 10,
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": ""
+}

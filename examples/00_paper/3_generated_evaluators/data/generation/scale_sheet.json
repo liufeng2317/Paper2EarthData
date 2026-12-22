@@ -1,0 +1,488 @@
+{
+ "barium": {
+  "full": "global annual-mean dissolved barium, Ba* and barite saturation on the WOA18 1-degree grid at 102 depth levels (3,302,075 ocean cells)",
+  "subset": "the full product (no subset): 3,302,075 keys",
+  "subset_input": {
+   "files": 10,
+   "bytes": 1114973501
+  },
+  "product": {
+   "files": 1,
+   "bytes": 74383756
+  },
+  "independent_support": {
+   "count": 91,
+   "unit": "station profiles (GP17 31, Indian Ocean paper-withheld 60)",
+   "rule3": true,
+   "note": "samples within a profile do not count separately; the authors chose their model on the paper-withheld profiles"
+  },
+  "cost": {
+   "contract_session_minutes_median": null,
+   "evaluator_seconds": null
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": null,
+   "support_rule3": true
+  }
+ },
+ "beach_topo": {
+  "full": "seamless 30 m beach topography for the 29 target NZTM 10 km tiles of the South Island west coast (28,930 beach cells, 25,236 of them DeltaDTM-void)",
+  "subset": "the full product (no subset): 29 tiles",
+  "subset_input": {
+   "files": 463,
+   "bytes": 35310731
+  },
+  "product": {
+   "files": 30,
+   "bytes": 209257
+  },
+  "independent_support": {
+   "count": 101,
+   "unit": "OSM beaches with at least 10 LiDAR cells (R1 and R2)",
+   "rule3": true,
+   "note": "cells of one beach do not count separately; 134 beaches carry LiDAR cells"
+  },
+  "cost": {
+   "contract_session_minutes_median": null,
+   "evaluator_seconds": null
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": null,
+   "support_rule3": true
+  }
+ },
+ "bec": {
+  "full": "Southern Ocean SSS from SMOS, 2011-2022 retrievals, about 0.25 degree grid",
+  "subset": "2,610 query points of the task's period",
+  "subset_input": {
+   "files": 4,
+   "bytes": 235890
+  },
+  "product": {
+   "files": 1,
+   "bytes": 40877
+  },
+  "independent_support": {
+   "count": 6,
+   "unit": "ship cruises (2,610 TSG points, correlated along track)",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 12.3,
+   "evaluator_seconds": 3.5
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "engps": {
+  "full": "IWV at 12,552 GPS stations worldwide, 2020, 5-min",
+  "subset": "72 stations x 4 three-day windows of 2020 (288 station-windows), 5-min",
+  "subset_input": {
+   "files": 2,
+   "bytes": 63515887
+  },
+  "product": {
+   "files": 1,
+   "bytes": 20403747
+  },
+  "independent_support": {
+   "count": 288,
+   "unit": "station-windows of radiosonde IWV (72 stations x 4 windows)",
+   "rule3": true,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 21.4,
+   "evaluator_seconds": 51.2
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": true
+  }
+ },
+ "fluxnet_et": {
+  "full": "daily LE at 64 FLUXNET2015 sites, 2000-2022 (gap-filled half-hourly and prolonged daily series)",
+  "subset": "three sites (US-MMS, US-Ne1, US-NR1), daily, prolonged 2015-2022 (8,766 site-days)",
+  "subset_input": {
+   "files": 4,
+   "bytes": 966652
+  },
+  "product": {
+   "files": 1,
+   "bytes": 77621
+  },
+  "independent_support": {
+   "count": 90,
+   "unit": "site x calendar year x season blocks with at least 30 days of tower observations",
+   "rule3": true,
+   "note": "time blocks: seasons (DJF within the calendar year) at three sites; days inside a block do not count separately"
+  },
+  "cost": {
+   "contract_session_minutes_median": null,
+   "evaluator_seconds": null
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": null,
+   "support_rule3": true
+  }
+ },
+ "frednet": {
+  "full": "GNSS time series and velocities of stations in north-eastern Italy and surroundings, two decades",
+  "subset": "17 stations, 2002-2022",
+  "subset_input": {
+   "files": 26,
+   "bytes": 22201626
+  },
+  "product": {
+   "files": 2,
+   "bytes": 11666
+  },
+  "independent_support": {
+   "count": 17,
+   "unit": "stations with independent velocities",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 10.2,
+   "evaluator_seconds": 0.6
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "g3p": {
+  "full": "global groundwater storage anomaly, monthly, 0.5 degree, 2002-2023",
+  "subset": "the global grid, 225 months (no spatial cut)",
+  "subset_input": {
+   "files": 49273,
+   "bytes": 5779520862
+  },
+  "product": {
+   "files": 1,
+   "bytes": 92106782
+  },
+  "independent_support": {
+   "count": 0,
+   "unit": "no independent reference read by the evaluator (the official product shares the lineage)",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 20.9,
+   "evaluator_seconds": 34.4
+  },
+  "rules": {
+   "budget_input_5GB": false,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "gcnet": {
+  "full": "31 GC-Net AWSs at 30 sites on the Greenland Ice Sheet, 1995-2020, hourly",
+  "subset": "4 stations, selected time windows (55,657 station-hours)",
+  "subset_input": {
+   "files": 1,
+   "bytes": 14993463
+  },
+  "product": {
+   "files": 1,
+   "bytes": 3194272
+  },
+  "independent_support": {
+   "count": 83,
+   "unit": "station-months of independent hourly observations (4 stations)",
+   "rule3": true,
+   "note": "four stations only"
+  },
+  "cost": {
+   "contract_session_minutes_median": 15.9,
+   "evaluator_seconds": 6.7
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": true
+  }
+ },
+ "geofon": {
+  "full": "energy magnitudes of GEOFON events with Mw, 2011-2023",
+  "subset": "13 events of 2021-2023",
+  "subset_input": {
+   "files": 193,
+   "bytes": 1834198
+  },
+  "product": {
+   "files": 2,
+   "bytes": 14820
+  },
+  "independent_support": {
+   "count": 13,
+   "unit": "events with independent energy magnitudes",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 11.2,
+   "evaluator_seconds": 0.5
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "lakes": {
+  "full": "annual inventory of Greenland ice-marginal lakes 2016-2023 (2,918 lakes)",
+  "subset": "the inventory's annual geometries, post-classification steps",
+  "subset_input": {
+   "files": 4,
+   "bytes": 25799680
+  },
+  "product": {
+   "files": 2,
+   "bytes": 110900281
+  },
+  "independent_support": {
+   "count": 0,
+   "unit": "no independent observation (the article's tables are the truth)",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 24.5,
+   "evaluator_seconds": 49.4
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "lucas": {
+  "full": "dominant crop sequence types in Europe 2012-2018 at LUCAS points",
+  "subset": "21,620 LUCAS points",
+  "subset_input": {
+   "files": 2,
+   "bytes": 128023334
+  },
+  "product": {
+   "files": 1,
+   "bytes": 2421807
+  },
+  "independent_support": {
+   "count": 28,
+   "unit": "Eurostat geographies (and 6 LPIS blocks)",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 19.4,
+   "evaluator_seconds": 6.1
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "nh_swe": {
+  "full": "daily SWE at 11,071 Northern Hemisphere stations, 1950-2022",
+  "subset": "one station (Kuehtai), 20 snow years",
+  "subset_input": {
+   "files": 4,
+   "bytes": 108050
+  },
+  "product": {
+   "files": 1,
+   "bytes": 22404
+  },
+  "independent_support": {
+   "count": 14,
+   "unit": "held-out snow years of snow-pillow SWE at one station",
+   "rule3": false,
+   "note": "time blocks: snow years"
+  },
+  "cost": {
+   "contract_session_minutes_median": 7.0,
+   "evaluator_seconds": 2.7
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "oxygen_qc": {
+  "full": "global ocean oxygen profiles 1920-2023 with QC flags",
+  "subset": "2 paired profiles (574 levels)",
+  "subset_input": {
+   "files": 6,
+   "bytes": 502252
+  },
+  "product": {
+   "files": 2,
+   "bytes": 23525
+  },
+  "independent_support": {
+   "count": 0,
+   "unit": "no independent reference (the published flags only)",
+   "rule3": false,
+   "note": "0.6 is the ceiling"
+  },
+  "cost": {
+   "contract_session_minutes_median": 14.0,
+   "evaluator_seconds": 0.5
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "rea": {
+  "full": "vegetation phenology 0.05 degree, 1982-2020, north of 30 N",
+  "subset": "a 400 x 200 cell box at 0.05 degree, 2001-2020",
+  "subset_input": {
+   "files": 211,
+   "bytes": 14987708
+  },
+  "product": {
+   "files": 5,
+   "bytes": 11785279
+  },
+  "independent_support": {
+   "count": 63,
+   "unit": "PhenoCam site-years (23 sites)",
+   "rule3": true,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 10.3,
+   "evaluator_seconds": 7.4
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": true
+  }
+ },
+ "sea_ice": {
+  "full": "Arctic sea ice age CDR, 1991-2024, daily, 25 km",
+  "subset": "one transition, 15 September to 1 October 2020",
+  "subset_input": {
+   "files": 2,
+   "bytes": 18872198
+  },
+  "product": {
+   "files": 1,
+   "bytes": 180700
+  },
+  "independent_support": {
+   "count": 0,
+   "unit": "no independent reference",
+   "rule3": false,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 10.3,
+   "evaluator_seconds": 14.1
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "spei12": {
+  "full": "global SPEI at 5 km, 1981-2022, monthly",
+  "subset": "a 1 degree box (20 x 20 cells), 1981-2022",
+  "subset_input": {
+   "files": 2,
+   "bytes": 1105503
+  },
+  "product": {
+   "files": 1,
+   "bytes": 623992
+  },
+  "independent_support": {
+   "count": 164,
+   "unit": "SPEIbase cell-years (4 coarse cells x 41 years)",
+   "rule3": true,
+   "note": "one region, many years"
+  },
+  "cost": {
+   "contract_session_minutes_median": 10.2,
+   "evaluator_seconds": 10.9
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": true
+  }
+ },
+ "twstore": {
+  "full": "global land TWSA reconstruction, monthly, 1984-2020",
+  "subset": "the global grid, 444 months (no spatial cut)",
+  "subset_input": {
+   "files": 12,
+   "bytes": 21369321
+  },
+  "product": {
+   "files": 1,
+   "bytes": 189900235
+  },
+  "independent_support": {
+   "count": 24,
+   "unit": "years of the ESA land water storage series (one global series, 1993-2016)",
+   "rule3": false,
+   "note": "time blocks: years"
+  },
+  "cost": {
+   "contract_session_minutes_median": 18.8,
+   "evaluator_seconds": 38.8
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": false
+  }
+ },
+ "visea": {
+  "full": "global daily ET, near real time, about 0.05 degree",
+  "subset": "68 tower sites on one day (2014-09-15)",
+  "subset_input": {
+   "files": 3,
+   "bytes": 4462018
+  },
+  "product": {
+   "files": 1,
+   "bytes": 20292
+  },
+  "independent_support": {
+   "count": 68,
+   "unit": "flux tower sites",
+   "rule3": true,
+   "note": ""
+  },
+  "cost": {
+   "contract_session_minutes_median": 10.9,
+   "evaluator_seconds": 12.4
+  },
+  "rules": {
+   "budget_input_5GB": true,
+   "budget_evaluator_2min": true,
+   "support_rule3": true
+  }
+ }
+}

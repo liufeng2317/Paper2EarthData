@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022oogo|2022-07-27T00:43:25.36|17.505|120.82|21.0|||GFZ|gfz2022oogo|Mw|6.99||Luzon, Philippines|

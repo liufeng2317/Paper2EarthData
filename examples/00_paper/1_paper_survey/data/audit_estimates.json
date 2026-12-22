@@ -1,0 +1,573 @@
+{
+ "update_demand": {
+  "essd": {
+   "estimate": 0.4193,
+   "se": 0.0293,
+   "n_eff": 284.0,
+   "ci95": [
+    0.3633,
+    0.4774
+   ],
+   "strata": [
+    {
+     "N": 782,
+     "n": 100,
+     "k": 76
+    },
+    {
+     "N": 1337,
+     "n": 100,
+     "k": 22
+    }
+   ]
+  },
+  "scidata": {
+   "estimate": 0.2966,
+   "se": 0.0292,
+   "n_eff": 244.4,
+   "ci95": [
+    0.2429,
+    0.3567
+   ],
+   "strata": [
+    {
+     "N": 554,
+     "n": 100,
+     "k": 65
+    },
+    {
+     "N": 1546,
+     "n": 100,
+     "k": 17
+    }
+   ]
+  },
+  "both": {
+   "estimate": 0.3582,
+   "se": 0.0207,
+   "n_eff": 537.5,
+   "ci95": [
+    0.3188,
+    0.3996
+   ],
+   "strata": [
+    {
+     "N": 782,
+     "n": 100,
+     "k": 76
+    },
+    {
+     "N": 1337,
+     "n": 100,
+     "k": 22
+    },
+    {
+     "N": 554,
+     "n": 100,
+     "k": 65
+    },
+    {
+     "N": 1546,
+     "n": 100,
+     "k": 17
+    }
+   ]
+  },
+  "essd_labels": {
+   "pos": {
+    "update_or_extension": 32,
+    "neither": 24,
+    "ongoing_updates_planned": 44
+   },
+   "neg": {
+    "neither": 78,
+    "ongoing_updates_planned": 10,
+    "update_or_extension": 12
+   }
+  },
+  "scidata_labels": {
+   "pos": {
+    "update_or_extension": 20,
+    "ongoing_updates_planned": 45,
+    "neither": 35
+   },
+   "neg": {
+    "ongoing_updates_planned": 13,
+    "neither": 83,
+    "update_or_extension": 4
+   }
+  }
+ },
+ "updates_with_code": {
+  "essd": {
+   "estimate": 0.0421,
+   "se": 0.0127,
+   "n_eff": 250.4,
+   "ci95": [
+    0.0234,
+    0.0747
+   ],
+   "strata": [
+    {
+     "N": 782,
+     "n": 100,
+     "k": 8
+    },
+    {
+     "N": 1337,
+     "n": 100,
+     "k": 2
+    }
+   ]
+  },
+  "scidata": {
+   "estimate": 0.1017,
+   "se": 0.0205,
+   "n_eff": 216.4,
+   "ci95": [
+    0.0681,
+    0.1491
+   ],
+   "strata": [
+    {
+     "N": 554,
+     "n": 100,
+     "k": 19
+    },
+    {
+     "N": 1546,
+     "n": 100,
+     "k": 7
+    }
+   ]
+  },
+  "both": {
+   "estimate": 0.0718,
+   "se": 0.0121,
+   "n_eff": 458.7,
+   "ci95": [
+    0.0515,
+    0.0991
+   ],
+   "strata": [
+    {
+     "N": 782,
+     "n": 100,
+     "k": 8
+    },
+    {
+     "N": 1337,
+     "n": 100,
+     "k": 2
+    },
+    {
+     "N": 554,
+     "n": 100,
+     "k": 19
+    },
+    {
+     "N": 1546,
+     "n": 100,
+     "k": 7
+    }
+   ]
+  }
+ },
+ "updated_with_code_of_updated": {
+  "essd": {
+   "estimate": 0.1005,
+   "se": 0.0296,
+   "n_eff": 103.5,
+   "ci95": [
+    0.0562,
+    0.1735
+   ],
+   "numerator": 10,
+   "denominator": 98
+  },
+  "scidata": {
+   "estimate": 0.3427,
+   "se": 0.0576,
+   "n_eff": 67.9,
+   "ci95": [
+    0.241,
+    0.4613
+   ],
+   "numerator": 26,
+   "denominator": 82
+  },
+  "both": {
+   "estimate": 0.2003,
+   "se": 0.0307,
+   "n_eff": 170.1,
+   "ci95": [
+    0.1471,
+    0.2668
+   ],
+   "numerator": 36,
+   "denominator": 180
+  }
+ },
+ "construction_code": {
+  "essd": {
+   "estimate": 0.1064,
+   "se": 0.0127,
+   "n_eff": 593.1,
+   "ci95": [
+    0.0841,
+    0.1338
+   ],
+   "strata": [
+    {
+     "N": 241,
+     "n": 100,
+     "k": 78
+    },
+    {
+     "N": 1878,
+     "n": 100,
+     "k": 2
+    }
+   ]
+  },
+  "scidata": {
+   "estimate": 0.3525,
+   "se": 0.0288,
+   "n_eff": 275.9,
+   "ci95": [
+    0.2985,
+    0.4106
+   ],
+   "strata": [
+    {
+     "N": 594,
+     "n": 100,
+     "k": 79
+    },
+    {
+     "N": 1506,
+     "n": 100,
+     "k": 18
+    }
+   ]
+  },
+  "both": {
+   "estimate": 0.2289,
+   "se": 0.0157,
+   "n_eff": 719.3,
+   "ci95": [
+    0.1997,
+    0.261
+   ],
+   "strata": [
+    {
+     "N": 241,
+     "n": 100,
+     "k": 78
+    },
+    {
+     "N": 1878,
+     "n": 100,
+     "k": 2
+    },
+    {
+     "N": 594,
+     "n": 100,
+     "k": 79
+    },
+    {
+     "N": 1506,
+     "n": 100,
+     "k": 18
+    }
+   ]
+  }
+ },
+ "construction_code_with_partial": {
+  "essd": {
+   "estimate": 0.1435,
+   "se": 0.0171,
+   "n_eff": 420.8,
+   "ci95": [
+    0.1132,
+    0.1802
+   ],
+   "strata": [
+    {
+     "N": 241,
+     "n": 100,
+     "k": 95
+    },
+    {
+     "N": 1878,
+     "n": 100,
+     "k": 4
+    }
+   ]
+  },
+  "scidata": {
+   "estimate": 0.5999,
+   "se": 0.0348,
+   "n_eff": 197.8,
+   "ci95": [
+    0.5304,
+    0.6657
+   ],
+   "strata": [
+    {
+     "N": 594,
+     "n": 100,
+     "k": 98
+    },
+    {
+     "N": 1506,
+     "n": 100,
+     "k": 45
+    }
+   ]
+  },
+  "both": {
+   "estimate": 0.3707,
+   "se": 0.0193,
+   "n_eff": 623.2,
+   "ci95": [
+    0.3337,
+    0.4093
+   ],
+   "strata": [
+    {
+     "N": 241,
+     "n": 100,
+     "k": 95
+    },
+    {
+     "N": 1878,
+     "n": 100,
+     "k": 4
+    },
+    {
+     "N": 594,
+     "n": 100,
+     "k": 98
+    },
+    {
+     "N": 1506,
+     "n": 100,
+     "k": 45
+    }
+   ]
+  }
+ },
+ "code_audit": {
+  "essd": {
+   "precision": {
+    "k": 78,
+    "n": 100,
+    "fraction": 0.78,
+    "ci95": [
+     0.6893,
+     0.85
+    ]
+   },
+   "missed": {
+    "k": 2,
+    "n": 100,
+    "fraction": 0.02,
+    "ci95": [
+     0.0055,
+     0.07
+    ]
+   },
+   "labels_P": {
+    "partial_construction": 17,
+    "construction": 78,
+    "none": 1,
+    "other_code": 4
+   },
+   "labels_Q": {
+    "none": 81,
+    "construction": 2,
+    "no_code_at_location": 3,
+    "other_code": 11,
+    "not_retrievable": 1,
+    "partial_construction": 2
+   },
+   "strict_count": {
+    "k": 241,
+    "n": 2119,
+    "fraction": 0.1137
+   }
+  },
+  "scidata": {
+   "precision": {
+    "k": 79,
+    "n": 100,
+    "fraction": 0.79,
+    "ci95": [
+     0.7002,
+     0.8583
+    ]
+   },
+   "missed": {
+    "k": 18,
+    "n": 100,
+    "fraction": 0.18,
+    "ci95": [
+     0.117,
+     0.2667
+    ]
+   },
+   "labels_P": {
+    "construction": 79,
+    "partial_construction": 19,
+    "other_code": 2
+   },
+   "labels_Q": {
+    "construction": 18,
+    "none": 29,
+    "partial_construction": 27,
+    "other_code": 19,
+    "no_code_at_location": 5,
+    "not_retrievable": 2
+   },
+   "strict_count": {
+    "k": 594,
+    "n": 2100,
+    "fraction": 0.2829
+   }
+  }
+ },
+ "inputs_all_obtainable": {
+  "essd": {
+   "estimate": 0.59,
+   "se": 0.0483,
+   "n_eff": 103.9,
+   "ci95": [
+    0.4939,
+    0.6797
+   ],
+   "strata": [
+    {
+     "N": 2119,
+     "n": 100,
+     "k": 59
+    }
+   ]
+  },
+  "scidata": {
+   "estimate": 0.61,
+   "se": 0.0478,
+   "n_eff": 104.0,
+   "ci95": [
+    0.5139,
+    0.6982
+   ],
+   "strata": [
+    {
+     "N": 2100,
+     "n": 100,
+     "k": 61
+    }
+   ]
+  },
+  "both": {
+   "estimate": 0.6,
+   "se": 0.034,
+   "n_eff": 207.9,
+   "ci95": [
+    0.5321,
+    0.6641
+   ],
+   "strata": [
+    {
+     "N": 2119,
+     "n": 100,
+     "k": 59
+    },
+    {
+     "N": 2100,
+     "n": 100,
+     "k": 61
+    }
+   ]
+  }
+ },
+ "update_demand_by_period": {
+  "essd": {
+   "2009-2015": {
+    "n": 132,
+    "rule_positive_share": 0.2348,
+    "estimate": 0.3468,
+    "ci95": [
+     0.2871,
+     0.4118
+    ]
+   },
+   "2016-2019": {
+    "n": 317,
+    "rule_positive_share": 0.4227,
+    "estimate": 0.4483,
+    "ci95": [
+     0.3931,
+     0.5047
+    ]
+   },
+   "2020-2022": {
+    "n": 716,
+    "rule_positive_share": 0.3925,
+    "estimate": 0.4319,
+    "ci95": [
+     0.3764,
+     0.4892
+    ]
+   },
+   "2023-2026": {
+    "n": 954,
+    "rule_positive_share": 0.3522,
+    "estimate": 0.4102,
+    "ci95": [
+     0.3539,
+     0.4689
+    ]
+   }
+  },
+  "scidata": {
+   "2009-2015": {
+    "n": 30,
+    "rule_positive_share": 0.4,
+    "estimate": 0.362,
+    "ci95": [
+     0.3093,
+     0.4182
+    ]
+   },
+   "2016-2019": {
+    "n": 209,
+    "rule_positive_share": 0.2679,
+    "estimate": 0.2986,
+    "ci95": [
+     0.2449,
+     0.3585
+    ]
+   },
+   "2020-2022": {
+    "n": 392,
+    "rule_positive_share": 0.3444,
+    "estimate": 0.3353,
+    "ci95": [
+     0.2826,
+     0.3925
+    ]
+   },
+   "2023-2026": {
+    "n": 1469,
+    "rule_positive_share": 0.2389,
+    "estimate": 0.2847,
+    "ci95": [
+     0.2304,
+     0.346
+    ]
+   }
+  }
+ }
+}

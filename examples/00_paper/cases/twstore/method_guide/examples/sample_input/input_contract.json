@@ -1,0 +1,52 @@
+{
+  "basis_reconstruction": "For each cell and month, sum target_pc * eof_loading * sqrt(area_weight) over its region modes; outside valid_land is NaN.",
+  "case_id": "hydrology/twstore_multidecadal_twsa_v04",
+  "feature_key": [
+    "time",
+    "region_id",
+    "mode_id"
+  ],
+  "grid_schema": {
+    "cell_area": [
+      "lat",
+      "lon"
+    ],
+    "cell_id": [
+      "lat",
+      "lon"
+    ],
+    "region_id": [
+      "lat",
+      "lon"
+    ],
+    "superregion_id": [
+      "lat",
+      "lon"
+    ],
+    "valid_land": [
+      "lat",
+      "lon"
+    ]
+  },
+  "prohibited": [
+    "network access and any data outside this input directory",
+    "GRACE target PCs outside 2003-2010",
+    "author TWSTORE, ESA SLBC_cci, evaluator thresholds, reference image and previous Agent outputs"
+  ],
+  "schema_version": "1.0",
+  "support": {
+    "modes": 12,
+    "regions": 1,
+    "valid_land_cells": 1080
+  },
+  "target_key": [
+    "time",
+    "region_id",
+    "mode_id"
+  ],
+  "time": {
+    "all_months": 444,
+    "training_months": 96,
+    "training_period": "2003-01 through 2010-12"
+  }
+}

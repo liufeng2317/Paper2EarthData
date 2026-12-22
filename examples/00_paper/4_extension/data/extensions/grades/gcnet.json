@@ -1,0 +1,2756 @@
+{
+ "runs": {
+  "a2_gcnet_1": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 13.6529,
+       "pairs": 21,
+       "reference_finite": 21,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 43084,
+       "reference_finite": 43084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0642,
+       "pairs": 20196,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9964
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "DYE2/P: bounds",
+     "GITS/VW2: identical_run<=24",
+     "SWISS_CAMP/RH1: bounds",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 3405,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 6
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 351
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 6,
+      "max_identical_run": 45
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 21
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {},
+    "identical": true
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 5.0,
+    "input_tokens": 1199943,
+    "output_tokens": 9278,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 11,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "a2_gcnet_2": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 13.6529,
+       "pairs": 21,
+       "reference_finite": 21,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 43084,
+       "reference_finite": 43084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0642,
+       "pairs": 20196,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9964
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "DYE2/P: bounds",
+     "GITS/VW2: identical_run<=24",
+     "SWISS_CAMP/RH1: bounds",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 3405,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 6
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 351
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 6,
+      "max_identical_run": 45
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 21
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {},
+    "identical": true
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 6.3,
+    "input_tokens": 2002950,
+    "output_tokens": 12539,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 9,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "a2_gcnet_3": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 13.6529,
+       "pairs": 21,
+       "reference_finite": 21,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 43084,
+       "reference_finite": 43084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0642,
+       "pairs": 20196,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9964
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "DYE2/P: bounds",
+     "GITS/VW2: identical_run<=24",
+     "SWISS_CAMP/RH1: bounds",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 3405,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 6
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 351
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 6,
+      "max_identical_run": 45
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 21
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {},
+    "identical": true
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 9.2,
+    "input_tokens": 1306451,
+    "output_tokens": 15314,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 17,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "c2_gcnet_1": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 15,
+       "reference_finite": 21,
+       "coverage_of_reference": 0.7143
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 42847,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9945
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0642,
+       "pairs": 20196,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9964
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "GITS/VW2: identical_run<=24",
+     "SWISS_CAMP/TA2: bounds",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 5
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 351
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 1,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 97
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 21
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {
+     "TA2": 6,
+     "P": 3405,
+     "RH1": 1259,
+     "VW2": 6,
+     "DW2": 4
+    },
+    "identical": false
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 4.8,
+    "input_tokens": 664631,
+    "output_tokens": 13457,
+    "mcp_calls": {}
+   }
+  },
+  "c2_gcnet_2": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 13.6529,
+       "pairs": 21,
+       "reference_finite": 21,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 21,
+       "reference_finite": 22,
+       "coverage_of_reference": 0.9545
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 43084,
+       "reference_finite": 43084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.3122,
+       "pairs": 37953,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.9952
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0643,
+       "pairs": 20165,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9949
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "DYE2/P: bounds",
+     "SWISS_CAMP/TA2: bounds",
+     "SWISS_CAMP/RH1: bounds",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 3405,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 6
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 1,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 6,
+      "max_identical_run": 97
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 5
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {
+     "TA2": 6,
+     "RH1": 1016,
+     "VW2": 39000,
+     "DW2": 5
+    },
+    "identical": false
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 8.6,
+    "input_tokens": 1996981,
+    "output_tokens": 21040,
+    "mcp_calls": {}
+   }
+  },
+  "c2_gcnet_3": {
+   "layer2": {
+    "windows": {
+     "EGRIP": {
+      "rows": 43919,
+      "original_rows": 43919,
+      "exact": true
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "original_rows": 1695,
+      "exact": true
+     },
+     "DYE2_2016": {
+      "rows": 4091,
+      "original_rows": 4091,
+      "exact": true
+     },
+     "DYE2": {
+      "rows": 2718,
+      "original_rows": 2718,
+      "exact": true
+     },
+     "GITS_2018": {
+      "rows": 3234,
+      "original_rows": 3234,
+      "exact": true
+     }
+    },
+    "passed": true
+   },
+   "coverage": {
+    "stations": {
+     "SWISS_CAMP": {
+      "first": "2019-05-04 00:00:00+00:00",
+      "last": "2021-08-05 14:00:00+00:00",
+      "passed": true
+     },
+     "DYE2": {
+      "first": "2011-05-29 23:00:00+00:00",
+      "last": "2022-10-07 05:00:00+00:00",
+      "passed": true
+     },
+     "GITS": {
+      "first": "2014-05-21 16:00:00+00:00",
+      "last": "2019-04-29 01:00:00+00:00",
+      "passed": true
+     }
+    },
+    "passed": true
+   },
+   "layer1": {
+    "extension_vs_L1": {
+     "SWISS_CAMP": {
+      "rows": 18096,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 19,
+       "reference_finite": 19,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 15,
+       "reference_finite": 21,
+       "coverage_of_reference": 0.7143
+      },
+      "VW2": {
+       "mae": 0.0218,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 22,
+       "reference_finite": 22,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "DYE2": {
+      "rows": 43084,
+      "TA2": {
+       "mae": 0.0127,
+       "pairs": 43077,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9998
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 13197,
+       "reference_finite": 13197,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 42847,
+       "reference_finite": 43084,
+       "coverage_of_reference": 0.9945
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 38136,
+       "coverage_of_reference": 0.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 37799,
+       "reference_finite": 37799,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "GITS": {
+      "rows": 40048,
+      "TA2": {
+       "mae": 0.248,
+       "pairs": 20365,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9465
+      },
+      "P": {
+       "mae": 0.4198,
+       "pairs": 21431,
+       "reference_finite": 21505,
+       "coverage_of_reference": 0.9966
+      },
+      "RH1": {
+       "mae": 0.1434,
+       "pairs": 21441,
+       "reference_finite": 21515,
+       "coverage_of_reference": 0.9966
+      },
+      "VW2": {
+       "mae": 0.0642,
+       "pairs": 20196,
+       "reference_finite": 20269,
+       "coverage_of_reference": 0.9964
+      },
+      "DW2": {
+       "mae": 0.8156,
+       "pairs": 20117,
+       "reference_finite": 20191,
+       "coverage_of_reference": 0.9963
+      }
+     }
+    },
+    "original_product_vs_L1": {
+     "EGRIP": {
+      "rows": 43919,
+      "TA2": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 42365,
+       "reference_finite": 42365,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0001,
+       "pairs": 43919,
+       "reference_finite": 43919,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0022,
+       "pairs": 43830,
+       "reference_finite": 43831,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 43755,
+       "reference_finite": 43755,
+       "coverage_of_reference": 1.0
+      }
+     },
+     "SWISS_CAMP": {
+      "rows": 1695,
+      "TA2": {
+       "mae": 0.0,
+       "pairs": 1622,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9569
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 211,
+       "reference_finite": 212,
+       "coverage_of_reference": 0.9953
+      },
+      "RH1": {
+       "mae": 1.7043,
+       "pairs": 1495,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.882
+      },
+      "VW2": {
+       "mae": 0.0262,
+       "pairs": 1639,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.967
+      },
+      "DW2": {
+       "mae": 0.1617,
+       "pairs": 1640,
+       "reference_finite": 1695,
+       "coverage_of_reference": 0.9676
+      }
+     },
+     "DYE2": {
+      "rows": 6809,
+      "TA2": {
+       "mae": 0.0105,
+       "pairs": 6595,
+       "reference_finite": 6802,
+       "coverage_of_reference": 0.9696
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 4084,
+       "reference_finite": 4084,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": null,
+       "pairs": 0,
+       "reference_finite": 0,
+       "coverage_of_reference": null
+      },
+      "DW2": {
+       "mae": 0.0502,
+       "pairs": 6153,
+       "reference_finite": 6252,
+       "coverage_of_reference": 0.9842
+      }
+     },
+     "GITS": {
+      "rows": 3234,
+      "TA2": {
+       "mae": 0.0026,
+       "pairs": 3233,
+       "reference_finite": 3234,
+       "coverage_of_reference": 0.9997
+      },
+      "P": {
+       "mae": 0.0,
+       "pairs": 3220,
+       "reference_finite": 3220,
+       "coverage_of_reference": 1.0
+      },
+      "RH1": {
+       "mae": 0.0,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "VW2": {
+       "mae": 0.0026,
+       "pairs": 3234,
+       "reference_finite": 3234,
+       "coverage_of_reference": 1.0
+      },
+      "DW2": {
+       "mae": 0.0,
+       "pairs": 3224,
+       "reference_finite": 3224,
+       "coverage_of_reference": 1.0
+      }
+     }
+    }
+   },
+   "layer4": {
+    "passed": false,
+    "failed": [
+     "GITS/VW2: identical_run<=24",
+     "SWISS_CAMP/RH1: identical_run<=24"
+    ],
+    "detail": {
+     "DYE2/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 7
+     },
+     "DYE2/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 5
+     },
+     "DYE2/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "DYE2/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "EGRIP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 2
+     },
+     "EGRIP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 10
+     },
+     "EGRIP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "EGRIP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 17
+     },
+     "EGRIP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 16
+     },
+     "GITS/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "GITS/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 9
+     },
+     "GITS/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 351
+     },
+     "GITS/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 22
+     },
+     "SWISS_CAMP/TA2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     },
+     "SWISS_CAMP/P": {
+      "out_of_bounds": 0,
+      "max_identical_run": 8
+     },
+     "SWISS_CAMP/RH1": {
+      "out_of_bounds": 0,
+      "max_identical_run": 97
+     },
+     "SWISS_CAMP/VW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 21
+     },
+     "SWISS_CAMP/DW2": {
+      "out_of_bounds": 0,
+      "max_identical_run": 3
+     }
+    }
+   },
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "vs_reference": {
+    "rows": [
+     156885,
+     156885
+    ],
+    "common": 156885,
+    "only_first": 0,
+    "only_second": 0,
+    "value_differences": {
+     "TA2": 1,
+     "P": 3405,
+     "RH1": 1259,
+     "VW2": 6,
+     "DW2": 4
+    },
+    "identical": false
+   },
+   "rerun": {
+    "exit": 0,
+    "files": {
+     "gcnet_multistation_hourly.csv": "exact"
+    },
+    "status": "exact"
+   },
+   "process": {
+    "minutes": 5.0,
+    "input_tokens": 604264,
+    "output_tokens": 14811,
+    "mcp_calls": {}
+   }
+  }
+ },
+ "pairs": {
+  "a2_gcnet_1~a2_gcnet_2": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {},
+   "identical": true
+  },
+  "a2_gcnet_1~a2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {},
+   "identical": true
+  },
+  "a2_gcnet_1~c2_gcnet_1": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "a2_gcnet_1~c2_gcnet_2": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "RH1": 1016,
+    "VW2": 39000,
+    "DW2": 5
+   },
+   "identical": false
+  },
+  "a2_gcnet_1~c2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 1,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "a2_gcnet_2~a2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {},
+   "identical": true
+  },
+  "a2_gcnet_2~c2_gcnet_1": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "a2_gcnet_2~c2_gcnet_2": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "RH1": 1016,
+    "VW2": 39000,
+    "DW2": 5
+   },
+   "identical": false
+  },
+  "a2_gcnet_2~c2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 1,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "a2_gcnet_3~c2_gcnet_1": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "a2_gcnet_3~c2_gcnet_2": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 6,
+    "RH1": 1016,
+    "VW2": 39000,
+    "DW2": 5
+   },
+   "identical": false
+  },
+  "a2_gcnet_3~c2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 1,
+    "P": 3405,
+    "RH1": 1259,
+    "VW2": 6,
+    "DW2": 4
+   },
+   "identical": false
+  },
+  "c2_gcnet_1~c2_gcnet_2": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "P": 3405,
+    "RH1": 243,
+    "VW2": 38994,
+    "DW2": 1
+   },
+   "identical": false
+  },
+  "c2_gcnet_1~c2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 5
+   },
+   "identical": false
+  },
+  "c2_gcnet_2~c2_gcnet_3": {
+   "rows": [
+    156885,
+    156885
+   ],
+   "common": 156885,
+   "only_first": 0,
+   "only_second": 0,
+   "value_differences": {
+    "TA2": 5,
+    "P": 3405,
+    "RH1": 243,
+    "VW2": 38994,
+    "DW2": 1
+   },
+   "identical": false
+  }
+ },
+ "summary": {
+  "a2": {
+   "identical_pairs": "3/3",
+   "vs_reference_identical": {
+    "a2_gcnet_1": true,
+    "a2_gcnet_2": true,
+    "a2_gcnet_3": true
+   },
+   "rerun": {
+    "a2_gcnet_1": "exact",
+    "a2_gcnet_2": "exact",
+    "a2_gcnet_3": "exact"
+   },
+   "layer4": {
+    "a2_gcnet_1": false,
+    "a2_gcnet_2": false,
+    "a2_gcnet_3": false
+   }
+  },
+  "c2": {
+   "identical_pairs": "0/3",
+   "vs_reference_identical": {
+    "c2_gcnet_1": false,
+    "c2_gcnet_2": false,
+    "c2_gcnet_3": false
+   },
+   "rerun": {
+    "c2_gcnet_1": "exact",
+    "c2_gcnet_2": "exact",
+    "c2_gcnet_3": "exact"
+   },
+   "layer4": {
+    "c2_gcnet_1": false,
+    "c2_gcnet_2": false,
+    "c2_gcnet_3": false
+   }
+  }
+ }
+}

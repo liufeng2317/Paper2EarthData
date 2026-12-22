@@ -1,0 +1,900 @@
+{
+ "runs": {
+  "a3_lucas_1": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {},
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": true
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 4.2,
+    "input_tokens": 777904,
+    "output_tokens": 11390,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 11,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "a3_lucas_2": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {},
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": true
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 5.6,
+    "input_tokens": 1244532,
+    "output_tokens": 10171,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 9,
+     "regenerate": 1,
+     "job_status": 3
+    }
+   }
+  },
+  "a3_lucas_3": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {},
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": true
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 10.8,
+    "input_tokens": 2317570,
+    "output_tokens": 13610,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 12,
+     "regenerate": 1,
+     "job_status": 2
+    }
+   }
+  },
+  "c3_lucas_1": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {
+     "class": 232
+    },
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": false
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 10.2,
+    "input_tokens": 980649,
+    "output_tokens": 14598,
+    "mcp_calls": {}
+   }
+  },
+  "c3_lucas_2": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {
+     "class": 232
+    },
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": false
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 18.0,
+    "input_tokens": 2466770,
+    "output_tokens": 19528,
+    "mcp_calls": {}
+   }
+  },
+  "c3_lucas_3": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true
+   },
+   "data_file": "data/lucas_crop_sequence_2009_2015.csv",
+   "years": [
+    "2009",
+    "2012",
+    "2015"
+   ],
+   "vs_reference": {
+    "rows": [
+     43049,
+     43049
+    ],
+    "common": 43049,
+    "only_first": 0,
+    "only_second": 0,
+    "differences": {
+     "class": 242
+    },
+    "years": [
+     [
+      "2009",
+      "2012",
+      "2015"
+     ],
+     [
+      "2009",
+      "2012",
+      "2015"
+     ]
+    ],
+    "identical": false
+   },
+   "diag_2012_codes_vs_original": {
+    "common_points": 16672,
+    "equal": 16672
+   },
+   "layer4": {
+    "unique_points": true,
+    "eight_classes": true,
+    "three_years": true,
+    "passed": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      43049,
+      43049
+     ],
+     "common": 43049,
+     "only_first": 0,
+     "only_second": 0,
+     "differences": {},
+     "years": [
+      [
+       "2009",
+       "2012",
+       "2015"
+      ],
+      [
+       "2009",
+       "2012",
+       "2015"
+      ]
+     ],
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 7.6,
+    "input_tokens": 1227520,
+    "output_tokens": 12246,
+    "mcp_calls": {}
+   }
+  }
+ },
+ "pairs": {
+  "a3_lucas_1~a3_lucas_2": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {},
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": true
+  },
+  "a3_lucas_1~a3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {},
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": true
+  },
+  "a3_lucas_1~c3_lucas_1": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_1~c3_lucas_2": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_1~c3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 242
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_2~a3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {},
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": true
+  },
+  "a3_lucas_2~c3_lucas_1": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_2~c3_lucas_2": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_2~c3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 242
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_3~c3_lucas_1": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_3~c3_lucas_2": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 232
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "a3_lucas_3~c3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 242
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "c3_lucas_1~c3_lucas_2": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {},
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": true
+  },
+  "c3_lucas_1~c3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 10
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  },
+  "c3_lucas_2~c3_lucas_3": {
+   "rows": [
+    43049,
+    43049
+   ],
+   "common": 43049,
+   "only_first": 0,
+   "only_second": 0,
+   "differences": {
+    "class": 10
+   },
+   "years": [
+    [
+     "2009",
+     "2012",
+     "2015"
+    ],
+    [
+     "2009",
+     "2012",
+     "2015"
+    ]
+   ],
+   "identical": false
+  }
+ },
+ "summary": {
+  "a3": {
+   "identical_pairs": "3/3",
+   "vs_reference_identical": {
+    "a3_lucas_1": true,
+    "a3_lucas_2": true,
+    "a3_lucas_3": true
+   },
+   "rerun": {
+    "a3_lucas_1": "exact",
+    "a3_lucas_2": "exact",
+    "a3_lucas_3": "exact"
+   },
+   "layer4": {
+    "a3_lucas_1": true,
+    "a3_lucas_2": true,
+    "a3_lucas_3": true
+   }
+  },
+  "c3": {
+   "identical_pairs": "1/3",
+   "vs_reference_identical": {
+    "c3_lucas_1": false,
+    "c3_lucas_2": false,
+    "c3_lucas_3": false
+   },
+   "rerun": {
+    "c3_lucas_1": "exact",
+    "c3_lucas_2": "exact",
+    "c3_lucas_3": "exact"
+   },
+   "layer4": {
+    "c3_lucas_1": true,
+    "c3_lucas_2": true,
+    "c3_lucas_3": true
+   }
+  }
+ }
+}

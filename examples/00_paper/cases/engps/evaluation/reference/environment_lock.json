@@ -1,0 +1,11 @@
+{
+  "evaluator_core_sha256": "10a38ec1c704f9189a1cb8f1f5ebff9478267caffd223544f46194de4b34c06f",
+  "evaluator_sha256": "f2ec25b257790025a08efe49b2d764764e11c8baf531a1e95e5b8e539e266cee",
+  "implementation": "CPython",
+  "packages": {
+    "matplotlib": "3.10.9",
+    "numpy": "2.4.6",
+    "pandas": "3.0.2"
+  },
+  "python": "3.11.14"
+}

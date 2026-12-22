@@ -1,0 +1,70 @@
+{
+  "author_baseline": {
+    "full_1993_2016": {
+      "centered_rmse_mm": 9.822501137829788,
+      "correlation": 0.7714269481949927,
+      "months": 288
+    },
+    "post_training_2011_2016": {
+      "centered_rmse_mm": 5.595835166226516,
+      "correlation": 0.7963725863962755,
+      "months": 72
+    },
+    "pre_grace_1993_2002": {
+      "centered_rmse_mm": 8.64708910447391,
+      "correlation": 0.2547595926781983,
+      "months": 120
+    },
+    "uncertainty": {
+      "absolute_coverage_error": 0.31652777777777774,
+      "coverage_68": 0.9965277777777778
+    }
+  },
+  "author_product": {
+    "global_centered_rmse_max_mm": 20.0,
+    "global_correlation_min": 0.7,
+    "regional_correlation_median_min": 0.45,
+    "regional_correlation_p20_min": 0.0,
+    "regional_normalized_centered_rmse_median_max": 1.25,
+    "trend_map_correlation_min": 0.35
+  },
+  "case_id": "hydrology/twstore_multidecadal_twsa_v04",
+  "private_hashes": {
+    "author_global_diagnostics.csv.gz": {
+      "bytes": 5995,
+      "sha256": "5a3e1c73931119d423e9e3203c62ccd6ed329d599c65cec9cdaf8ffda5fd48b2"
+    },
+    "author_regional_diagnostics.csv.gz": {
+      "bytes": 660057,
+      "sha256": "c329fb16bb9083f1dec718f64eb14dc8d4e27cb2acd15a00f15ccb956b08c0f0"
+    },
+    "author_trend_map.nc": {
+      "bytes": 221839,
+      "sha256": "1fce0b9ce42d87f45cf05730e467b65cb18c7f734e6c98b7493f9406cba15ef6"
+    },
+    "independent_esa_lws.csv.gz": {
+      "bytes": 3995,
+      "sha256": "48b1e09734d8501a17dab71fb960a2a65818bd5a9ba0e60b483dfe16a63b64f9"
+    },
+    "reference_validation_overview.png": {
+      "bytes": 349402,
+      "sha256": "b69593dfda70b7175c506da195492b788803c49fe7f1d92f0d925d1690d93e99"
+    },
+    "target_grid.nc": {
+      "bytes": 1112249,
+      "sha256": "7c4bb01abd19802cc6bb2ec840b5a4363864649bcea64b7ecbf2d15143966223"
+    }
+  },
+  "qc": {
+    "global_first_difference_p99_max_mm": 1000.0,
+    "global_twsa_std_min_mm": 1.0,
+    "valid_land_month_coverage_min": 0.95,
+    "variance_span_min_mm2": 0.001
+  },
+  "schema_version": "1.0",
+  "strict_improvement": {
+    "centered_rmse_fraction_min": 0.02,
+    "correlation_gain_min": 0.01,
+    "coverage_error_noninferiority_tolerance": 0.005
+  }
+}

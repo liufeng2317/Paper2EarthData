@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Reproducing the paper | Paper2EarthData</title>
+<style>
+:root {
+  --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --border: #d1d9e0; --nav-bg: #f6f8fa;
+  --code-bg: #f3f4f6; --link: #0b5c66; --accent: #1b6f78; --row: #fafbfc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1419; --fg: #e6e8eb; --muted: #9aa4af; --border: #30363d; --nav-bg: #151b23;
+    --code-bg: #1c2229; --link: #6cc4cc; --accent: #6cc4cc; --row: #131920;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6;
+  display: flex; min-height: 100vh;
+}
+nav {
+  width: 15rem; flex: 0 0 15rem; background: var(--nav-bg); border-right: 1px solid var(--border);
+  padding: 1.5rem 1rem; position: sticky; top: 0; height: 100vh; overflow-y: auto;
+}
+nav .brand { font-weight: 700; font-size: 1.05rem; margin: 0 0 1rem 0.5rem; color: var(--fg); }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li a {
+  display: block; padding: 0.35rem 0.5rem; border-radius: 6px; color: var(--fg); text-decoration: none;
+  font-size: 0.95rem;
+}
+nav li a:hover { background: var(--code-bg); }
+nav li a.current { background: var(--accent); color: var(--bg); font-weight: 600; }
+main { flex: 1 1 auto; min-width: 0; padding: 2rem 3rem 4rem; }
+article { max-width: 60rem; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 1.8em 0 0.6em; }
+h1 { font-size: 2rem; margin-top: 0; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+h2 { font-size: 1.45rem; padding-bottom: 0.25em; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.15rem; }
+p, ul, ol { margin: 0 0 1em; }
+li { margin: 0.2em 0; }
+a { color: var(--link); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.88em;
+  background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px;
+}
+pre {
+  background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.9rem 1rem;
+  overflow-x: auto; line-height: 1.45;
+}
+pre code { background: none; padding: 0; font-size: 0.85em; }
+.table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+table { border-collapse: collapse; font-size: 0.9rem; min-width: 50%; }
+th, td { border: 1px solid var(--border); padding: 0.4rem 0.65rem; text-align: left; vertical-align: top; }
+th { background: var(--nav-bg); font-weight: 600; }
+tbody tr:nth-child(even) { background: var(--row); }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 52rem) {
+  body { display: block; }
+  nav { width: auto; height: auto; position: static; border-right: none; border-bottom: 1px solid var(--border); }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+  main { padding: 1.25rem 1rem 3rem; }
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="brand">Paper2EarthData</div>
+<ul>
+<li><a href="index.html">Paper2EarthData</a></li>
+<li><a href="cases.html">Datasets</a></li>
+<li><a href="reproduce.html" class="current" aria-current="page">Reproducing the paper</a></li>
+</ul>
+</nav>
+<main>
+<article>
+<h1 id="reproducing-the-paper">Reproducing the paper</h1>
+<h2 id="experiments">Experiments</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Part of the paper</th>
+<th>Folder in <code>examples/00_paper/</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Survey of dataset papers (Introduction; Supplementary Note 1)</td>
+<td><code>1_paper_survey/</code></td>
+</tr>
+<tr>
+<td>Reproducing a dataset does not make its workflow reusable</td>
+<td><code>2_reproduction/</code> (<code>contract/</code>, <code>control/</code>)</td>
+</tr>
+<tr>
+<td>Evaluation feedback resolves reconstruction failures</td>
+<td><code>2_reproduction/revision_loop/</code></td>
+</tr>
+<tr>
+<td>Agent-generated evaluators reduce manual development</td>
+<td><code>3_generated_evaluators/</code></td>
+</tr>
+<tr>
+<td>Verified workflows support consistent dataset extension</td>
+<td><code>4_extension/</code></td>
+</tr>
+<tr>
+<td>Reusing verified methods to build a new snow drought index</td>
+<td><code>5_new_dataset/</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each folder holds its data (task texts, grades, tests, measurements) in <code>data/</code> (<a href="../../examples/00_paper/README.md"><code>examples/00_paper/README.md</code></a>).</p>
+<h2 id="numbers">Numbers</h2>
+<p>Each folder with results holds <code>results.json</code> and <code>results.md</code>, recomputed from the grade files:</p>
+<pre><code class="language-bash">PYTHONPATH=. python -m examples.00_paper.common.final_numbers           # write
+PYTHONPATH=. python -m examples.00_paper.common.final_numbers --check   # compare
+</code></pre>
+<p>The 95% intervals of the share of runs passing each test are in <code>examples/00_paper/2_reproduction/data/pass_rate_intervals.json</code>.</p>
+<h2 id="data">Data</h2>
+<p>The inputs of the tasks, the evaluation references and the released products are in the data archive of the paper. Unpack it into <code>data/</code> (or set <code>PAPER2EARTHDATA_DATA_ARCHIVE_DIR</code>). The experiments take the general settings from <code>config.yaml</code> (the agent and its model, the reviewing agent, the conda environments); each dataset's own settings (its conda environments and where its article and inputs are in the archive) are in <code>examples/00_paper/cases/&lt;key&gt;/case.yaml</code>. The full texts of the corpus survey are not distributed.</p>
+<h2 id="agent-sessions">Agent sessions</h2>
+<p>The sessions are prepared, launched and graded with <code>examples/00_paper/common/</code> (<code>launch.py</code>, <code>grade.py</code>); the revision loop and evaluator generation run through <code>examples/00_paper/2_reproduction/scripts/</code> and <code>examples/00_paper/3_generated_evaluators/scripts/</code>. Running them needs the data archive and the Codex command-line interface. The sessions use the API keys <code>OPENAI_API_KEY</code> and, for the review of generated evaluators, <code>ANTHROPIC_API_KEY</code>, set in <code>.env</code> (<code>cp .env.example .env</code>; never committed) or in the environment; without a key they fall back to the subscription logins of Codex and Claude Code.</p>
+</article>
+<footer>Generated from docs/reproduce.md by docs/build_html.py.</footer>
+</main>
+</body>
+</html>

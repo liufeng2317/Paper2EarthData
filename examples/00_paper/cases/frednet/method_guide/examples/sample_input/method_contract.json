@@ -1,0 +1,83 @@
+{
+  "additional_top_level_fields_allowed": true,
+  "guaranteed_input_files": [
+    "positions/",
+    "station_manifest.csv",
+    "station_offsets.csv",
+    "method_contract.json"
+  ],
+  "output_file": "method.json",
+  "purpose": "Normative public method.json ABI used for production and every hidden synthetic rerun. The same file is mounted in every supported input.",
+  "required_static_values": {
+    "algorithm": "offset-aware annual/semiannual 1/sigma^2 WLS with synchronized iterative 3-WRMS day rejection",
+    "components": [
+      "north",
+      "east",
+      "up"
+    ],
+    "formal_sigma_filter_m": 0.02,
+    "maximum_clip_iterations": 20,
+    "uncertainty_method": "residual-scaled inverse WLS normal-matrix trend standard error",
+    "units": {
+      "input_displacement": "m",
+      "input_sigma": "m",
+      "uncertainty": "mm/year",
+      "velocity": "mm/year"
+    },
+    "wrms_rejection_multiple": 3.0
+  },
+  "schema_version": "frednet_gnss.public_method_contract.v1",
+  "station_diagnostics_contract": {
+    "additional_fields_allowed": true,
+    "invariants": [
+      "n_observations == velocity_estimates.csv.n_observations",
+      "n_input >= n_after_sigma_filter >= n_observations",
+      "n_rejected_sigma == n_input - n_after_sigma_filter",
+      "n_rejected_wrms == n_after_sigma_filter - n_observations"
+    ],
+    "key_set": "exact",
+    "key_source": "velocity_estimates.csv.station_id",
+    "required_fields": {
+      "clip_iterations": {
+        "json_type": "integer",
+        "minimum": 0
+      },
+      "converged": {
+        "const": true
+      },
+      "final_wrms_mm": {
+        "exact_keys": [
+          "north",
+          "east",
+          "up"
+        ],
+        "json_type": "object",
+        "values": {
+          "finite": true,
+          "json_type": "number",
+          "minimum": 0
+        }
+      },
+      "n_after_sigma_filter": {
+        "json_type": "integer",
+        "minimum": 0
+      },
+      "n_input": {
+        "json_type": "integer",
+        "minimum": 0
+      },
+      "n_observations": {
+        "json_type": "integer",
+        "minimum": 0
+      },
+      "n_rejected_sigma": {
+        "json_type": "integer",
+        "minimum": 0
+      },
+      "n_rejected_wrms": {
+        "json_type": "integer",
+        "minimum": 0
+      }
+    }
+  }
+}

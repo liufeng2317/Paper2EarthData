@@ -1,0 +1,58 @@
+{
+ "case": "oxygen_qc",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_oxygen_qc_1",
+ "controls": [
+  {
+   "id": "flip_weak_medium",
+   "family": "flip",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "6893633a21fed27d142ba22ae9f6c52bd7dd78eebffbbf7e41388753ad585305",
+    "qc_summary.csv": "8f488f4920def85fbb58f11191d8663ad12ea653a44749d277d67b2dc2364258"
+   }
+  },
+  {
+   "id": "flip_medium_strong",
+   "family": "flip",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "eba42591117be764f50faf4adb9354dad33e0c453ecdc587d5340f0b2dcd31b5",
+    "qc_summary.csv": "605b2834e080dc01f508368543dee3ee4a4042cca76514d472e195e5c37cc91e"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "fce14146b9974a3d9337eb609c2005af8994633d211923a1f926f4c1baac30a3",
+    "qc_summary.csv": "723fe669945d8d4b31d13226c0b03840eaff33b598fce32841d5c5c6fed1b99e"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "3d56add393530232accd39faeefff75632158680af97b62f58a0d4f72b192eef",
+    "qc_summary.csv": "d1ad4e0bf82473a1c42cd286a9300abb195d73bab758f3ba07057728806409a7"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "qc_flags.csv": "db98085ed101ec09f53e834ebe4f1116f3187c4d8f35e69915fe04605fc34e4a",
+    "qc_summary.csv": "dc27a2947196ae24ecaf2cd9ab38dd6104c6d1ad3a8da3453dd186a7e449f42a"
+   }
+  }
+ ]
+}

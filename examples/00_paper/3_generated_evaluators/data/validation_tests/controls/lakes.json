@@ -1,0 +1,28 @@
+{
+ "case": "lakes",
+ "form": "polygons",
+ "unit": "lake_id",
+ "time": "year",
+ "primary": {
+  "file": "greenland_lake_annual_inventory.gpkg",
+  "variables": {
+   "area_km2": "km2"
+  }
+ },
+ "families": [
+  "noise",
+  "scale",
+  "drop_units"
+ ],
+ "geometry": "polygons scaled about their centroid by the square root of the area factor; area_km2 recomputed from the geometry (the product requires geometry-derived areas); noise: one log-normal area factor per lake with sigma k / 2",
+ "secondary": {
+  "greenland_lake_area_change.csv": "recomputed from the perturbed inventory: lakes in at least two years, OLS slope of area on year, larger or smaller where |slope| >= 0.05 km2/yr (the base product's threshold), else stable"
+ },
+ "note": "constant and climatology do not apply to an inventory; a shift of years leaves the required year support (2016-2023) and is a format error, not a degradation; no precision control (areas derive from the geometry)",
+ "held_out_method": "each year's inventory replaced by the previous year's",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2023antj|2023-01-08T12:32:42.65|-14.901|166.828|26.6|||GFZ|gfz2023antj|Mw|6.99||Vanuatu Islands|

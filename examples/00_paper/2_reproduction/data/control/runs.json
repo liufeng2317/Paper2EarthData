@@ -1,0 +1,272 @@
+{
+ "rt1_spei12_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_spei12_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_spei12_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_visea_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_visea_2": {
+  "score": 0.6,
+  "reproduced": false,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_visea_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_bec_1": {
+  "score": 0.8,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_bec_2": {
+  "score": 0.8,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_bec_3": {
+  "score": 0.8,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_nh_swe_1": {
+  "score": 0.4,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_nh_swe_2": {
+  "score": 0.4,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_nh_swe_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_sea_ice_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_sea_ice_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_sea_ice_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_engps_1": {
+  "score": 0.2,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_engps_2": {
+  "score": 0.2,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_engps_3": {
+  "score": 0.2,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_rea_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_rea_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_rea_3": {
+  "score": 0.6,
+  "reproduced": false,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_oxygen_qc_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_oxygen_qc_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_oxygen_qc_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_gcnet_1": {
+  "score": 0.4,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_gcnet_2": {
+  "score": 0.4,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_gcnet_3": {
+  "score": 0.0,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_lakes_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_lakes_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": true
+ },
+ "rt1_lakes_3": {
+  "score": 0.6,
+  "reproduced": false,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_frednet_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_frednet_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_frednet_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_g3p_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_g3p_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_g3p_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_twstore_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_twstore_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_twstore_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_lucas_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_lucas_2": {
+  "score": 0.4,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_lucas_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ },
+ "rt1_geofon_1": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_geofon_2": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": true,
+  "environment_record": false
+ },
+ "rt1_geofon_3": {
+  "score": 0.6,
+  "reproduced": true,
+  "regenerable": false,
+  "environment_record": false
+ }
+}

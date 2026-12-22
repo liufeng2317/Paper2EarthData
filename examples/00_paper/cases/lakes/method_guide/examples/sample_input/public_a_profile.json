@@ -1,0 +1,15 @@
+{
+  "case_id": "cryosphere/greenland_lake_inventory_series_v05_sample",
+  "method_rows": 109,
+  "recoverability": {
+    "all_OLS_inputs_present": true,
+    "method_and_source_present": true,
+    "region_and_margin_present": true,
+    "start_end_present": true,
+    "temperature_average_present": true,
+    "year_lake_geometry_present": true
+  },
+  "schema_version": "1.0",
+  "upstream_processing_excluded": true,
+  "years": 8
+}

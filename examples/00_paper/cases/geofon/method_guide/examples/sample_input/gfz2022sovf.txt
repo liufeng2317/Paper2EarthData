@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022sovf|2022-09-22T06:16:08.89|18.33|-102.938|15.0|||GFZ|gfz2022sovf|Mw|6.79||Michoacan, Mexico|

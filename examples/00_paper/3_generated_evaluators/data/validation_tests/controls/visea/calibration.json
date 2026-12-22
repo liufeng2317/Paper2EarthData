@@ -1,0 +1,143 @@
+{
+ "case": "visea",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_visea_2",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "visea_et.nc": "a4d6b61fb2cae5050ab47dba5cd546781e668435d4d4dcbd334c21eed73c650d"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "visea_et.nc": "a4d6b61fb2cae5050ab47dba5cd546781e668435d4d4dcbd334c21eed73c650d"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "visea_et.nc": "386d59c38f34743bb90edfc9c2692825c250cb61d25085f33ae54c7499e55ec2"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "f623611e3eaba89d1e8867e870bd9cfa90191d768a34ce277bc5bfedb530476c"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "bbdb98be34ae72bc8175fe324880ea2894ba2cda6f2398c823d070d3f3a0b2b8"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "visea_et.nc": "70922b92683062a435a1a2616b576999dd97a6b89eb25f7d5bbf6b576e1c91cd"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "87d6f0712a5534881fb8cd5c336b6e8ac84fd3a1437f3159484d841e60bb3304"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "1d1e24ea47778920049038e061f79402ca11ebd3f3e7088fc9e6b6d8ddf1747b"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "visea_et.nc": "79a42dc4a2e81c2f5f2b74d66958c8cd756dda43642ed157c880a97b698d765f"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "12bc341b072d6c4b3c26f1ecc02e81a4bfca2a701bf3719add6003b00196f9cd"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "e333cba81b1106e381cf5411a4373d1701e59cbfeae4d3bd78d5b48e491fce91"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "visea_et.nc": "6e4573f2f8756da02d3d78b65a5146d6bbb836b63cf5adfbae341637d85e9ee2"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "92c94d4fc7795786cd5c7ea11702e7067a060020b74f10aaf17fc9e765f2d1b8"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "visea_et.nc": "1840b56cb725d2056a83eee1cb1a098a19838a961d8a4d2c2d44510c1a4877ea"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "visea_et.nc": "c7329bc4b80d61fef45625600b0f7a1798af75a12db723975c14c3058386e5ed"
+   }
+  }
+ ]
+}

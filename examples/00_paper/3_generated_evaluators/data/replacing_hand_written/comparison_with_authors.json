@@ -1,0 +1,277 @@
+{
+ "lg_engps_1": {
+  "calls": [
+   0.6
+  ],
+  "released": 1,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.2,
+  "vs_authors": {
+   "author_values_covered": 0.9944,
+   "iwv_mae": 0.0233,
+   "iwv_max_abs": 0.859,
+   "iwv_r": 0.99999
+  }
+ },
+ "lp_engps_1": {
+  "calls": [
+   0.2,
+   0.6
+  ],
+  "released": 2,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "author_values_covered": 1.0,
+   "iwv_mae": 0.0232,
+   "iwv_max_abs": 0.859,
+   "iwv_r": 0.99999
+  }
+ },
+ "lc_engps_2": {
+  "calls": [
+   0.2,
+   0.6
+  ],
+  "released": 2,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "author_values_covered": 1.0,
+   "iwv_mae": 0.0233,
+   "iwv_max_abs": 0.859,
+   "iwv_r": 0.99999
+  }
+ },
+ "lc_engps_3": {
+  "calls": [
+   0.2,
+   0.6
+  ],
+  "released": 2,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "author_values_covered": 1.0,
+   "iwv_mae": 0.0141,
+   "iwv_max_abs": 0.868,
+   "iwv_r": 0.99999
+  }
+ },
+ "lg_gcnet_1": {
+  "calls": [
+   0.6
+  ],
+  "released": 1,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.4,
+  "vs_authors": {
+   "TA2": {
+    "covered": 0.9993,
+    "mae": 0.001
+   },
+   "P": {
+    "covered": 1.0,
+    "mae": 0.0
+   },
+   "RH1": {
+    "covered": 0.9999,
+    "mae": 0.156
+   },
+   "VW2": {
+    "covered": 0.9999,
+    "mae": 0.003
+   },
+   "DW2": {
+    "covered": 0.9907,
+    "mae": 0.0
+   },
+   "DW2_DYE2_mae_deg": 0.0
+  }
+ },
+ "lp_gcnet_1": {
+  "calls": [
+   0.4,
+   0.6
+  ],
+  "released": 2,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "TA2": {
+    "covered": 0.9993,
+    "mae": 0.001
+   },
+   "P": {
+    "covered": 0.9996,
+    "mae": 0.0
+   },
+   "RH1": {
+    "covered": 0.9917,
+    "mae": 0.099
+   },
+   "VW2": {
+    "covered": 0.9999,
+    "mae": 0.003
+   },
+   "DW2": {
+    "covered": 0.9928,
+    "mae": 0.0
+   },
+   "DW2_DYE2_mae_deg": 0.0
+  }
+ },
+ "lc_gcnet_1": {
+  "calls": [
+   0.0,
+   0.6
+  ],
+  "released": 2,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "TA2": {
+    "covered": 0.9993,
+    "mae": 0.001
+   },
+   "P": {
+    "covered": 1.0,
+    "mae": 0.0
+   },
+   "RH1": {
+    "covered": 0.9999,
+    "mae": 0.156
+   },
+   "VW2": {
+    "covered": 0.9999,
+    "mae": 0.003
+   },
+   "DW2": {
+    "covered": 0.9998,
+    "mae": 0.0
+   },
+   "DW2_DYE2_mae_deg": 0.0
+  }
+ },
+ "lc_gcnet_2": {
+  "calls": [
+   0.4,
+   null,
+   0.4,
+   0.6
+  ],
+  "released": 4,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "TA2": {
+    "covered": 0.9987,
+    "mae": 0.001
+   },
+   "P": {
+    "covered": 0.9997,
+    "mae": 0.0
+   },
+   "RH1": {
+    "covered": 0.9991,
+    "mae": 0.157
+   },
+   "VW2": {
+    "covered": 0.9999,
+    "mae": 0.003
+   },
+   "DW2": {
+    "covered": 0.9926,
+    "mae": 0.0
+   },
+   "DW2_DYE2_mae_deg": 0.0
+  }
+ },
+ "lc_gcnet_3": {
+  "calls": [
+   0.0,
+   0.4,
+   0.6
+  ],
+  "released": 3,
+  "score_in_session": 0.6,
+  "hand_evaluator": 0.6,
+  "vs_authors": {
+   "TA2": {
+    "covered": 0.9993,
+    "mae": 0.001
+   },
+   "P": {
+    "covered": 1.0,
+    "mae": 0.0
+   },
+   "RH1": {
+    "covered": 0.9919,
+    "mae": 0.099
+   },
+   "VW2": {
+    "covered": 0.9999,
+    "mae": 0.003
+   },
+   "DW2": {
+    "covered": 0.9928,
+    "mae": 0.0
+   },
+   "DW2_DYE2_mae_deg": 0.0
+  }
+ },
+ "lg_nh_swe_1": {
+  "calls": [
+   0.8,
+   0.8,
+   0.8,
+   0.6,
+   0.8
+  ],
+  "released": 5,
+  "score_in_session": 0.8,
+  "hand_evaluator": 0.8,
+  "vs_authors": {
+   "author_days_covered": 1.0,
+   "swe_mae_vs_author_mm": 20.2,
+   "swe_r_vs_author": 0.9976,
+   "rmse_vs_surveys_mm": 20.9,
+   "author_rmse_vs_surveys_mm": 26.8,
+   "survey_days": 5065
+  }
+ },
+ "lp_nh_swe_1": {
+  "calls": [
+   0.8
+  ],
+  "released": 1,
+  "score_in_session": 0.8,
+  "hand_evaluator": 0.8,
+  "vs_authors": {
+   "author_days_covered": 1.0,
+   "swe_mae_vs_author_mm": 20.6,
+   "swe_r_vs_author": 0.9968,
+   "rmse_vs_surveys_mm": 18.7,
+   "author_rmse_vs_surveys_mm": 26.8,
+   "survey_days": 5065
+  }
+ },
+ "lc_nh_swe_3": {
+  "calls": [
+   0.4,
+   0.8,
+   0.8
+  ],
+  "released": 3,
+  "score_in_session": 0.8,
+  "hand_evaluator": 0.8,
+  "vs_authors": {
+   "author_days_covered": 1.0,
+   "swe_mae_vs_author_mm": 12.5,
+   "swe_r_vs_author": 0.995,
+   "rmse_vs_surveys_mm": 20.0,
+   "author_rmse_vs_surveys_mm": 26.8,
+   "survey_days": 5065
+  }
+ }
+}

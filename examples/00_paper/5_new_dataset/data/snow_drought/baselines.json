@@ -1,0 +1,40 @@
+{
+ "nh_swe_unchanged": {
+  "pairs": 1705,
+  "pairs_possible": 1817,
+  "station_targets": 98,
+  "drought_years_observed": 283,
+  "detected": 114,
+  "false_alarms": 101,
+  "spearman_median": 0.73,
+  "spearman_q25_q75": [
+   0.59,
+   0.83
+  ],
+  "rmse_median": 0.73,
+  "by_target": {
+   "apr1": 0.66,
+   "feb1": 0.77,
+   "mar1": 0.74
+  }
+ },
+ "snow_depth_only": {
+  "pairs": 1705,
+  "pairs_possible": 1817,
+  "station_targets": 98,
+  "drought_years_observed": 283,
+  "detected": 131,
+  "false_alarms": 100,
+  "spearman_median": 0.71,
+  "spearman_q25_q75": [
+   0.6,
+   0.83
+  ],
+  "rmse_median": 0.73,
+  "by_target": {
+   "apr1": 0.69,
+   "feb1": 0.75,
+   "mar1": 0.72
+  }
+ }
+}

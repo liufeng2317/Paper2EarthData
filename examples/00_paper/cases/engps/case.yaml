@@ -1,0 +1,10 @@
+# Settings of this dataset in the paper's experiments. Data paths are relative to data_archive_dir in config.yaml.
+name: engps_integrated_water_vapour_product                  # the dataset's name in the experiment data files
+article_doi: 10.5194/essd-15-723-2023
+code_env: seismoagent                                        # conda environment of the agent's sessions and of the product
+test_env: earthagent                                         # conda environment of the regeneration test
+data:
+  article: case_data/engps/article.md                        # the article as given to the agent
+  inputs: case_data/engps/inputs                             # the inputs of the reproduction task
+  inputs_method: case_data/engps/inputs_method               # the inputs of the task with a step-by-step method description
+  method_description: case_data/engps/method_description.md  # that description

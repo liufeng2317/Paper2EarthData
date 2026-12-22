@@ -1,0 +1,36 @@
+{
+ "case": "gcnet",
+ "form": "station_series",
+ "unit": "station_id",
+ "time": "timestamp",
+ "primary": {
+  "file": "gcnet_multistation_hourly.csv",
+  "variables": {
+   "TA2": "degC",
+   "P": "hPa",
+   "RH1": "%",
+   "VW2": "m s-1",
+   "DW2": "degree"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift"
+ ],
+ "smooth": "1 day per station",
+ "circular": [
+  "DW2"
+ ],
+ "held_out_method": "each station takes the series of another station (cyclic order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

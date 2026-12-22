@@ -1,0 +1,22 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "figure_decodable_png",
+ "anchor_type": "author_artefact",
+ "metric": "pixel dimensions",
+ "value": [
+  1950,
+  870
+ ],
+ "threshold": [
+  600,
+  300
+ ],
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": ""
+}

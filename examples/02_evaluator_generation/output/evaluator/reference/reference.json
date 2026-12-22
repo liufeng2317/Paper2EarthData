@@ -1,0 +1,6 @@
+{
+ "data/public_a.csv.gz": {"kind": "input", "description": "the task's input: daily snow depth at Kühtai with observed SWE in five calibration snow years (the same file as the input data)"},
+ "data/private_b.csv.gz": {"kind": "independent_observations", "description": "daily snow-pillow SWE at Kühtai in the snow years without calibration observations, held out from the construction"},
+ "data/private_c.csv.gz": {"kind": "rebuild", "description": "the article's method (DeltaSNOW_Regio) rebuilt on the task's input: the level of the authors' method on these data"},
+ "data/original_alpine_parameters.csv.gz": {"kind": "rebuild", "description": "daily SWE from the article's method with the parameters of its Alpine calibration, on the task's input"}
+}

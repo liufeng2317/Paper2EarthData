@@ -1,0 +1,89 @@
+{
+ "case": "bec",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_bec_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "44c5b59ce166fdcf126c9a6333c32cd06593cef65b6f272c9d55bba768aff7f1"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "250332ebdcc9e3178431f8b30a4f26db04dd6cdda1362750d04b816aea91f785"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "1c9b4bf659b11ad1b03b31ece7c3aeeb45e603e6d765c36a59490bd1f28bb120"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "95e53e7eb34d7dcae72aa3692b521f938cbb282e95c0d59a35ec9d0089f3652b"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "751e55c09c43d0169e13fe8a5fbc13f33b15fc61638442c29ce7bbc5c8b5816f"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "be7e22745567489048196c5e8cf9c487ec6f651e27be5b61add31f7233b29eb2"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "380813ff8fbf86d258b907b69b76d8ec9630d4c999bf553faa862e34e55ccef7"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "8c0852172ba0759d631e142889eaf30a6a975f7f3c03ff7a24b432f78e1e9322"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "04e7405b9a894a960351fe6717e8f98e29db264586ac3da18bd39f592de7cf46"
+   }
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "case": "lucas",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_lucas_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "69f8e0acdbcc4ddf3100798c4bb84c6c082874f90a5af1c70beac8625d36e57d"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "7d8d8891a22f64d5599959770920a8b193185c1d5190e57980b1370abf0f4ceb"
+   }
+  },
+  {
+   "id": "reassign_weak",
+   "family": "reassign",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "4a9d2f7d58c1508a1350a73f5d46ab53d474178c1962aa125600f456e3e15155"
+   }
+  },
+  {
+   "id": "reassign_medium",
+   "family": "reassign",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "3e9e709f49b7aee9f479fd8b1c93f32141ea04ac82d9043147b7ff243becbea4"
+   }
+  },
+  {
+   "id": "reassign_strong",
+   "family": "reassign",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "cd08c4d05361e9a648f73b1ad0b8010928eb76234e7b983ee6679008e8ae17df"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "bae4a11c169f7f7a63d212e6a3698275cebf17a9664a159ecd50d2be2e419fbc"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "e702289c3fd4590531d3519565877287b20ec75b0bf980ea7586a1d44c34ca69"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "51a8bd7ffa7d1846fd0591983711a85bb8a0c103432fec1ce0293a5f9e177fb9"
+   }
+  }
+ ]
+}

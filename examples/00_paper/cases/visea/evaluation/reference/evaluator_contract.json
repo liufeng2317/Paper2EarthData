@@ -1,0 +1,35 @@
+{
+  "author_product_expected_score": 0.6,
+  "candidate_failure_status": "completed with scientific score; invalid evaluator reference is evaluator_internal_error",
+  "cumulative": true,
+  "figure": {
+    "candidate_required": false,
+    "pixel_scored": false,
+    "reference_required": false
+  },
+  "levels": {
+    "0.2": "Readable ET NetCDF, 68 ordered sites, target date, units, coordinates, IGBP and public input hash",
+    "0.4": "0.2 plus finite physical range and non-degenerate site variation",
+    "0.6": "0.4 plus MAE <= author MAE + 0.2 mm/d on all 68 observations; RMSE reported but not gated at this level",
+    "0.8": "0.6 plus positive frozen aggregate RMSE and MAE gains over the author product",
+    "1.0": "0.8 plus positive RMSE and MAE gains in every three macro-IGBP and three geographic transfer blocks"
+  },
+  "schema_version": "1.0",
+  "score_levels": [
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "task_id": "hydrology/visea_nrt_et_v03",
+  "evaluation_version": "visea_science_v2",
+  "excluded_from_scoring": [
+    "reports",
+    "source code",
+    "figures and pixel dimensions",
+    "exact ancillary file set",
+    "task version label",
+    "descriptive global attributes"
+  ]
+}

@@ -1,0 +1,22 @@
+# General settings of Paper2EarthData, read by the paper2earthdata command and by the examples (examples/).
+# API keys are in .env beside this file (see .env.example). Paths are absolute or relative to this folder; an empty
+# value takes the default noted beside it. Command-line options and environment variables take precedence.
+
+agent:                       # the coding agent that builds products, where an example launches one
+  harness: codex
+  model: gpt-5.6-sol
+  reasoning_effort: medium
+
+review_agent:                # the agent that reviews generated evaluators, where an example launches one
+  harness: claude-code
+  model: claude-opus-5-5
+  reasoning_effort: high
+
+evaluation:                  # the evaluation loop (init --evaluate, evaluation-service)
+  max_calls: 5               # evaluations an agent may request for one product; 1: a single evaluation
+  author_level: 0.6          # the score at the level of the published dataset
+
+conda:                       # the conda command (default: CONDA_EXE or conda on PATH)
+conda_envs_dir:              # folder holding the conda environments products run in (default: beside the current one)
+fresh_env_dir:               # where `check --fresh` builds a product's environment (default: ~/.cache/paper2earthdata/edp)
+mcp_server_python:           # Python interpreter, with the mcp package, that serves products to agents (default: the current one)

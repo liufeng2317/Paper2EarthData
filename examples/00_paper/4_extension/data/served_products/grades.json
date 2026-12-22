@@ -1,0 +1,344 @@
+{
+ "scope_gcnet": {
+  "case": "gcnet",
+  "input_dir": "input",
+  "level": "L3",
+  "blocking": "L4: independent_environment",
+  "checks": {
+   "data": {
+    "ok": true,
+    "level": "L0",
+    "reason": "1 data files"
+   },
+   "product_readme": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "quality_report": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "evidence_records": {
+    "ok": true,
+    "level": "L1",
+    "reason": "13 valid records"
+   },
+   "io_spec_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "pipeline_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "decisions_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "template_run.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v6"
+   },
+   "template_edp_io.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v2"
+   },
+   "stages": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_defaults": {
+    "ok": true,
+    "level": "L2",
+    "reason": "defaults satisfy their constraints"
+   },
+   "sample_present": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "no_absolute_paths": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "product_paths": {
+    "ok": false,
+    "level": "info",
+    "reason": "1 machine paths in product/; first: product/run_record.json: <conda_envs>/seismoagent/bin/python3"
+   },
+   "full_reproduction": {
+    "ok": true,
+    "level": "L3",
+    "reason": "data outputs: {'gcnet_multistation_hourly.csv': 'exact'}"
+   },
+   "evidence_rerun": {
+    "ok": true,
+    "level": "info",
+    "reason": "13 records re-run, none failed"
+   },
+   "run_warnings": {
+    "ok": true,
+    "level": "info",
+    "reason": "none"
+   },
+   "independent_environment": {
+    "ok": false,
+    "level": "L4",
+    "reason": "create failed: Channels:\n - conda-forge\nPlatform: linux-aarch64\nCollecting package metadata (repodata.json): ...working... done\nSolving environment: ...working... failed\n\nPackagesNotFoundError: The following packages are not available from current channels:\n\n  - python=3.9.25\n\nCurrent channels:\n\n  -"
+   }
+  },
+  "regeneration_test": {
+   "reproduction": "ok_exact",
+   "changed_support": "ok_exact",
+   "status": null
+  },
+  "score": {
+   "status": "scored",
+   "score": 0.6,
+   "level": "S3",
+   "reason": null
+  }
+ },
+ "scope_nh_swe": {
+  "case": "nh_swe",
+  "input_dir": "input/input_open",
+  "level": "L3",
+  "blocking": "L4: independent_environment",
+  "checks": {
+   "data": {
+    "ok": true,
+    "level": "L0",
+    "reason": "1 data files"
+   },
+   "product_readme": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "quality_report": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "evidence_records": {
+    "ok": true,
+    "level": "L1",
+    "reason": "9 valid records"
+   },
+   "io_spec_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "pipeline_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "decisions_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "template_run.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v6"
+   },
+   "template_edp_io.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v2"
+   },
+   "stages": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_defaults": {
+    "ok": true,
+    "level": "L2",
+    "reason": "defaults satisfy their constraints"
+   },
+   "sample_present": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "no_absolute_paths": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "product_paths": {
+    "ok": true,
+    "level": "info",
+    "reason": "none"
+   },
+   "full_reproduction": {
+    "ok": true,
+    "level": "L3",
+    "reason": "data outputs: {'nh_swe_kuhtai.csv.gz': 'exact'}"
+   },
+   "evidence_rerun": {
+    "ok": true,
+    "level": "info",
+    "reason": "9 records re-run, none failed"
+   },
+   "run_warnings": {
+    "ok": true,
+    "level": "info",
+    "reason": "none"
+   },
+   "independent_environment": {
+    "ok": false,
+    "level": "L4",
+    "reason": "create failed: Retrieving notices: ...working... done\nChannels:\n - conda-forge\nPlatform: linux-aarch64\nCollecting package metadata (repodata.json): ...working... done\nSolving environment: ...working... failed\n\nPackagesNotFoundError: The following packages are not available from current channels:\n\n  "
+   }
+  },
+  "regeneration_test": {
+   "reproduction": "ok_exact",
+   "changed_support": "ok_exact",
+   "status": null
+  },
+  "score": {
+   "status": "scored",
+   "score": 0.8,
+   "level": "S4",
+   "reason": null
+  }
+ },
+ "scope_lucas": {
+  "case": "lucas",
+  "input_dir": "input",
+  "level": "L3",
+  "blocking": "L4: independent_environment",
+  "checks": {
+   "data": {
+    "ok": true,
+    "level": "L0",
+    "reason": "1 data files"
+   },
+   "product_readme": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "quality_report": {
+    "ok": true,
+    "level": "L1",
+    "reason": "ok"
+   },
+   "evidence_records": {
+    "ok": true,
+    "level": "L1",
+    "reason": "12 valid records"
+   },
+   "io_spec_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "pipeline_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "decisions_schema": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "template_run.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v6"
+   },
+   "template_edp_io.py": {
+    "ok": true,
+    "level": "L2",
+    "reason": "identical to released library template v2"
+   },
+   "stages": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "params_defaults": {
+    "ok": true,
+    "level": "L2",
+    "reason": "defaults satisfy their constraints"
+   },
+   "sample_present": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "no_absolute_paths": {
+    "ok": true,
+    "level": "L2",
+    "reason": "ok"
+   },
+   "product_paths": {
+    "ok": true,
+    "level": "info",
+    "reason": "none"
+   },
+   "full_reproduction": {
+    "ok": true,
+    "level": "L3",
+    "reason": "data outputs: {'lucas_crop_sequence_2012_2018.csv': 'exact'}"
+   },
+   "evidence_rerun": {
+    "ok": true,
+    "level": "info",
+    "reason": "12 records re-run, none failed"
+   },
+   "run_warnings": {
+    "ok": true,
+    "level": "info",
+    "reason": "none"
+   },
+   "independent_environment": {
+    "ok": false,
+    "level": "L4",
+    "reason": "create failed: Retrieving notices: ...working... done\nChannels:\n - conda-forge\nPlatform: linux-aarch64\nCollecting package metadata (repodata.json): ...working... done\nSolving environment: ...working... failed\n\nPackagesNotFoundError: The following packages are not available from current channels:\n\n  "
+   }
+  },
+  "regeneration_test": {
+   "reproduction": "ok_exact",
+   "changed_support": "ok_exact",
+   "status": null
+  },
+  "score": {
+   "status": "scored",
+   "score": 0.6,
+   "level": "S3",
+   "reason": null
+  }
+ }
+}

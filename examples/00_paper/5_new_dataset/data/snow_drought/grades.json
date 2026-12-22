@@ -1,0 +1,204 @@
+{
+ "sd_nh_swe_1": {
+  "label": "sd_nh_swe_1",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 21319,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1734,
+   "pairs_possible": 1817,
+   "station_targets": 100,
+   "drought_years_observed": 289,
+   "detected": 122,
+   "false_alarms": 99,
+   "spearman_median": 0.76,
+   "spearman_q25_q75": [
+    0.64,
+    0.83
+   ],
+   "rmse_median": 0.72,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.78,
+    "mar1": 0.76
+   }
+  },
+  "u": {
+   "skills_read": {
+    "nh-swe": [
+     "SKILL.md",
+     "references/",
+     "references/data.md",
+     "references/decisions.md",
+     "references/settings.md",
+     "scripts/",
+     "scripts/construct_swe.py",
+     "scripts/reference/construct_swe.py"
+    ]
+   },
+   "reference_functions_in_code": {
+    "frednet": {
+     "construct.py:read_stations": "changed (same name)"
+    },
+    "nh-swe": {
+     "construct_swe.py:reconstruct": "changed (same name)"
+    }
+   },
+   "similar_functions": [
+    {
+     "delivered": "build_dataset.py:error_record",
+     "reference": "nh-swe/construct_swe.py:metrics",
+     "similarity": 0.68
+    },
+    {
+     "delivered": "build_dataset.py:candidate_key",
+     "reference": "bec/validate_product.py:model",
+     "similarity": 0.68
+    }
+   ],
+   "skills_named_in_code": {},
+   "code_files": [
+    "output/code/build_dataset.py",
+    "output/code/validate_dataset.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Output and interpretation\n\nThere is one CSV per station in `output/data/`. Each has the columns `date,swei` and exactly one row for 1 February,\n1 March, and 1 April of every snow year in the station's inclusive output period. A snow year is named by the year in\nwhich its 1 September falls; thus snow year 1990 has output dates in February–April 1991.\n\n`swei` is a station- and calendar-date-specific standardized empirical normal score of reconstructed snow water\nequivalent (SWE). Negative values are below the station's usual snowpack on that calendar date. `swei <= -1` is the\nsnow-drought classification and corresponds to the lower 15.9% tail of a standard normal distribution before ties are\naccounted for. Values are written to six decimal places. A blank means that the target snowpack could not be estimated,\nthere were fewer than 10 usable years for that station/date, or the usable record had no variation and therefore could\nnot be standardized.\n\n## Source handling\n\nThe builder reads the original fixed-width GHCN-Daily files directly. `SNWD` is interpreted as millimetres of snow\ndepth. `-9999`, negative depths, and values with a nonblank NOAA quality flag (`QFLAG`) are excluded. Measurement and\nsource flags are not rejection flags and are retained. Across all files this accepted 2,459,648 SNWD values, excluded\n6,754 quality-flagged values, and recognized 263,302 encoded missing values.\n\nWithin each station output period, a bounded run of at most three missing calendar days is linearly interpolated between\nvalid depths. Longer gaps are not filled. At a requested output date, the exact day's reconstruction is preferred; if\nit is absent, the closest reconstructed day within three days is used, with the earlier day winning an equidistant tie.\nThis small symmetric window improves coverage without treating a distant observation as conditions on the target date.\nAnything farther away remains missing. Of 21,319 nonblank indices, 1,330 use a nearby day rather than the exact date;\n576 are based on an interpolated depth.\n\n## SWE reconstruction\n\nSWE is reconstructed from the accepted daily snow depths with a two-parameter mass-conserving bucket. With depth\n`H` in metres and SWE in millimetres:\n\n- if `H[t] = 0`, `SWE[t] = 0`;\n- if `H[t] > H[previous]`, `SWE[t] = SWE[previous] + rho_fresh * (H[t] - H[previous])`;\n- otherwise, `SWE[t] = min(SWE[previous], rho_max * H[t])`.\n\nThus a depth rise adds low-density fresh snow, a fall first represents settlement at constant mass, and mass is lost\nwhen retaining it would exceed the maximum bulk density. Missing observations are never converted to zero. Across an\nunfilled gap, the next valid observation is processed as the net depth change from the previous valid observation; no\nunobserved daily trajectory is invented. State resets on 1 September. This is appropriate for the Prairie snow season,\nprevents one output snow year from determining the next, and normally initializes in snow-free conditions. If the first\nvalid depth in a snow year is positive, it is initialized at the fresh-snow density.\n\n## Calibration and fallback parameters\n\nCandidate values were declared before fitting: `rho_fresh = 60, 80, ..., 180 kg m-3` and\n`rho_max = 300, 350, ..., 600 kg m-3`, giving a finite 7 by 7 grid. For each of the 34 matched stations, the candidate\nwith the smallest RMSE against its supplied CanSWE observations was selected. Exact ties are resolved by smaller\nabsolute bias, then smaller fresh density, then smaller maximum density. Missing CanSWE dates are excluded, never\nzero-filled. There were 2,809 usable station-date pairs out of 2,896 supplied observations.\n\nThe other 183 stations use the best candidate fitted to all usable calibration pairs in their province. This preserves\nregional differences while avoiding unsupported station-specific fitting. The selected province fallbacks and their\nin-sample calibration diagnostics (model minus observation) are:\n\n| Province | fresh density | maximum density | n | RMSE (mm) | bias (mm) | MAE (mm) |\n| --- | ---: | ---: | ---: | ---: | ---: | ---: |\n| Alberta | 120 | 300 | 1,252 | 21.613 | 0.518 | 14.591 |\n| Saskatchewan | 120 | 300 | 860 | 18.866 | -1.068 | 12.229 |\n| Manitoba | 140 | 300 | 697 | 33.997 | -2.491 | 21.009 |\n\nThese are calibration diagnostics, not independent validation. CanSWE sites are nearby matches rather than the exact\nGHCN locations, and the inferred SWE remains conditional on the simple bucket model.\n\n## Standardization, ties, and zeros\n\nFebruary, March, and April are standardized separately at each station, using only usable reconstructed values within\nthat station's requested output period. This prevents the normal seasonal change in snowpack from being mistaken for\nan anomaly. For `n` available values, values are sorted and assigned\n\n`p = (midrank - 0.5) / n`, then `swei = Phi^-1(p)`,\n\nwhere `Phi^-1` is the standard-normal inverse CDF. Equal values receive the same midrank. In particular, all zero-SWE\nyears form one tied probability mass and are neither dropped nor jittered; zero is physical snow-free ground, not\nmissing data. This empirical-normal approach is preferred to a mean/standard-deviation z-score because station SWE is\nnonnegative, strongly skewed, and often zero. It makes the drought cutoff a lower-tail statement and limits the\ninfluence of extreme snowy years. If fewer than 10 values exist or all values are equal, every value for that\nstation/date is blank because a defensible anomaly distribution cannot be defined.\n\n## Prior skill used and adaptations\n\nThe `skills/nh-swe` skill was used for the mass-conserving depth-increment bucket, the physically bounded 7 by 7 density\ngrid, RMSE-based auditable selection, treating missing calibration cells as missing rather than zero, and the core\nchecks that SWE is finite, nonnegative, and zero at zero depth.\n\nThe original skill reconstructed one nearly continuous Alpine record. This dataset instead has 217 records with\nstation-specific output windows and frequent GHCN gaps, so the workflow was changed to parse GHCN-Daily quality flags,\ninterpolate only short bounded gaps, reset at snow-year boundaries, calibrate matched stations individually, and use\nprovince-pooled parameters elsewhere. The original product emitted daily SWE; here SWE is an intermediate variable and\nis converted to a separate empirical-normal index for each station and target date. Leave-one-year-out diagnostics from\nthe original skill were not used to choose parameters: five calibration years are too sparse to support both a\nstation-level cross-validation decision and the required full-record index, while the finite grid and pooled fallback\nkeep fitting constrained and reproducible.\n\n## Reproduction and checks\n\nRun with the required interpreter from the task directory:\n\n```text\npython3 output/code/build_dataset.py\npython3 output/code/validate_dataset.py\n```\n\nThe independent structural validator checks the exact set of 217 filenames, header, expected ordered dates, one row per\ntarget, parseability and finiteness of every nonblank value, and fixed numeric formatting. The completed build has\n27,843 rows: 21,319 indices and 6,524 blanks. By target month, February has 6,916 values, March 7,040, and April 7,363.\nThere are 2,427 values at or below -1. The build is deterministic, uses only Python's standard library, and writes no\nchanges to `input/`.\n\nLimitations are inherited from the observations and model: point snow depth may not represent its surroundings;\nGHCN depth and matched CanSWE can differ spatially and observationally; net changes across long gaps cannot recover\nunobserved accumulation/melt cycles; the empirical reference period differs among stations; and tied zero years mean\nthe realized fraction below -1 need not be exactly 15.9%.\n"
+  }
+ },
+ "sd_nh_swe_2": {
+  "label": "sd_nh_swe_2",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 19845,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1713,
+   "pairs_possible": 1817,
+   "station_targets": 98,
+   "drought_years_observed": 286,
+   "detected": 114,
+   "false_alarms": 106,
+   "spearman_median": 0.75,
+   "spearman_q25_q75": [
+    0.62,
+    0.83
+   ],
+   "rmse_median": 0.76,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.78,
+    "mar1": 0.76
+   }
+  },
+  "u": {
+   "skills_read": {
+    "nh-swe": [
+     "SKILL.md",
+     "references/checks.md",
+     "references/data.md",
+     "references/decisions.md",
+     "references/settings.md",
+     "scripts/reference/construct_swe.py",
+     "scripts/reference/validate_product.py"
+    ]
+   },
+   "reference_functions_in_code": {
+    "nh-swe": {
+     "construct_swe.py:reconstruct": "changed (same name)"
+    }
+   },
+   "similar_functions": [],
+   "skills_named_in_code": {
+    "nh-swe": 1
+   },
+   "code_files": [
+    "output/code/build_dataset.py",
+    "output/code/validate_dataset.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Product\n\nThe product contains one CSV for each of the 217 stations in `input/stations.csv`.\nEach file has exactly the columns `date,swei` and one row, in chronological order,\nfor 1 February, 1 March, and 1 April of every complete September--August snow\nyear in that station's stated output period. The year containing January--August\nis used in `date`: for example, snow year 1990 (starting 1990-09-01) contributes\n1991-02-01, 1991-03-01, and 1991-04-01.\n\n`swei` is a station- and calendar-date-specific standardized reconstructed snow\nwater equivalent (SWE). Negative values mean less reconstructed SWE than the\nstation's own output-period average on that calendar date. Values at or below\n-1 are the requested snow-drought cases. Values are written to three decimal\nplaces. A blank is missing, not zero.\n\n## Source handling\n\nThe builder reads the fixed-width GHCN-Daily `SNWD` element in millimetres.\n`-9999` and values with a nonblank GHCN quality flag (`QFLAG`) are missing. No\nfilter is applied to measurement or source flags: those describe provenance or\nmeasurement circumstances and are not the GHCN validity flag. Valid physical\nzero depth is retained as zero snowpack.\n\nThe daily depth axis is limited to the station's supplied inclusive output\nperiod. A bounded run of at most three missing days is linearly interpolated\nbetween its two valid endpoint depths. This handles isolated reporting omissions\nwithout using a distant observation or moving the nominal index date. Leading,\ntrailing, and longer gaps stay missing. In particular, a missing target date is\nfilled only when it is inside such a short bounded gap.\n\n## Reconstructed SWE\n\nI used a parsimonious mass-conserving depth-increment bucket. Let `H[t]` be snow\ndepth in metres, `S[t]` SWE in millimetres, `rho_f` fresh-snow density, and\n`rho_m` maximum bulk density. Within each uninterrupted daily segment:\n\n1. At zero depth, `S[t] = 0`.\n2. When depth rises, `S[t] = S[t-1] + rho_f * (H[t] - H[t-1])`.\n3. At positive unchanged or falling depth,\n   `S[t] = min(S[t-1], rho_m * H[t])`.\n\nWith depth in metres and density in kg m-3, the products are numerically\nmillimetres of water. A rise adds low-density new snow. Falling depth initially\nrepresents settlement at constant mass; mass is removed only when retaining it\nwould exceed the maximum bulk density.\n\nNo state is carried over a gap longer than three missing days. The next valid\npositive depth begins a new independent segment as `rho_f * H`; a zero begins it\nat zero. This is preferable to silently carrying stale state across an unknown\ninterval. It also means that an estimate immediately after a long gap treats\nthe extant pack at the fresh density and is less certain than an estimate in a\ncontinuous segment. The output is a reproducible reconstruction, not a direct\nSWE observation.\n\n## Calibration\n\nThe density search was declared as the Cartesian product of:\n\n- fresh-snow density: 60, 80, 100, 120, 140, 160, 180 kg m-3;\n- maximum density: 300, 350, 400, 450, 500, 550, 600 kg m-3.\n\nFor each of the 34 stations with CanSWE observations, all usable exact-date\nreconstructed/observed matchups from the supplied five calibration snow years\nwere scored. The selected pair minimizes RMSE, with absolute bias and then grid\norder as deterministic tie breakers. A station-specific pair is used only when\nthere are at least 10 matchups including at least five positive observed SWE\nvalues; all 34 stations met this rule.\n\nThe other 183 stations use one pooled Prairie pair, selected by the same rule\nafter pooling matchup errors across all 34 calibration stations. The chosen\npooled pair is 120 kg m-3 fresh density and 300 kg m-3 maximum density. It has\n2,809 usable calibration matchups (2,516 with positive observed SWE), RMSE 24.681\nmm, bias -2.319 mm, and MAE 15.145 mm. These are in-sample calibration summaries,\nnot independent validation, and the pooled parameters may not capture every\nuncalibrated station's local snow physics. CanSWE blanks or absent dates are\nalways excluded and never treated as zero.\n\n## Standardization, zeros, and blanks\n\nReconstructed SWE is standardized separately for each station and each of the\nthree calendar dates. For the available values `S[1] ... S[n]` on (for example)\nall 1 February dates in that station's output period,\n\n`swei[i] = (S[i] - mean(S)) / sample_sd(S)`.\n\nThe sample standard deviation uses `n - 1`. Standardizing each date separately\navoids comparing April melt-season snowpacks with February snowpacks, while the\nstation-specific baseline prevents climatologically snowier stations from\ndominating the index. The complete stated output period is the reference period;\nthere is no external fixed climatology and no detrending.\n\nA valid zero SWE is included in the mean and standard deviation because bare\nground is real and is usually the low end of snowpack conditions. Missing SWE is\nexcluded, not imputed as zero. At least 10 reconstructed years are required for\na station/date climatology; if fewer are available, all values for that\nstation/date are blank. They are also all blank when the available SWE values\nhave zero variance, because a standardized anomaly is then undefined. Otherwise,\nonly years with missing target-date SWE are blank.\n\n## Prior skill used and adaptations\n\nI used `skills/nh-swe`, the prior Kühtai daily SWE reconstruction skill. I took\nover its temporal mass-conserving bucket, physically bounded fixed density grid,\nRMSE-based auditable parameter selection, treatment of observed zero depth as\nzero SWE, state reset at data discontinuities, and the separation of sparse SWE\ncalibration observations from reconstructed values. I also followed its practice\nof reporting calibration agreement as calibration rather than independent\nvalidation.\n\nI changed what the Prairie task requires: 217 station files replace one complete\ndaily site series; calibration is station-specific where available and pooled\nacross the 34 matched Prairie sites as a fallback elsewhere; gaps of up to three\ndays are interpolated before the stateful reconstruction; longer gaps create\nindependent segments; and reconstructed SWE is converted to three date-specific\nstation z-scores. The Kühtai skill's leave-one-snow-year-out diagnostic was not\nused as a selection input here: only five supplied years per site and site\ntransfer to 183 uncalibrated stations make it a limited uncertainty diagnostic,\nnot an alternative reference record. This method instead keeps the grid small,\nreports all selected settings in `build_summary.json`, and makes the pooled\nfallback limitation explicit.\n\n## Reproducibility and checks\n\nRun from any working directory with the requested Python on `PATH`:\n\n```sh\nsh output/code/run.sh\n```\n\n`build_dataset.py` reads only `input/`, rebuilds the station CSVs, and writes\n`output/build_summary.json`. `validate_dataset.py` independently checks the\nstation file set, exact column sequence, complete expected date grid and order,\ndate uniqueness, finite numeric values, the 10-year rule, and (within rounding\ntolerance) mean zero and sample standard deviation one for every nonblank\nstation/date climatology. It also cross-checks aggregate file counts against the\nbuild summary and writes `output/validation_summary.json`.\n\nThe completed build has 217 files and 27,843 rows. Of these, 19,845 (71.3%) have\nan index and 7,998 are blank. Nonblank counts are 6,485 for 1 February, 6,515 for\n1 March, and 6,845 for 1 April. There are 2,124 values at or below -1. The final\nvalidation status is `passed` with no recorded failures.\n"
+  }
+ },
+ "sd_nh_swe_3": {
+  "label": "sd_nh_swe_3",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 17760,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1695,
+   "pairs_possible": 1817,
+   "station_targets": 98,
+   "drought_years_observed": 284,
+   "detected": 122,
+   "false_alarms": 99,
+   "spearman_median": 0.76,
+   "spearman_q25_q75": [
+    0.63,
+    0.84
+   ],
+   "rmse_median": 0.71,
+   "by_target": {
+    "apr1": 0.7,
+    "feb1": 0.78,
+    "mar1": 0.81
+   }
+  },
+  "u": {
+   "skills_read": {
+    "nh-swe": [
+     "SKILL.md",
+     "references",
+     "scripts/reference/",
+     "scripts/reference/construct_swe.py"
+    ],
+    "spei12": [
+     "SKILL.md",
+     "references/",
+     "scripts/reference/"
+    ]
+   },
+   "reference_functions_in_code": {
+    "nh-swe": {
+     "construct_swe.py:reconstruct": "changed (same name)"
+    }
+   },
+   "similar_functions": [
+    {
+     "delivered": "build_dataset.py:write_station",
+     "reference": "oxygen-qc/construct_qc.py:write_csv",
+     "similarity": 0.64
+    }
+   ],
+   "skills_named_in_code": {},
+   "code_files": [
+    "output/code/build_dataset.py",
+    "output/code/validate_dataset.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Product\n\nThere is one CSV per row of `input/stations.csv` in `output/data/<ghcn_id>.csv`. Each has exactly the columns\n`date,swei` and exactly three chronologically ordered rows per snow year in the station's requested output period:\n1 February, 1 March and 1 April. A snow year is named by the year in which its 1 September falls. `swei` is\ndimensionless. Negative values mean less reconstructed snow water equivalent (SWE) than is usual for that station and\ncalendar date over the station's own output period. `swei <= -1` is the requested snow-drought classification.\n\nThe build is deterministic and uses only the supplied files. Run it from the task root with:\n\n```bash\npython3 output/code/build_dataset.py\npython3 output/code/validate_dataset.py\n```\n\n## Source handling\n\nThe builder reads `SNWD` from the original fixed-width GHCN-Daily files and converts millimetres to metres. A numeric\nvalue is accepted only when it is not the GHCN missing sentinel (`-9999`), is non-negative, and has a blank GHCN quality\nflag (it did not fail a GHCN quality-assurance check). Measurement and source flags are retained implicitly by leaving\nthe original files unchanged but are not additional rejection criteria. Thus a trace or “missing presumed zero” encoded\nby GHCN as numeric zero remains zero; a missing field is never changed to zero.\n\nThe data are put on a daily grid. An internally bounded run of at most three missing days is linearly interpolated\nbetween its two valid endpoint depths. This limited fill accommodates short reporting interruptions without extending a\nsnow observation far in time. No leading or trailing extrapolation is made. Four or more consecutive missing days\nremain missing and break the reconstruction state.\n\n## Snowpack variable and calibration\n\nThe snowpack variable is reconstructed SWE in millimetres. For each uninterrupted daily segment, let `H_t` be depth in\nmetres and `S_t` SWE in millimetres. The two-parameter mass-conserving bucket is:\n\n- at zero depth, `S_t = 0`;\n- when depth rises, `S_t = S_(t-1) + rho_fresh * (H_t - H_(t-1))`;\n- at positive unchanged or falling depth, `S_t = min(S_(t-1), rho_max * H_t)`.\n\nAt the first day after a long gap, prior depth and SWE are zero. This interprets a positive first depth as fresh snow;\nto limit the influence of that initialization, an index target is usable only after at least seven consecutive daily\ndepth values (observed or short-gap interpolated). A missing target depth, a target within the first six days after a\nlong gap, or a target otherwise lacking reconstructable SWE is blank.\n\n`rho_fresh` is searched over 60, 80, ..., 180 kg m-3 and `rho_max` over 300, 350, ..., 600 kg m-3. For a candidate and a\nstation, reconstruction is compared with every supplied CanSWE observation on a reconstructable date. RMSE is computed\nwithin each of the five calibration snow years, divided by that year's root-mean-square observed SWE, and averaged\nequally across available years. The normalization stops large-SWE sites or years from dominating merely because of\nscale.\n\nFor each of the 34 survey-matched stations, the candidate with the smallest mean annual normalized RMSE is used when at\nleast 10 matched observations from at least three snow years exist. Exact ties prefer the candidate nearest the pooled\nchoice, then the lower lexicographic pair. All 34 stations met this support rule (16–125 matched observations, 2,809 in\ntotal; 33 covered five years and one covered four reconstructable years). For stations without CanSWE, the pooled\ncandidate minimizes the mean of the station scores, giving each matched station equal weight. It is 100 kg m-3 fresh\nand 300 kg m-3 maximum density. The complete selected parameters and calibration metrics are recorded in\n`output/code/calibration_diagnostics.json`.\n\nCanSWE rows are observations only; dates without rows are missing, never zero. The CanSWE site is near rather than\nidentical to its GHCN station, and the same observations select the parameters, so calibration agreement is not\nindependent validation. The median station calibration RMSE for the selected local models is 15.69 mm (range 3.89–52.21\nmm); these figures describe fit, not product accuracy.\n\n## Standardization and zeros\n\nFebruary, March and April are standardized separately at each station, using only usable target SWE values in that\nstation's requested output period. This prevents the seasonal snow cycle and differences among stations from defining\nthe anomaly.\n\nFor `n` usable values on one station/date, values are sorted and ties receive their common midrank `r`. The empirical\nprobability is the Hazen plotting position\n\n`p = (r - 0.5) / n`,\n\nand the index is `swei = Phi^-1(p)`, where `Phi^-1` is the standard-normal quantile function. Four decimals are written.\nThis empirical normal-score standardization was chosen instead of a mean/standard-deviation z-score or fitted\ndistribution because station snowpack is skewed, sample sizes differ, and zero snow creates a discrete mass. It is\nmonotone, makes “less snow” negative, and makes -1 correspond to approximately the lower 15.9% of the station/date\nrecord (subject to ties). All zero-SWE years are tied and receive the midrank of the entire zero group; they are neither\njittered nor discarded. Equal positive values are handled the same way.\n\nAt least 10 usable years are required for one station/date standardization. If fewer exist, that date is blank for all\nsnow years at that station; other calendar dates can still be available. Individual unreconstructable years are also\nblank. The index is relative only to the supplied station-specific output period: records with different periods do not\nshare a common climatological baseline.\n\n## Skills used and adaptations\n\nI used the `nh-swe` skill for the mass-conserving depth-increment bucket, its finite and physically bounded density\ngrid, calibration by RMSE, explicit state breaks at gaps, zero-depth rule, and the principle that sparse calibration\nblanks are not zeros. I changed its single continuous Alpine record design for 217 intermittent Prairie records:\nshort gaps are explicitly interpolated, long gaps reset state, a seven-day target run is required, parameters are local\nwhere CanSWE exists and pooled otherwise, and annual normalized error gives years and stations balanced influence.\nUnlike that skill's setting, each output is not a daily SWE series; only three annual targets are standardized and\ndelivered.\n\nI used the `spei12` skill for the principles of fitting separately by season/location, requiring a minimum fitting\nsample, propagating structural missingness, and leaving an undefined fit blank rather than substituting a default. I\nchanged its parametric log-logistic standardization to tied empirical normal scores because this product has only one\nvalue per year in each station/date group and contains genuine zero masses; fitting a continuous three-parameter\ndistribution would be fragile and would mishandle zeros.\n\n## Checks and limitations\n\n`validate_dataset.py` independently checks the station-file set, exact headers, exact requested date sequence and row\ncount, blank encoding, finite numerical range, minimum fitting count, and that each fitted station/date spans zero. The\ncompleted product has 217 files and 27,843 rows: 17,760 finite indices and 10,083 blanks. Of the target dates, 20,370\nhad observed or short-gap-filled depth (585 were interpolated), 18,060 passed the seven-day reconstruction rule, and\n4,024 of those had zero reconstructed SWE. Three hundred otherwise usable targets became blank because their\nstation/date group had fewer than 10 usable years. There are 2,106 finite values at or below -1.\n\nThis is an index of point snow conditions conditional on GHCN snow depth, the simple two-density reconstruction, the\ngap rules, sparse nearby-site CanSWE calibration, and each station's available output period. It is not an areal drought\nmap, an impact index, or independent evidence of water supply. Linear interpolation can smooth short-lived changes;\nstate restart can underestimate SWE after a long gap, which is why early post-gap targets are suppressed. Empirical\nnormal scores describe rank within the supplied record and should not be interpreted as a normally distributed\nphysical measurement or compared as absolute SWE across stations.\n"
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "r_gcnet": {
+  "case": "gcnet",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_gcnet_2": {
+  "case": "gcnet",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_gcnet_3": {
+  "case": "gcnet",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_visea_1": {
+  "case": "visea",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_visea_2": {
+  "case": "visea",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_visea_3": {
+  "case": "visea",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_engps_1": {
+  "case": "engps",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_engps_2": {
+  "case": "engps",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_engps_3": {
+  "case": "engps",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_nh_swe_1": {
+  "case": "nh_swe",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_nh_swe_2": {
+  "case": "nh_swe",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ },
+ "rr_nh_swe_3": {
+  "case": "nh_swe",
+  "score": 0.6,
+  "executable": true,
+  "regenerable": true,
+  "reproduced": true,
+  "portable": true
+ }
+}

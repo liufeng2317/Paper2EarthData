@@ -1,0 +1,125 @@
+{
+ "case": "spei12",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_spei12_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "bf4165b62f93eaea4a3479d1b994a4367918fca29764412aa7f7eeb549a796a5"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "3b2aac669209fc859881f5e51d8f1286ea44531fd32f1a75a3fd0a15e3f504de"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "86afd9e54cd8c572cb0ad5baf6a808085e4d8a6fe6265bf814bbbd92802dcc49"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "26a1572320849897ccc641baad17b7454457bddda356b2f14f4016b3b444f78a"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "910c0c0c305f44f597169c45810549ced54c9513140557b77aba275672f3a094"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "f7c70c31b5ab6c92cf3b093576967c84454b0f78be758f89c8348247357a2975"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "91dc4ceced69d8a4329a69d852d64bd2680a82ed87881d39d0152b5b69922e36"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "a4f154df8e27bdb298ba6a4b71f40907e20adc147a5a6b2a872bd353d17657f6"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "523b77d2eea9bdf1ba9d451bf5c52bb0344d825c6c072f39a00804c6cb771fd8"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 5,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "c73d88c6e93c81ba28dcd5555966c7d0b20f2c7e42fb2147b7cf3573229b598c"
+   }
+  },
+  {
+   "id": "space_shift_weak_medium",
+   "family": "space_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "2b38fba0a11b7679be29cc8b205237b895e63f043fe16c7d06ab15b6268d7ad0"
+   }
+  },
+  {
+   "id": "space_shift_medium_strong",
+   "family": "space_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "spei12.nc": "510e025832a7bbc94969366abcc331adac48f4bc5023711394f27237879a6ae3"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "spei12.nc": "41f2fd41b8187259142d0d7de294dc5b1df27185a0750d03d09141a4a9318e21"
+   }
+  }
+ ]
+}

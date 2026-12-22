@@ -1,0 +1,198 @@
+{
+ "runs": {
+  "sd_nh_swe_1": {
+   "q": {
+    "pairs": 1734,
+    "pairs_possible": 1817,
+    "station_targets": 100,
+    "drought_years_observed": 289,
+    "detected": 122,
+    "false_alarms": 99,
+    "spearman_median": 0.76,
+    "spearman_q25_q75": [
+     0.64,
+     0.83
+    ],
+    "rmse_median": 0.72,
+    "by_target": {
+     "apr1": 0.69,
+     "feb1": 0.78,
+     "mar1": 0.76
+    }
+   },
+   "detail": {
+    "station_dates": 100,
+    "share_r_above_0_5": 0.85,
+    "share_p_below_0_05": 0.85,
+    "share_r_below_0_3": 0.03,
+    "sign_agreement": 0.751,
+    "flags": 221,
+    "flags_confirmed_share": 0.552,
+    "detected_share": 0.422
+   },
+   "merra2": {
+    "triples": 950,
+    "station_dates": 79,
+    "station": {
+     "spearman_median": 0.7,
+     "spearman_q25_q75": [
+      0.5,
+      0.83
+     ],
+     "detected": 83,
+     "false_alarms": 74,
+     "drought_years_observed": 190
+    },
+    "merra2": {
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.43,
+      0.78
+     ],
+     "detected": 58,
+     "false_alarms": 47,
+     "drought_years_observed": 190
+    },
+    "station_better": 48,
+    "merra2_better": 26,
+    "median_difference": 0.071,
+    "wilcoxon_p": 0.0103,
+    "station_detected_share": 0.437,
+    "merra2_detected_share": 0.305,
+    "station_flags_confirmed_share": 0.529,
+    "merra2_flags_confirmed_share": 0.552,
+    "merra2_sensitivity_spearman_median": 0.55
+   }
+  },
+  "sd_nh_swe_2": {
+   "q": {
+    "pairs": 1713,
+    "pairs_possible": 1817,
+    "station_targets": 98,
+    "drought_years_observed": 286,
+    "detected": 114,
+    "false_alarms": 106,
+    "spearman_median": 0.75,
+    "spearman_q25_q75": [
+     0.62,
+     0.83
+    ],
+    "rmse_median": 0.76,
+    "by_target": {
+     "apr1": 0.69,
+     "feb1": 0.78,
+     "mar1": 0.76
+    }
+   },
+   "detail": {
+    "station_dates": 98,
+    "share_r_above_0_5": 0.847,
+    "share_p_below_0_05": 0.837,
+    "share_r_below_0_3": 0.031,
+    "sign_agreement": 0.775,
+    "flags": 220,
+    "flags_confirmed_share": 0.518,
+    "detected_share": 0.399
+   },
+   "merra2": {
+    "triples": 934,
+    "station_dates": 77,
+    "station": {
+     "spearman_median": 0.7,
+     "spearman_q25_q75": [
+      0.49,
+      0.83
+     ],
+     "detected": 83,
+     "false_alarms": 78,
+     "drought_years_observed": 187
+    },
+    "merra2": {
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.42,
+      0.74
+     ],
+     "detected": 55,
+     "false_alarms": 47,
+     "drought_years_observed": 187
+    },
+    "station_better": 47,
+    "merra2_better": 26,
+    "median_difference": 0.081,
+    "wilcoxon_p": 0.008,
+    "station_detected_share": 0.444,
+    "merra2_detected_share": 0.294,
+    "station_flags_confirmed_share": 0.516,
+    "merra2_flags_confirmed_share": 0.539,
+    "merra2_sensitivity_spearman_median": 0.54
+   }
+  },
+  "sd_nh_swe_3": {
+   "q": {
+    "pairs": 1695,
+    "pairs_possible": 1817,
+    "station_targets": 98,
+    "drought_years_observed": 284,
+    "detected": 122,
+    "false_alarms": 99,
+    "spearman_median": 0.76,
+    "spearman_q25_q75": [
+     0.63,
+     0.84
+    ],
+    "rmse_median": 0.71,
+    "by_target": {
+     "apr1": 0.7,
+     "feb1": 0.78,
+     "mar1": 0.81
+    }
+   },
+   "detail": {
+    "station_dates": 98,
+    "share_r_above_0_5": 0.867,
+    "share_p_below_0_05": 0.847,
+    "share_r_below_0_3": 0.031,
+    "sign_agreement": 0.75,
+    "flags": 221,
+    "flags_confirmed_share": 0.552,
+    "detected_share": 0.43
+   },
+   "merra2": {
+    "triples": 918,
+    "station_dates": 75,
+    "station": {
+     "spearman_median": 0.71,
+     "spearman_q25_q75": [
+      0.44,
+      0.83
+     ],
+     "detected": 84,
+     "false_alarms": 75,
+     "drought_years_observed": 185
+    },
+    "merra2": {
+     "spearman_median": 0.58,
+     "spearman_q25_q75": [
+      0.41,
+      0.74
+     ],
+     "detected": 53,
+     "false_alarms": 45,
+     "drought_years_observed": 185
+    },
+    "station_better": 46,
+    "merra2_better": 24,
+    "median_difference": 0.1,
+    "wilcoxon_p": 0.0011,
+    "station_detected_share": 0.454,
+    "merra2_detected_share": 0.286,
+    "station_flags_confirmed_share": 0.528,
+    "merra2_flags_confirmed_share": 0.541,
+    "merra2_sensitivity_spearman_median": 0.53
+   }
+  }
+ },
+ "heldout_index_points": 1817,
+ "heldout_years_per_station_date_median": 16.0
+}

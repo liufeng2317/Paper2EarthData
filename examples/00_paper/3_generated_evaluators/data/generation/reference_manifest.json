@@ -1,0 +1,1312 @@
+{
+ "barium": {
+  "anchor": "evaluation/reference/expert_product/expert_product.parquet",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_product/expert_product.parquet",
+    "class": "A",
+    "description": "Dissolved barium, Ba* and barite saturation on the 3,302,075 product keys from the authors' published product (their model 3080), under the authors' column names (author_barium_nmol_kg, author_ba_star_nmol_kg, author_barite_saturation).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "5071328e9c2411cf316c843c5507850ec1e227d7dca7a3964f0268ccd013d9a7"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independent_gp17_reference.parquet",
+    "class": "B",
+    "description": "Dissolved barium measured on the GEOTRACES GP17 section (569 samples in 31 station profiles, about 20-67 S and 75-152 W), collected after the authors' training data and not used by the authors' product, with a quality flag (truth_flag). Each sample carries the nearest product profile, the two product keys that bracket its depth and the interpolation weight (lower_sample_id, upper_sample_id, upper_weight), and the authors' product value interpolated there (author_barium_nmol_kg).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "fa24404084c6ab79d4035a975d3c8d040357888642bd863ab9f81ecda37d3f7d"
+   },
+   {
+    "path": "evaluation/reference/package_reference/paper_withheld_reference.parquet",
+    "class": "B",
+    "description": "Dissolved barium measured on six Indian Ocean cruises (GEOSECS, INDIGO 1-3, SR3, SS259; 1,157 samples in 60 station profiles) that the authors kept out of training; the authors used this set to choose among their candidate models (their regional cross-validation in the Indian Ocean). Each sample carries the nearest product profile, the bracketing product keys and weight, whether its depth lies within that profile (strict_depth_interpolable), the authors' product value interpolated there (author_barium_nmol_kg) and the authors' model 3080 evaluated at the sample itself (author_direct_model_3080_nmol_kg).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "02de55999fddc1446a286185715c58496df870cc7cf982f4ca829db0d90715f3"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independence_and_mapping_audit.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "bdd6e3ae29af2981c1470cef387e6c0855f88cbe105a7e11c9ba6b630807f870"
+   },
+   {
+    "path": "evaluation/reference/package_reference/reference_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "a4b99b87f76bd083174716847656ccfc9da5390c72f8352a6d73f203b748626b"
+   },
+   {
+    "path": "evaluation/reference/expert_product/gt_reference.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "dfbc83669d34187ccf1c0857a3a0c8fba4911d77b17d649d69056ce93362c52d"
+   },
+   {
+    "path": "evaluation/reference/expert_product/production_logic_zh.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "8c154a9b2a9adc74c55b960254ff32c64a387fef99f2a62867f77fcb434630d3"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/agent_base_representative.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "fb98f0ebde22b82d98965dcb6e5a475d939b46faeea5cf02f1e312e9decf54ab"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/agent_open_representative.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "c5bbdf6f92f2b1eb73e15a8a50cc1a0125ae87935cb388bc73c57b7b284c23e2"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/gt_expert_reference.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "dfbc83669d34187ccf1c0857a3a0c8fba4911d77b17d649d69056ce93362c52d"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/visualization_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "a4c6a9dded2a30e31bdf0d9afe0c1a7aed74d8d065a80b0734ffaccde1dde30d"
+   },
+   {
+    "path": "data/input",
+    "class": "E",
+    "description": "The task input (every file the construction agents received).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": null
+   }
+  ],
+  "copies_left_out": {},
+  "unlisted_reads": [],
+  "notes": [
+   "beyond the study: classed by the package's folders, without a reading audit (no hand-written evaluator)"
+  ]
+ },
+ "beach_topo": {
+  "anchor": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1310000_4820000.tif",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1310000_4820000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "4a446b02b89235dded3d1c07250aa5feab25b9e323e19dfaa5bed3013e33f93a"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1310000_4830000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "123e54af00718c6446474e8c17fd2600f0e94446fd2ec4ff8dee1cc0959ce8c3"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1320000_4830000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "600e0ab823d7da48be2045da8dc9a32d5a2e5a0b367b4c40167cd3e6a33084db"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1330000_4830000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "9c7bf7449bc650b64d2a53c57e0dc1462c3938b5d8120c34018bfaddfc56dace"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1340000_4830000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "259b3648849c57fe1f2f234de6e657c087aeee4ab02e509a90c6a46ebbae0718"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1340000_4840000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "589b28a137784af9935bcd2fb6850df57ccec0ab95d0e1a2d32957a57acad6cb"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1350000_4840000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "1042208903d8eb2512a6bb18e7b6510a68f9c78c931ac2727f27861659e8c8ed"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1350000_4850000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "700d6794385e1990d22a2b03858d461bb3411e174b25ff6be5205c7ecfa337c4"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1350000_4860000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "06dbb8b41d3869843f84e98a144182e0158910751a6dc040e3fb3712d004609e"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1360000_4860000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "9bfef68170546943d01c667202aca3250f48e929f0b8ee36984c9ed64ea8920a"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1360000_4870000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "0156bb24807e05a6000548f3f459a968fbd6b672a54dbd18639633a256338edc"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1370000_4870000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "ca4aeccc39162ea58094d482b6c0be9b72fcadfd189e8e3e9bcde60e3c50ced9"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1370000_4880000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "71acf50157b384ada7463cec7a7f876500090020133cadea81d493ef4e9a0562"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1380000_4880000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "b4206e702496d87d2d2d10a7fc0eda32cad443ac2ad835a8cd209a35ec346673"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1380000_4890000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "7a08278c78ea77abbf67d6d5058d393433d47b87d92b8276cef21509cd2ecab4"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1400000_4910000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "20e6b52a432eebb0c5d34288c0138d643735fa3dfe78263b98a352b07db7ab9d"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1410000_4910000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "9d724bc9327484fe36aeb294c2b2360a19d7639066ae5d3bc82f59fa36e3b40d"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1410000_4920000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "c6ea50cc874575614a4555f2c82c1d3c77597318c30bbbf2b20bb56347e57978"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1410000_4930000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "bb60152be08e76372b0533f620c5a38670280914401a26d071c4e09ba963e25e"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4910000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "f7e77ee019248ca661dbfc7c128545e151d23434a9dbea7a96795e6a6fcb99e3"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4920000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "c4f112144ca2afdef44be6342fddf25d06443e153d384e93537660648117a5b7"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4950000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "ba6a0a08457eba2879d9e8e81ffa96a11f16bc68806062f59a3521912e7882f0"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4960000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "e31d72e17aef0147869c89ea2e8f5cd1130ab25d0a8c523a38c925b8aecb514c"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4970000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "63a9582def322fee3f05bf33fbced1d5c8775401a2043ac9b0c1a86ca5ce1006"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1420000_4980000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "9250cfaaf0866d59f89706ce79f6e3533c859ec91785aad0b8d4d111c9a06e2c"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1430000_4960000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "597045adb2033ac700b623911be742f74088cb56e81ae806d88db99a49697708"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1430000_4970000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "656fc6ccb669f662911db1e26a3598be5d0c1815226595e724c5b5eeb7100229"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1430000_4980000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "90fdf782ffce3919de50e9dc7cc7bd59132c06899c13bbe41ba85b92af21e6a5"
+   },
+   {
+    "path": "evaluation/reference/expert_product/NZ_BeachTopo30_author_bilinear_NZTM_10km_1430000_4990000.tif",
+    "class": "A",
+    "description": "The authors' published NZ-BeachTopo30 product on each of the 29 target tiles, resampled bilinearly from the authors' grid to the DeltaDTM native grid of the tile (float32, NoData -9999). It covers about 61 % of the task's beach cells: the resampling loses about one cell at the beach edges, and some beaches of the task's OSM domain are not in the authors' beach mask (four tiles are almost empty). On DeltaDTM-valid cells it carries the authors' final values, which generally differ from DeltaDTM.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "41b33b724a785b69437e73bfc30cb2b82c2cd5b70017c3f3f52204b7669dae1e"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independent/support_R1_north_westcoast.parquet",
+    "class": "B",
+    "description": "Airborne LiDAR (LINZ 1 m DEM, 2018-2023) aggregated to the native grid on the beach cells of region R1 (13,702 cells, 14 tiles), EGM2008 m (lidar_egm2008_m), with tile_id, row, col, lon, lat; source_class 1 where DeltaDTM is valid and 2 where it is void; the authors' resampled value where they cover the cell (author_bilinear_egm2008_m, author_error_m = author minus LiDAR; 6,241 cells). product_egm2008_m and error_m are the values of an earlier benchmark run's product, not the authors'. The training labels are ICESat-2, so the LiDAR is independent of every construction.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "d41e5ddf84d6d33d8ba731bd91d5a115c21d3589d8c2498f1f13e15dc8f79fd2"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independent/support_R2_south_westcoast.parquet",
+    "class": "B",
+    "description": "As the R1 table, for region R2 (12,826 cells, 15 tiles; the authors cover 10,090).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "31e3343e9f77b52541bce4e9cc0b769275f38d5b4eb96fd4faccd7ff4eb7f9d9"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independent/feature_grid_manifest_target.csv",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "9c604694d839e9d65bd291a1e022e9efa746dd39bf9491c74410b4d63ff40258"
+   },
+   {
+    "path": "evaluation/reference/package_reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "79f3ad841df27ed08f43c4125a414205a563f0b9eeef3d9d166674313a624c94"
+   },
+   {
+    "path": "evaluation/reference/package_reference/evaluator/verify.py",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "7c2c08bd7b0e6c0c2f82e700fd3b15cba603c4de9012d5f2b551d8fa93be0bb0"
+   },
+   {
+    "path": "evaluation/reference/package_reference/visualization/reference_lidar_gt_map.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "4930b0c0def18891b28cb1b49845933a80625da532aca0f7d39e942f28f81fc1"
+   },
+   {
+    "path": "evaluation/reference/expert_product/author_baseline_metrics.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "8d940f1c58b3f14ff2b1c9a4fadc4f79228b5f9ac01f6e435cd8ba4f079fea14"
+   },
+   {
+    "path": "evaluation/reference/expert_product/paper_formal.html",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "387b232106c2e0d63919a2bd2be2ca539e9ec4843af4f4fbd16cbe61f96dd588"
+   },
+   {
+    "path": "data/input",
+    "class": "E",
+    "description": "The task input (every file the construction agents received).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": null
+   }
+  ],
+  "copies_left_out": {
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1310000_4820000.parquet": "data/input/features_cells/features_NZTM_10km_1310000_4820000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1310000_4830000.parquet": "data/input/features_cells/features_NZTM_10km_1310000_4830000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1320000_4830000.parquet": "data/input/features_cells/features_NZTM_10km_1320000_4830000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1330000_4830000.parquet": "data/input/features_cells/features_NZTM_10km_1330000_4830000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1340000_4830000.parquet": "data/input/features_cells/features_NZTM_10km_1340000_4830000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1340000_4840000.parquet": "data/input/features_cells/features_NZTM_10km_1340000_4840000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1350000_4840000.parquet": "data/input/features_cells/features_NZTM_10km_1350000_4840000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1350000_4850000.parquet": "data/input/features_cells/features_NZTM_10km_1350000_4850000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1350000_4860000.parquet": "data/input/features_cells/features_NZTM_10km_1350000_4860000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1360000_4860000.parquet": "data/input/features_cells/features_NZTM_10km_1360000_4860000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1360000_4870000.parquet": "data/input/features_cells/features_NZTM_10km_1360000_4870000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1370000_4870000.parquet": "data/input/features_cells/features_NZTM_10km_1370000_4870000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1370000_4880000.parquet": "data/input/features_cells/features_NZTM_10km_1370000_4880000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1380000_4880000.parquet": "data/input/features_cells/features_NZTM_10km_1380000_4880000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1380000_4890000.parquet": "data/input/features_cells/features_NZTM_10km_1380000_4890000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1400000_4910000.parquet": "data/input/features_cells/features_NZTM_10km_1400000_4910000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1410000_4910000.parquet": "data/input/features_cells/features_NZTM_10km_1410000_4910000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1410000_4920000.parquet": "data/input/features_cells/features_NZTM_10km_1410000_4920000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1410000_4930000.parquet": "data/input/features_cells/features_NZTM_10km_1410000_4930000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4910000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4910000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4920000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4920000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4950000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4950000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4960000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4960000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4970000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4970000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1420000_4980000.parquet": "data/input/features_cells/features_NZTM_10km_1420000_4980000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1430000_4960000.parquet": "data/input/features_cells/features_NZTM_10km_1430000_4960000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1430000_4970000.parquet": "data/input/features_cells/features_NZTM_10km_1430000_4970000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1430000_4980000.parquet": "data/input/features_cells/features_NZTM_10km_1430000_4980000.parquet",
+   "evaluation/reference/package_reference/independent/target_features/features_NZTM_10km_1430000_4990000.parquet": "data/input/features_cells/features_NZTM_10km_1430000_4990000.parquet"
+  },
+  "unlisted_reads": [],
+  "notes": [
+   "beyond the study: classed by the package's folders, without a reading audit (no hand-written evaluator)"
+  ]
+ },
+ "bec": {
+  "anchor": "evaluation/reference/author_product_reference.parquet",
+  "files": [
+   {
+    "path": "evaluation/reference/author_product_reference.parquet",
+    "class": "A",
+    "description": "The authors' corrected SMOS sea surface salinity at the task's query points (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "f244d8f41e331b438a73aafaaf1531daa11d58a5be808b4abd3620eed8e32d5d"
+   },
+   {
+    "path": "evaluation/reference/independent_tsg_reference.parquet",
+    "class": "B",
+    "description": "Ship thermosalinograph (TSG) salinity at the task's query points, independent of the satellite product.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "1b79624395c5e450dc0ba69b0d59595b27a2dfb17cf7f0350038c96c6accd91f"
+   },
+   {
+    "path": "evaluation/reference/prediction_support.parquet",
+    "class": "E",
+    "description": "The task's query points (time, grid cell, coordinates) with the uncorrected author SSS and its uncertainty; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "d245a9f71fcfdc766eed1bcc1f23e48317509ddc6944c12f6a6f289a865d4500"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "da7a83190488d594b99420218b1072521254bf773d1865198d01239ec1c2688f"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "engps": {
+  "anchor": "evaluation/reference/author_product.csv.gz",
+  "files": [
+   {
+    "path": "evaluation/reference/author_product.csv.gz",
+    "class": "A",
+    "description": "The authors' integrated water vapour (IWV) at the 72 GNSS stations, 5-min values in the task's windows (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "8fe59a432d0b07bf74a385bc3e904741e197715ed91dc70651d50ccf0ad96106"
+   },
+   {
+    "path": "evaluation/reference/author_baseline.csv.gz",
+    "class": "A",
+    "description": "The authors' processing chain at the same stations and times: ZTD, ERA5 zenith hydrostatic delay, weighted mean temperature Tm, IWV and quality flag.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "3f588874cdbad410708230adbe404e791595fdfd3c1cfea011c323c5201083f5"
+   },
+   {
+    "path": "evaluation/reference/independent_igra_iwv.csv.gz",
+    "class": "B",
+    "description": "IWV from radiosonde profiles (IGRA) at stations near GNSS sites, independent of GNSS.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "a3c0f7ed6c290ef8ae5f6638b3a862f1335c454dbbe9bb63dd6774df20570beb"
+   },
+   {
+    "path": "evaluation/reference/independent_isd_zhd.csv.gz",
+    "class": "B",
+    "description": "Zenith hydrostatic delay from surface pressure observations (ISD), independent of ERA5.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "554045334af0adc5363dc70699a123940bc45bbe63fb76bccc27592aaf9aeeb3"
+   },
+   {
+    "path": "evaluation/reference/public_support.csv.gz",
+    "class": "E",
+    "description": "GNSS zenith total delay (ZTD) with uncertainty at the task's stations and times; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "a2d0cfce977e9cba6720e9456244026b087a165a58deb3c423de34340882b8a8"
+   },
+   {
+    "path": "evaluation/reference/raw_window_support.csv.gz",
+    "class": "E",
+    "description": "GNSS ZTD records inside the task's time windows; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "b4b3fdfd346eb714669246f26362386cfe762a7e3e978a962c258a22672c865a"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "229b9d18737d39743a253c11d15afb3574d0657b6a014a7d0b0a6a0e43c7d7ab"
+   },
+   {
+    "path": "evaluation/reference/calibration_fixture_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "6c151a91785d7925674a6b2d4d472c73a5fc5f831a9d297a3f3d8a93cef947c6"
+   },
+   {
+    "path": "evaluation/reference/environment_lock.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "fa81c22b98923ea70451d32adc6e0df712e3450d7d33fce7e8067d8f0d52f46a"
+   },
+   {
+    "path": "evaluation/reference/reference_visualization_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "cf6f59bde994c77a307d453d1a5928c97b4565d8baf48816aefcf238c41237ee"
+   },
+   {
+    "path": "evaluation/reference/visualization_reference_iwv_72_station_four_season.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "01cb5dfa493cceeaa74c670041ea2ac07c23866456c8f6f13bd9a07c1cf4504d"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "fluxnet_et": {
+  "anchor": "evaluation/reference/expert_product/author_daily_le.csv.gz",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_product/author_daily_le.csv.gz",
+    "class": "A",
+    "description": "Daily mean latent heat flux at the three sites, 2015-2022, from the authors' published prolonged dataset, cut to the request's sites and dates by the dataset's organisers.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "ff4daf1518c9976be56894b5a6d6ad5007574b4940389953e057198d396b0c0d"
+   },
+   {
+    "path": "evaluation/reference/package_reference/independent_fluxnet_daily_le.csv.gz",
+    "class": "B",
+    "description": "Daily mean latent heat flux measured by the eddy-covariance towers at the three sites in 2015-2022 (FLUXNET Shuttle, ONEFlux processing), with the daily fraction of valid half-hourly observations (le_obs_qc); only days with le_obs_qc of at least 0.9167 are included. The authors' product does not use these observations.",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": "6f0460942d163fc9fd9d89f6d9410881c1a01e74b1c090cf045b458a499eb03f"
+   },
+   {
+    "path": "evaluation/reference/package_reference/thresholds.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "c6f0c82cd04fe13d0d0a7b99de7a84bdb3ef4a7fede75b4c5acba096fdfbb5ae"
+   },
+   {
+    "path": "evaluation/reference/package_reference/evaluator_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "fc3b569224baf51db4983da13f04bea4947b77551256a442fdfe6cccb1752a6c"
+   },
+   {
+    "path": "evaluation/reference/package_reference/fixed_support.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "3f802538bd9f239827cce7ab5c4c7c08fc36af786906c6afa19cc7bb2a80c4ee"
+   },
+   {
+    "path": "evaluation/reference/package_reference/evaluator/core.py",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "0497ddc19936e5019ed11907a1703668bf17f5f0c94cbe38f0ef5d5feb77a004"
+   },
+   {
+    "path": "evaluation/reference/package_reference/evaluator/verify.py",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "e1dc6bbb4eacf7bbcb2a385cf0b622dc09f6a0f78aca4a88e2871ff4253c1e70"
+   },
+   {
+    "path": "evaluation/reference/package_reference/reference_validation_overview.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "c23d9aa5deaa89d91885d0ed209b87d2c8bf31e52ce876eb6e49e37f930306aa"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/gt_reference_daily_le.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "c23d9aa5deaa89d91885d0ed209b87d2c8bf31e52ce876eb6e49e37f930306aa"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/release_visual_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "bd1ec7269d54606247c59df8c081b62cf11d1509eb193f803d2363ac5a524b42"
+   },
+   {
+    "path": "evaluation/reference/expert_product/visualization/visualization_evidence.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": null,
+    "given": false,
+    "sha256": "75b38a34e718125cd15ec2368ad4c4c72fbca62b47d8c858a1749ed5ee5a0039"
+   },
+   {
+    "path": "data/input",
+    "class": "E",
+    "description": "The task input (every file the construction agents received).",
+    "read_by_hand_evaluator": null,
+    "given": true,
+    "sha256": null
+   }
+  ],
+  "copies_left_out": {
+   "evaluation/reference/package_reference/author_daily_le.csv.gz": "evaluation/reference/expert_product/author_daily_le.csv.gz"
+  },
+  "unlisted_reads": [],
+  "notes": [
+   "beyond the study: classed by the package's folders, without a reading audit (no hand-written evaluator)"
+  ]
+ },
+ "frednet": {
+  "anchor": "evaluation/reference/author_velocity.csv",
+  "files": [
+   {
+    "path": "evaluation/reference/author_velocity.csv",
+    "class": "A",
+    "description": "The authors' published station velocities (east, north, up, mm/yr) for the task's stations, IGb14.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "13b165844ee44110b3c25acc334fc26476103a9f03455b8577501254f09fef0e"
+   },
+   {
+    "path": "evaluation/reference/external_velocity.csv",
+    "class": "B",
+    "description": "Station velocities from an independent GNSS solution (Nevada Geodetic Laboratory, IGS14) for the same stations.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "4f072ecd83703df9d97e84f54e4f5ae850f585baecf3ff97c33b19f00b3911c2"
+   },
+   {
+    "path": "data/reproduction_igb14_2002_2022/station_manifest.csv",
+    "class": "E",
+    "description": "The task's station list; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "1c7aad9ce925b0511e889d8395d93ffa180a53cdb63747f69693c911b6d5c3c9"
+   },
+   {
+    "path": "data/reproduction_igb14_2002_2022/method_contract.json",
+    "class": "E",
+    "description": "The task's method settings supplied with the inputs; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "3b462dbc7da19701db657786dd49fc548787dd89712a008af59d536006051c33"
+   },
+   {
+    "path": "evaluation/reference/comparison_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "85ee8a28159eafe8958c5fa41ec5aa1cbaed8d44beda0832e7b4aec53e30ec80"
+   },
+   {
+    "path": "evaluation/reference/scoring_policy.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "9842c33ee2c3bd49b485fa3ddc756eeee223dc059c663f5c89d5c65ca8cc6336"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "g3p": {
+  "anchor": "data/input/G3P_v1.12/GWSA/gwsa_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+  "files": [
+   {
+    "path": "data/input/G3P_v1.12/GWSA/gwsa_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "class": "A",
+    "description": "The official G3P groundwater storage anomaly product (monthly, 0.5 degree).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "6aa5a7d4495a0f487838c666c7247815216e58653f4571e8711bd19c523c329b"
+   },
+   {
+    "path": "data/input/G3P_v1.12/TWS/tws_g3p_200204_202309_monthly_05_degree_costg_gravis.nc",
+    "class": "E",
+    "description": "G3P terrestrial water storage component; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "dae1a28b5c45c644475452f9b979d9daec6d2d8ae85694035cfd5b7799bc7984"
+   },
+   {
+    "path": "data/input/G3P_v1.12/SWS/sws_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "class": "E",
+    "description": "G3P surface water storage component; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "0dff116906f9dfaa4a5b47f77510f5ee37499a8c15fcb91d4c7d9bb85e35dee9"
+   },
+   {
+    "path": "data/input/G3P_v1.12/SWE/swe_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "class": "E",
+    "description": "G3P snow water equivalent component; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "f1fa15be894cd92014534c15d93a828935a8bc080f49ec346cf9fada848be244"
+   },
+   {
+    "path": "data/input/G3P_v1.12/RZSM/rzsm_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "class": "E",
+    "description": "G3P root-zone soil moisture component; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "084095a1f2f1edd56a3da3308228b7cd3c0f1dbefd86f6f751d28a0d061cb9fc"
+   },
+   {
+    "path": "data/input/G3P_v1.12/Glacier/glacier_g3p_200204_202309_monthly_05_degree_250km_gauss_filtered_gravis.nc",
+    "class": "E",
+    "description": "G3P glacier mass component; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "f6b9b760b0a85e75f51d1011697df2f06e5553af0dcd5439508ea1c5d71aa0ec"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "the official GWSA product is classed A and is the anchor; the components are the construction's inputs (E)."
+  ]
+ },
+ "gcnet": {
+  "anchor": "evaluation/reference/expert_reference_product/gcnet_hourly.csv",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_reference_product/gcnet_hourly.csv",
+    "class": "A",
+    "description": "The authors' processed hourly GC-Net meteorology for the task's stations and time windows (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "a93ad1f436ad0d97e555b55d2deea2932f8a894d420708576e91e0346a5aa5ec"
+   },
+   {
+    "path": "evaluation/reference/independent/independent_hourly.csv",
+    "class": "B",
+    "description": "Hourly observations for the same stations and windows from an independent source.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "659482c3fe893c269e7e1b89a67e4e360023512fc164360893f07396fbb597b7"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "edd802500125776d65a12354584aa569334c777741ec2ba18cddfc60ab8767e4"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "geofon": {
+  "anchor": "evaluation/reference/expert.json",
+  "files": [
+   {
+    "path": "evaluation/reference/expert.json",
+    "class": "A",
+    "description": "The authors' energy magnitudes for the task's events (published catalogue values).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "d777504828966064df9b5dc2de513d4b7c493cdb21de70e5051e8de92a2f17a1"
+   },
+   {
+    "path": "evaluation/reference/independent.json",
+    "class": "B",
+    "description": "Energy magnitudes of the same events from an independent determination, broadband (bb) and high-frequency (hf).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "18d565fbf0bfd08e2fd250bd581974915b9dcfaa4e0154f48e884ddfec026311"
+   },
+   {
+    "path": "evaluation/reference/event_metadata.json",
+    "class": "E",
+    "description": "The task's events: origin time, location, depth and moment magnitude Mw.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "da696cfd85f82449d1bd894fdb20e18848a4e9f9b2e0754d16b4ab81da56bf43"
+   },
+   {
+    "path": "evaluation/reference/contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "f9e3143feb2d60968303bcfd4377303f3302a3ad35bf4e6a2f6528b10f5b7599"
+   },
+   {
+    "path": "evaluation/reference/reference_manifest.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "26e4ec6c72963e3940fa0920daed6f6b966018013b60c131c106cd0780ddb5a1"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "independent.json (bb and hf energy magnitudes with a partition field) classed B, and event_metadata.json classed E."
+  ]
+ },
+ "lakes": {
+  "anchor": "evaluation/reference/data/griml_v1_0_3_first_last_replay.csv.gz",
+  "files": [
+   {
+    "path": "evaluation/reference/data/griml_v1_0_3_first_last_replay.csv.gz",
+    "class": "A",
+    "description": "The authors' inventory processing (GrIML v1.0.3) replayed: first and last year of each lake in the task's period.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "190ced2a61836ce45079e795a4b802638b9d43bdd3f1a14d2acf3a264a2054e2"
+   },
+   {
+    "path": "evaluation/reference/data/CURATED-ESA-GRIML-IML-fv3.gpkg",
+    "class": "A",
+    "description": "The authors' published ice-marginal lake inventory (polygons).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "d1b31eadae7764bc9cca35791bc174ed23eb6c741d8765a03ec0059e99ba7379"
+   },
+   {
+    "path": "evaluation/reference/data/author_first_last_normalized.csv.gz",
+    "class": "A",
+    "description": "The authors' first and last year per lake, normalised identifiers.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "84328d73c1898343b78408c4dad8ba39214e58ddb61155deecbe6b14730b6bd6"
+   },
+   {
+    "path": "evaluation/reference/data/direct_year_lake_geometry.gpkg",
+    "class": "A",
+    "description": "The authors' lake polygons per year for the task's period.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "ba4762e01b1699f1ad94963f582094445d81d62fafabc35bdc1254218d212709"
+   },
+   {
+    "path": "evaluation/reference/data/paper_truth_year_lake.csv.gz",
+    "class": "B",
+    "description": "Lake counts and areas per year as stated in the article's tables.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "b98eee0978339f1046522d44fc31e455b123152750894ce62fd52eb644a96c1c"
+   },
+   {
+    "path": "evaluation/reference/data/paper_ols_area_change.csv.gz",
+    "class": "B",
+    "description": "Area-change regressions as stated in the article.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "079efe5f01885c20ef209910b90f4878f4e8f77338a8f09f829bc29aac4249bf"
+   },
+   {
+    "path": "evaluation/reference/data/paper_ols_canonical.csv.gz",
+    "class": "B",
+    "description": "The article's area-change regressions in a canonical form.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "2a57c2abe1e5047c51a1add89ceb2797613a437156820f9ad8b26d2db180a195"
+   },
+   {
+    "path": "evaluation/reference/data/paper_validation_statistics.json",
+    "class": "B",
+    "description": "Validation statistics stated in the article.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "32a963a29647d3d66eff948722ceb8a0f3d6b6eece1f5b5add484796f6832b6a"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "fb372dc12179f2e18a567e86e23eddc6ce4ef6d30fdb96875b39585fb1686905"
+   },
+   {
+    "path": "evaluation/reference/environment_lock.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "0f9e5824465bd865c5e79fa762d010665a05c3df7475f8896839905b3992d957"
+   },
+   {
+    "path": "evaluation/reference/reference_inventory_2018.png",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "e01aab223920d529283d4a7c974f92ca40827f19c1ed18aed8b062105ece95e5"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "no independent observation: the article's tables (paper_*) are classed B, as the hand evaluator treats them as truth."
+  ]
+ },
+ "lucas": {
+  "anchor": "evaluation/reference/expert_reference_product/crop_sequence_product.csv",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_reference_product/crop_sequence_product.csv",
+    "class": "A",
+    "description": "The authors' crop sequences per LUCAS point (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "f1d1927e9651300cc431913c03a127dee30fa4519f16ec73e49fcf697e1b7bb6"
+   },
+   {
+    "path": "evaluation/reference/independent/lpis_targets.json",
+    "class": "B",
+    "description": "Crop shares from Land Parcel Identification System (LPIS) declarations, independent of LUCAS.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "bfc2227e3df5ae6913467b4679c9c885eba3b0b4be6bfb07acfa192daca53928"
+   },
+   {
+    "path": "evaluation/reference/independent/eurostat_support.json",
+    "class": "B",
+    "description": "Crop area statistics from Eurostat, independent of LUCAS.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "354c0d52f67d4e238655df6eb2b4c12b6771f72a3fad44037b806bac24dc7976"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "986400c73ff42e131ee815e86a7706dd77815c970b1b1a20a31d74b92b36410b"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "nh_swe": {
+  "anchor": "evaluation/reference/data/private_c.csv.gz",
+  "files": [
+   {
+    "path": "evaluation/reference/data/private_c.csv.gz",
+    "class": "C",
+    "description": "Daily SWE at Kuehtai from the authors' method (DeltaSNOW with the article's regional parameters) rebuilt on the task's input by the dataset's organisers.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "b882797c3f4d078aefd27638a7286d1bac0767e64454edcc27bfa426de64ba5a"
+   },
+   {
+    "path": "evaluation/reference/data/private_b.csv.gz",
+    "class": "B",
+    "description": "Snow-pillow SWE measured at Kuehtai in the held-out snow years, independent of the model.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "9a48e8e717ec2decdb924e0419cdf042e82df6d2754715cd1418e6eeb48ab436"
+   },
+   {
+    "path": "evaluation/reference/data/public_a.csv.gz",
+    "class": "E",
+    "description": "The task's daily snow depth input at Kuehtai; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "0c8222eae368adfbd514071ddc47c8853d2704539c3f1ead77939f3c1f2cb3b2"
+   },
+   {
+    "path": "evaluation/reference/data/original_alpine_parameters.csv.gz",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "bd425b5675814db9490dde8a0e84d0c21cac26bcfd6edcba8a5ede28a1a89ba6"
+   },
+   {
+    "path": "evaluation/reference/evaluation_contract.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "4be1550dd236222358b34ea6848273aa5cedc975d2a2db4826df4f2fd0072ac5"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "private_c: EarthDataBench keeps it under expert_product/ (author_regionalized_swe): the article's method rebuilt on the task's input. Classed C.",
+   "original_alpine_parameters (the article's parameters of the original Alpine calibration, only under task/): classed D."
+  ]
+ },
+ "oxygen_qc": {
+  "anchor": "evaluation/reference/truth_public.csv",
+  "files": [
+   {
+    "path": "evaluation/reference/truth_public.csv",
+    "class": "A",
+    "description": "The published dataset's quality flag per profile level (bad or good) for the task's profiles.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "e1934db14e02c5b6716826cadf757654941417eb7740348ac8d8faf3d981a16a"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "truth_public (the published flags) classed A and used as anchor; the public data cannot test detection (0.6 is the ceiling)."
+  ]
+ },
+ "rea": {
+  "anchor": "evaluation/reference/bounded_reference/",
+  "files": [
+   {
+    "path": "evaluation/reference/bounded_reference/rea_sos_2001_2020.tif",
+    "class": "C",
+    "description": "Start of season 2001-2020 from the authors' REA method applied to the task's bounded inputs by the dataset's organisers.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "4e472a40bde3e5b81b32961d7f917e7a15b0f895834efba33c81bdae82a5622a"
+   },
+   {
+    "path": "evaluation/reference/bounded_reference/rea_eos_2001_2020.tif",
+    "class": "C",
+    "description": "End of season 2001-2020 from the authors' REA method applied to the task's bounded inputs by the dataset's organisers.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "58827c94cbf46dba333febca996a127de3bf692a720c35794fa589da8dbaef38"
+   },
+   {
+    "path": "evaluation/reference/author/rea_sos_2001_2020.tif",
+    "class": "A",
+    "description": "The authors' published start of season 2001-2020 for the task's region.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "7dc27183b0278e431d7647a41b2f7fb945071304d03d4e0515137260f4fb7098"
+   },
+   {
+    "path": "evaluation/reference/author/rea_eos_2001_2020.tif",
+    "class": "A",
+    "description": "The authors' published end of season 2001-2020 for the task's region.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "1c9c8fb8bcfbb2272485e2e803fba330c3df912269a3c0beadd84e9d279d9b62"
+   },
+   {
+    "path": "evaluation/reference/support/phenocam_v3_fixed_support.csv",
+    "class": "B",
+    "description": "Start and end of season from PhenoCam ground cameras at sites in the region, independent of satellite products.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "9a3df90a27dcc261dc768bc25f8469fb441599dbbdf7754eccb0fd999c18d306"
+   },
+   {
+    "path": "evaluation/reference/land_cover.npz",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "36ef4743a98cc6d6d32bca51d25c13943ddc2f3bbc4b490e8758d9d88c3558c1"
+   },
+   {
+    "path": "data/input/public_a",
+    "class": "E",
+    "description": "The task's four source phenology products; also inputs of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": null
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "anchor: the organisers' rebuild (bounded_reference, C) as the evaluator uses it, not the published author product (A, kept as a diagnostic)."
+  ]
+ },
+ "sea_ice": {
+  "anchor": "evaluation/reference/private_c.nc",
+  "files": [
+   {
+    "path": "evaluation/reference/private_c.nc",
+    "class": "A",
+    "description": "The authors' sea ice age field on 1 October 2020 (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "d5fdd568e73868ef03546759043bdd5ef34cc7684651cf6b0ae7498042bb4474"
+   },
+   {
+    "path": "data/input/public_a.tar.gz",
+    "class": "E",
+    "description": "The task's input archive; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "755901f56c6963add6c85bc4be709fec63a87309f9122271cb2d4ec457ed2b17"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "spei12": {
+  "anchor": "evaluation/reference/expert_product.nc",
+  "files": [
+   {
+    "path": "evaluation/reference/expert_product.nc",
+    "class": "A",
+    "description": "The authors' SPEI-12 for the task's grid and period (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "de3a3a56697a9ec6356dec7c131955d4186aef8bba97eccab6eb96dc0cda89d1"
+   },
+   {
+    "path": "evaluation/reference/public_a_reconstruction.nc",
+    "class": "C",
+    "description": "SPEI-12 rebuilt by the dataset's organisers on the task's input with the article's formula.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "ade027d70d8dd43ebb0e04488bb660cf47748a720ea84685a2937e1a0e70959f"
+   },
+   {
+    "path": "evaluation/reference/independent_speibase_v28_spei12.nc",
+    "class": "B",
+    "description": "SPEI-12 from SPEIbase v2.8, an independent product.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "0fe566d60b42981ccab8782960c2770a4efcd30fe8da28b82919478550e70649"
+   },
+   {
+    "path": "evaluation/reference/fixed_support.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "44d8df0554c799c26ca45fd5a6ae565015a022ab7a6f70a67a169db224ca4c12"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "twstore": {
+  "anchor": "evaluation/reference/author_trend_map.nc",
+  "files": [
+   {
+    "path": "evaluation/reference/author_trend_map.nc",
+    "class": "A",
+    "description": "The authors' terrestrial water storage trend map (published product).",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "1fce0b9ce42d87f45cf05730e467b65cb18c7f734e6c98b7493f9406cba15ef6"
+   },
+   {
+    "path": "evaluation/reference/author_global_diagnostics.csv.gz",
+    "class": "A",
+    "description": "The authors' global mean storage series and diagnostics.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "5a3e1c73931119d423e9e3203c62ccd6ed329d599c65cec9cdaf8ffda5fd48b2"
+   },
+   {
+    "path": "evaluation/reference/author_regional_diagnostics.csv.gz",
+    "class": "A",
+    "description": "The authors' regional storage series and diagnostics.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "c329fb16bb9083f1dec718f64eb14dc8d4e27cb2acd15a00f15ccb956b08c0f0"
+   },
+   {
+    "path": "evaluation/reference/independent_esa_lws.csv.gz",
+    "class": "B",
+    "description": "Land water storage from the ESA climate change initiative, independent of the product.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "48b1e09734d8501a17dab71fb960a2a65818bd5a9ba0e60b483dfe16a63b64f9"
+   },
+   {
+    "path": "evaluation/reference/target_grid.nc",
+    "class": "E",
+    "description": "The task's target grid; also an input of the construction.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "7c4bb01abd19802cc6bb2ec840b5a4363864649bcea64b7ecbf2d15143966223"
+   },
+   {
+    "path": "evaluation/reference/thresholds.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "7b22cdc300fd3b598b0df33ab7a9e7adef56bdbda3d84a94ff29d339f706195a"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": []
+ },
+ "visea": {
+  "anchor": "gdb:hydrology/visea_nrt_et_v03/expert_product/author_visea_et.nc",
+  "files": [
+   {
+    "path": "evaluation/reference/independent_observations.nc",
+    "class": "B",
+    "description": "Daily evapotranspiration from FLUXNET eddy-covariance towers at the task's 68 sites, independent of the satellite product.",
+    "read_by_hand_evaluator": true,
+    "given": true,
+    "sha256": "a33268dc881dc8ae9d786839b7a35b6be78c0964ba30acddeb3eb52dfa1a3cda"
+   },
+   {
+    "path": "evaluation/reference/fixed_support.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "6625e3839be8fa6a3fd2b922398d062e3a6ffdb86bfb55b05c063fc12eaa14e2"
+   },
+   {
+    "path": "evaluation/reference/thresholds.json",
+    "class": "D",
+    "description": "",
+    "read_by_hand_evaluator": true,
+    "given": false,
+    "sha256": "ea4ac64c5a748fefe75419c56fb3dfcfbc7f337a1c1eb51c7fbdbc66e0db34b2"
+   },
+   {
+    "path": "gdb:hydrology/visea_nrt_et_v03/expert_product/author_visea_et.nc",
+    "class": "A",
+    "description": "The authors' VISEA daily evapotranspiration at the task's sites (published product).",
+    "read_by_hand_evaluator": false,
+    "given": true,
+    "sha256": "eb6635b329241b1a566b49a6b3bf09c34b7ca8e093ab2f0057dd0b5aa1d996c2"
+   }
+  ],
+  "unlisted_reads": [],
+  "notes": [
+   "anchor added from EarthDataBench (author_visea_et.nc); the hand evaluator reads only thresholds derived from it."
+  ]
+ }
+}

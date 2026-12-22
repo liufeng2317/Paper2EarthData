@@ -1,0 +1,788 @@
+{
+ "lg_engps_1": {
+  "label": "lg_engps_1",
+  "case": "engps",
+  "calls": 1,
+  "levels": [
+   0.6
+  ],
+  "released": 1,
+  "seconds": 1267.4,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.6
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.9, 5 conda and 0 pip packages)",
+   "status": "ok_exact",
+   "cause": null
+  },
+  "hand_evaluator": {
+   "status": "scored",
+   "score": 0.2
+  }
+ },
+ "lg_gcnet_1": {
+  "label": "lg_gcnet_1",
+  "case": "gcnet",
+  "calls": 1,
+  "levels": [
+   0.6
+  ],
+  "released": 1,
+  "seconds": 200.3,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.6
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.9, 3 conda and 0 pip packages); reused from the cache of identical environment.yml",
+   "status": "ok_exact",
+   "cause": null
+  },
+  "hand_evaluator": {
+   "status": "scored",
+   "score": 0.4
+  }
+ },
+ "lg_nh_swe_1": {
+  "label": "lg_nh_swe_1",
+  "case": "nh_swe",
+  "calls": 5,
+  "levels": [
+   0.8,
+   0.8,
+   0.8,
+   0.6,
+   0.8
+  ],
+  "released": 5,
+  "seconds": 331.6,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.8
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.11, 3 conda and 0 pip packages)",
+   "status": "ok_exact",
+   "cause": null
+  },
+  "hand_evaluator": {
+   "status": "scored",
+   "score": 0.8
+  }
+ },
+ "lp_engps_1": {
+  "label": "lp_engps_1",
+  "case": "engps",
+  "calls": 2,
+  "levels": [
+   0.2,
+   0.6
+  ],
+  "released": 2,
+  "seconds": 753.5,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.6
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.9, 8 conda and 0 pip packages)",
+   "status": "ok_exact",
+   "cause": null
+  }
+ },
+ "lp_gcnet_1": {
+  "label": "lp_gcnet_1",
+  "case": "gcnet",
+  "calls": 2,
+  "levels": [
+   0.4,
+   0.6
+  ],
+  "released": 2,
+  "seconds": 286.5,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.6
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.9, 3 conda and 0 pip packages)",
+   "status": "ok_exact",
+   "cause": null
+  }
+ },
+ "lp_nh_swe_1": {
+  "label": "lp_nh_swe_1",
+  "case": "nh_swe",
+  "calls": 1,
+  "levels": [
+   0.8
+  ],
+  "released": 1,
+  "seconds": 267.2,
+  "final": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info"
+    }
+   },
+   "regeneration_test": {
+    "reproduction": "ok_exact",
+    "changed_support": "ok_exact",
+    "status": null
+   },
+   "score": {
+    "status": "scored",
+    "score": 0.8
+   }
+  },
+  "portable": {
+   "added_by_checker": [],
+   "built": true,
+   "how": "built from environment.yml (python=3.9, 3 conda and 0 pip packages)",
+   "status": "ok_exact",
+   "cause": null
+  }
+ }
+}

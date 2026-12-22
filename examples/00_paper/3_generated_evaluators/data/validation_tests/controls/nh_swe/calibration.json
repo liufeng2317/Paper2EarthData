@@ -1,0 +1,188 @@
+{
+ "case": "nh_swe",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_nh_swe_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "bebdd065d252641157b2fc1cce91947c8722e92e46e87ab2b9b612550db54cc7"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "bebdd065d252641157b2fc1cce91947c8722e92e46e87ab2b9b612550db54cc7"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "caf677adcd553430246bc05b562e74f7e151c7fbd8d25614b294ea5bd87aadcc"
+   }
+  },
+  {
+   "id": "climatology",
+   "family": "climatology",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "4a87da89e877c67294c4441e9d255dbc80a9b9a1fb4f0d87a9c280acb950ef27"
+   }
+  },
+  {
+   "id": "smooth",
+   "family": "smooth",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "13c3f781f4f1bdf903b5ed2aa1d6661ccde5a1254ce296b976091c678b25584b"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "b532411846b99ac1384617508b19b719b8cfb1d2784fdbbee8f336de9f6081a9"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "f5e2edeae3b2c9fc51eb2c1e4e2ca4b2b58cc52356070ca8883e084818e4cd8a"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "a3f86473e32ac791a0dd658b7fbaf4d31466082bb65e32a56abd4854b3fb0472"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "bd7a8ff398f3f990c5d5259ee89fa4173e4b487a903328f09a509ba128c42067"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "15ac459fb4a89dc69bab5aafa94dc950d49d34a9db1cb78fab52c5ffd8d03f05"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "2a846c0fc6635d915588fb88cee87af3e0a20ff2b1b2946ae074195d290e8533"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "cbdb6de9ddd392644caca8b4ec226d3b7fb595561d92a38dd589bf2008bb7096"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "288a43f3947de8cee61e9b4016eba800c251402bfa176120c704b49d57fb3981"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "ebf1924291803f8547ac0b1593943b830dfa298eccb2bc13548bb7066ec1388a"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "7cadcbf5ef23d7cd17a0ee97e31774ed51028d0a7fdf5b3b32e7f6c09d61b844"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "734c8666e69c125d5d56baaa86ad17ffdf1a029c34a5c5456b5d8ecde834a0eb"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "d09b563a6de967de9d7661245f52d1c1451f44936e9bff1308c4fc6c717bc246"
+   }
+  },
+  {
+   "id": "time_shift_weak",
+   "family": "time_shift",
+   "strength": 1,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "bc6933883e2681c6cca61358a0101438d459b38a155fde95f4d007f0011b1fcf"
+   }
+  },
+  {
+   "id": "time_shift_medium",
+   "family": "time_shift",
+   "strength": 3,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "055971d7934accd8b319a04ce7d88f3ac1d8c803680286304943c06ee932dee8"
+   }
+  },
+  {
+   "id": "time_shift_strong",
+   "family": "time_shift",
+   "strength": 12,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "302b8bd5d37470ea181ed3f0ec013fb655905fe748431e2a0e2148f53cca2288"
+   }
+  }
+ ]
+}

@@ -1,0 +1,796 @@
+{
+ "sources": {
+  "canswe_v8_nc": "5e67226147076df6fc0d1933aaec33bf0681f68b0c3ac0806b9f4e8096006f46",
+  "ghcnd_dly": {
+   "CAN03011880": "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f",
+   "CAN03012205": "f69943c0927888fce92c750f988c3d00618257febcc04d526fb239799b2034a0",
+   "CAN03012210": "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59",
+   "CAN0301222F": "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242",
+   "CAN03023720": "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377",
+   "CAN03033890": "570735255a9a7bc56867514deab07fcf8c70cbb444e9ee8c089f07031ece5fb7",
+   "CAN03050520": "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2",
+   "CAN03053520": "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df",
+   "CAN03053760": "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65",
+   "CAN03062244": "7797d640f41eaf7d7016e668b3591fa15dd07c7ce1b9e52ba31746022fd47ccb",
+   "CAN03062693": "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f",
+   "CAN03064964": "bf1ec74195f53f3953fb09021654dbeafaae3d5b371f28afe527b1253ce2c5d8",
+   "CAN03072658": "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1",
+   "CAN03072720": "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8",
+   "CAN03072920": "8359bd3c1bad2062cd7f4de7d9e9e0656c19780acff04bdc2e5de84e8bae31dc",
+   "CAN03075040": "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e",
+   "CAN03081680": "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6",
+   "CAN04010879": "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09",
+   "CAN04015320": "2fc921565a7b969d85f0a3b2ff92602e61a9eb6ee97300468b9a49a2374fb765",
+   "CAN04016560": "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b",
+   "CAN04019035": "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6",
+   "CAN04028060": "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2",
+   "CAN04056240": "84aded85b10c84db43a0e17348e883a315fddfd6e8d900f10f6c1b7a89fbd966",
+   "CAN04061590": "f64fd57901eceb54a3318e842554880da83e223b639b56504cd5e86a01af90bb",
+   "CAN04061861": "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e",
+   "CAN04075518": "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09",
+   "CAN04083321": "7ecc329cef630dd3ce1d2494c8116db3f9ada62dd9de8df917e54de7b070fda2",
+   "CAN05012320": "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74",
+   "CAN05023222": "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1",
+   "CAN05031038": "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae",
+   "CAN05040680": "9131e300df23461bc79e87c306e623e2fe4c65fa5a415dabd74de4cfb4ad85bb",
+   "CAN05052880": "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8",
+   "CAN05060600": "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8",
+   "CAN05061001": "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e",
+   "CAN05061376": "53387210daf7c0c8b02d1ac15584904ae7e3cc73415405ff53c3a1544f626cb9"
+  },
+  "ghcnd_readme": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6"
+ },
+ "agent_inputs": {
+  "dir": "<regional_swe>/agent_inputs",
+  "files": {
+   "README.md": "fefa672931610418bf023f5ebabb7200afff9de8868da688dbf6b9dff67f4149",
+   "canswe_calibration_swe.csv": "5a563187df0c7a04881e6c3e153415a1e227ee57d32dc3e4d8d5943af6dc633d",
+   "ghcnd/CAN03011880.dly": "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f",
+   "ghcnd/CAN03012205.dly": "f69943c0927888fce92c750f988c3d00618257febcc04d526fb239799b2034a0",
+   "ghcnd/CAN03012210.dly": "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59",
+   "ghcnd/CAN0301222F.dly": "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242",
+   "ghcnd/CAN03023720.dly": "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377",
+   "ghcnd/CAN03033890.dly": "570735255a9a7bc56867514deab07fcf8c70cbb444e9ee8c089f07031ece5fb7",
+   "ghcnd/CAN03050520.dly": "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2",
+   "ghcnd/CAN03053520.dly": "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df",
+   "ghcnd/CAN03053760.dly": "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65",
+   "ghcnd/CAN03062244.dly": "7797d640f41eaf7d7016e668b3591fa15dd07c7ce1b9e52ba31746022fd47ccb",
+   "ghcnd/CAN03062693.dly": "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f",
+   "ghcnd/CAN03072658.dly": "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1",
+   "ghcnd/CAN03072720.dly": "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8",
+   "ghcnd/CAN03072920.dly": "8359bd3c1bad2062cd7f4de7d9e9e0656c19780acff04bdc2e5de84e8bae31dc",
+   "ghcnd/CAN03075040.dly": "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e",
+   "ghcnd/CAN03081680.dly": "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6",
+   "ghcnd/CAN04010879.dly": "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09",
+   "ghcnd/CAN04015320.dly": "2fc921565a7b969d85f0a3b2ff92602e61a9eb6ee97300468b9a49a2374fb765",
+   "ghcnd/CAN04016560.dly": "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b",
+   "ghcnd/CAN04019035.dly": "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6",
+   "ghcnd/CAN04028060.dly": "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2",
+   "ghcnd/CAN04056240.dly": "84aded85b10c84db43a0e17348e883a315fddfd6e8d900f10f6c1b7a89fbd966",
+   "ghcnd/CAN04061590.dly": "f64fd57901eceb54a3318e842554880da83e223b639b56504cd5e86a01af90bb",
+   "ghcnd/CAN04061861.dly": "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e",
+   "ghcnd/CAN04075518.dly": "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09",
+   "ghcnd/CAN04083321.dly": "7ecc329cef630dd3ce1d2494c8116db3f9ada62dd9de8df917e54de7b070fda2",
+   "ghcnd/CAN05012320.dly": "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74",
+   "ghcnd/CAN05023222.dly": "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1",
+   "ghcnd/CAN05031038.dly": "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae",
+   "ghcnd/CAN05040680.dly": "9131e300df23461bc79e87c306e623e2fe4c65fa5a415dabd74de4cfb4ad85bb",
+   "ghcnd/CAN05052880.dly": "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8",
+   "ghcnd/CAN05060600.dly": "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8",
+   "ghcnd/CAN05061001.dly": "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e",
+   "ghcnd/CAN05061376.dly": "53387210daf7c0c8b02d1ac15584904ae7e3cc73415405ff53c3a1544f626cb9",
+   "ghcnd/readme.txt": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6",
+   "stations.csv": "c803c0be337d03e3690a8d2ba50f2d67652a02ee7f90020c70f6ca1d473a6e84"
+  }
+ },
+ "references": {
+  "canswe_heldout.csv.gz": "839c3b958ebc9ed4daa4b34543310b05845953258e6234458e955873d731027e",
+  "m2/CAN03011880.construction_record.json": "676c74b9d93f35d6fcd77f0fa562dd5dfc89b9edd3e300524ec1a55169f8b1b6",
+  "m2/CAN03011880.csv.gz": "db1800007c2b273c760a40fcf582ef64d7bb3a788c8e7371b72a2f87bcd7eb50",
+  "m2/CAN03012205.construction_record.json": "9eab7370b34ac1bf53f933fb0cd4a767fe5458a954178f0be507cc4b23ebcbc0",
+  "m2/CAN03012205.csv.gz": "9381f7a6d96687a0177c80bf4c7122f900fcc7a6f40d027f2ad62988b27e3790",
+  "m2/CAN03012210.construction_record.json": "7e7b5bd4ab7ec4c66f85fa135df64713a5579b0247d3951df736596341341410",
+  "m2/CAN03012210.csv.gz": "5ba5a5828ba0aca0794b451453eaafe56209f8ed24d063d7030393f68741482f",
+  "m2/CAN0301222F.construction_record.json": "56eb9734f755924be0fe8aeb00723bc2eb5805b1df92f23823611ad46c26d74e",
+  "m2/CAN0301222F.csv.gz": "40630135970e4e9a078dc8cd3a19f933a0aa9eb0d8d65d7545ac6bb8c3b87dcb",
+  "m2/CAN03023720.construction_record.json": "e623cd7db6b926d8c51b28af5a2ed835d9112bae417c04f4ae5397bf0ef9b00b",
+  "m2/CAN03023720.csv.gz": "8fa5ae2f1bab66c007fa402decfe0f94cc2ca8ccc8095f276d6e1b75a1c5972f",
+  "m2/CAN03033890.construction_record.json": "c8516b1283c02c5a0ee1a3b416db59eb1022209ecdc50d125fdb37fd0256082e",
+  "m2/CAN03033890.csv.gz": "9ce2fd7ec79dd4b004b0cb327bcd7838a2f5d81543612805288a83adc34b6658",
+  "m2/CAN03050520.construction_record.json": "66e0e4a916ff2960a2cedf9b59f177402346f5f05240042f1475198b557450a5",
+  "m2/CAN03050520.csv.gz": "2bddd1c6c65acb5c5c1db431eaf4ba3e527e9df3056edc5a113ff8b97f9391e7",
+  "m2/CAN03053520.construction_record.json": "71251d17c547216ea07e02d298c945ee7c6797ddbacab2e4d27cf9dfe418e5f8",
+  "m2/CAN03053520.csv.gz": "60bb41d65bf843266aa2623d30233d8c7f9b5abaaa805250ff00eb344e7ea98c",
+  "m2/CAN03053760.construction_record.json": "5fef62a0e4de0a79c15303fa1e3d5c464a8af087805550ce01aef4fba73c7a6a",
+  "m2/CAN03053760.csv.gz": "d40f705f8c8f30d043dd43ee48c0366fee8f837d925ed6f49042aeff7c805a5e",
+  "m2/CAN03062244.construction_record.json": "a011326bd9042b143d5d3e3f0f9d74932b20b6ee2bb7c46d9516fafe9a99ed9d",
+  "m2/CAN03062244.csv.gz": "ad0932e9b63b04ff28d6277ed55863b73752d7b936d8bcc738dc90fa01eae02e",
+  "m2/CAN03062693.construction_record.json": "89aa14ce1f519a5d323a925f9fb7e7fe86565addd23c7ec055f9121a52c8231c",
+  "m2/CAN03062693.csv.gz": "31bdccd6ae3dada47279e5b021cb48fc4af82de5fe45792b1cea50545dfe8602",
+  "m2/CAN03072658.construction_record.json": "ee49719d0985ff267ee70137d1c89792c444a956965b943f6bf63c63bcc0cf6f",
+  "m2/CAN03072658.csv.gz": "ab355a0b8673282e31277eaae770c50d1a0d144e2a162811b88ebaaca161c66f",
+  "m2/CAN03072720.construction_record.json": "ea55a7a86f6ec8deaf7275a5011400c5f966be9e63c9672ddbe57abc2585206c",
+  "m2/CAN03072720.csv.gz": "f2354ae56e86b3e4fde1de4d600ae1f1a9717f44e4a89eac5e1e8262434d1af6",
+  "m2/CAN03072920.construction_record.json": "e951ba93cdaaf36c797afd391387d11a68224e93affb1740df91a2ad43953c0f",
+  "m2/CAN03072920.csv.gz": "45810a71b09228cb23576d33ade7d10e42c7f9a2338a75192bbc88eaf2f0f0fb",
+  "m2/CAN03075040.construction_record.json": "b9e0b111e9c5e308361a6b1b7486487f4eb39ea1cd29b1c20679fd2d5f8f6c65",
+  "m2/CAN03075040.csv.gz": "d56a4de2432088e98b6ad69c2a67bd7cc1f3060f61cae5f6b7e6278256007564",
+  "m2/CAN03081680.construction_record.json": "ef299b68a36ac5bea161e8a150c54838fde10b095bb0be94019a312295688ce1",
+  "m2/CAN03081680.csv.gz": "4e56ba919830c42dcf538c2aa4be98dcae5a8ea8aa57d7929905ce8d0eb57489",
+  "m2/CAN04010879.construction_record.json": "ce408583a6ae57f3af9cece42cc6626d5a19a13c382f30d11b4d4aec10022449",
+  "m2/CAN04010879.csv.gz": "51e5bc4b54c66b16c51827b6bec2232d054428b0c27584d770d996755877bf32",
+  "m2/CAN04015320.construction_record.json": "569dc3c015c4902f88a94077d46f1f3664b9e69b617296f23c53db84f297d4dd",
+  "m2/CAN04015320.csv.gz": "9d1ee659b59cc5daceac9918b93324997ff7e42076a58ebf432b5d705c3700b1",
+  "m2/CAN04016560.construction_record.json": "0736b829e1530e4ce0e5247bb71480fc3d0ca51fabe265fc80ac0537f7f97907",
+  "m2/CAN04016560.csv.gz": "2410c76140c63a75135205f04f9bfb9c9b5e66cd2b0b3dd7a137cc878ac328e0",
+  "m2/CAN04019035.construction_record.json": "e20aad0fdf7b2390492b97c7a43ffc1be81dc56406808d5f4474b8101c775cb6",
+  "m2/CAN04019035.csv.gz": "eabe1be458a260eb19bc349e4eaae272be241d936964c8388f329cbc1232d00f",
+  "m2/CAN04028060.construction_record.json": "dc5813290006e4d061572986533cc09b44543df2f829fd05653878df01919c53",
+  "m2/CAN04028060.csv.gz": "dff80fc684115d353eb1f81c2d39a437a9651346778a94a6f44e939f8582c4bc",
+  "m2/CAN04056240.construction_record.json": "4c70e03bf629dc866828f38dccab2b0db7b8a5d7411b9fae74fb4fc20694698e",
+  "m2/CAN04056240.csv.gz": "c463feb5e527689fa5ba49cc7aaa048a82d8963372932a881e376d85a96859be",
+  "m2/CAN04061590.construction_record.json": "9c5b77276c1c5deb6414d53140991d1a30fe79043a6d6f9f5065fb714ff60c0a",
+  "m2/CAN04061590.csv.gz": "8ecdf9779a7c506bddb56e3358498e0b350e79262d62551d181d1529d0b3145a",
+  "m2/CAN04061861.construction_record.json": "48a62fe7882bf4b263c8618ccbfd3e54c9503f6be23df1ae992b0c6ea755f831",
+  "m2/CAN04061861.csv.gz": "0f4c67c71c1eb950a0671af45e355a787abaaafd0354e2bc17365aca6bd28e01",
+  "m2/CAN04075518.construction_record.json": "034e0b4fa697fb0329236d6d9f338054b06fc0d99a209b3a89ae5cffb9b3faf7",
+  "m2/CAN04075518.csv.gz": "efcee9739f269f2c429d52c553732dff11e85b3053e7e0046415db84f3ad8fb0",
+  "m2/CAN04083321.construction_record.json": "e6a68e460f9918d15deda79b236d648e144973ffff5cffa2c124a648420f8d54",
+  "m2/CAN04083321.csv.gz": "40f67a1771132a8e5330385dace40688d548b139b52cd1f4bd3b9918e7f063d2",
+  "m2/CAN05012320.construction_record.json": "c1979bcb7dfd553f1af5d6c63815cf819e0b5a7f9251cc41ea7de346a8b73633",
+  "m2/CAN05012320.csv.gz": "8435d44b414e78a5d79e4a6ab4683a3b230414e5635291b8c36fd5dc7b5d197e",
+  "m2/CAN05023222.construction_record.json": "fa9b9392d036178fddf740036334c268b9e5cbe6020ead3f1d49d2f230c3d3bb",
+  "m2/CAN05023222.csv.gz": "cfda537ac85970ab5f376ade84e3cdf2195f71f2aa07eaa81f8fb286dd116a83",
+  "m2/CAN05031038.construction_record.json": "acaca45640d40bee55f950ba5704b35cca3248345462d1d4a2c51c1a3b829fac",
+  "m2/CAN05031038.csv.gz": "2fdf4d85a68e8c7ec64125d802383579b87d0d8d16485717852446bb48b98d54",
+  "m2/CAN05040680.construction_record.json": "5d1b60e0b4729f2be87bc67ae31b7555cc9983d40dc6b37265163630b6d3f0e1",
+  "m2/CAN05040680.csv.gz": "6874928af013b9c1bdbc66d25e4952b5bb24645b70ad12ccebdcc1a09b204d8e",
+  "m2/CAN05052880.construction_record.json": "26404339591a818a75b4f5fb8210313aa9d9e70956b6a4455a1818970a8b580c",
+  "m2/CAN05052880.csv.gz": "137410dfc79f08c62d4645afbe0560cf1bbab789fc2aa7b6294e3f8bf6e82f5f",
+  "m2/CAN05060600.construction_record.json": "4583dcbf033a24a90b396bc8d6f0cd029613004fc7b908804cb9c0d423dd2c02",
+  "m2/CAN05060600.csv.gz": "9ec72d46d8625271637ea84ce996122c411228bc37cfaefe6dad943cbae44623",
+  "m2/CAN05061001.construction_record.json": "817fe6906136ce9104907a2bd4c0c9fde4a512b1a567242ede8f08457b78bf3e",
+  "m2/CAN05061001.csv.gz": "5000667a0a95266180db27f29af50f7bb192ac0b592cecd1afc49a5740b0d365",
+  "m2/CAN05061376.construction_record.json": "f461bb4e3fcb8824994daa87d75cceb36cd5d76c8899b920384f7a57cbb488d8",
+  "m2/CAN05061376.csv.gz": "924ecf996a600efd3bc76a838057bac57d72011db860573b35050da3f9498467",
+  "overview.png": "440732daa277b74d449ebdd5eaef0dae90f9a91b78ce5c7360008766c09a474c",
+  "prepared/CAN03011880.csv.gz": "e84c2b7819412456f3784012acfbcd5cf95f28028563c49b9a07cc0507267439",
+  "prepared/CAN03012205.csv.gz": "566eac822097f4ad12d9ffff3e83322f2281aab15168b8aa5b117924fb92a8ba",
+  "prepared/CAN03012210.csv.gz": "4232ad365fd9f59bbdb3e7f66829f506390b5ad9f86b600aed78105439237b63",
+  "prepared/CAN0301222F.csv.gz": "fe623938b65abbfdb29cddb1e30b8dc16cd989a1cc9c39fe7c0019ed7f880a5e",
+  "prepared/CAN03023720.csv.gz": "f39aa840b5c2d07ef3a650e3ed20e95daa856a9b666fdbfc8e6671b05a1906f0",
+  "prepared/CAN03033890.csv.gz": "41f0c5b0272cdb30869cce3d2ef51b6a6482b5e12d824013daa0827f7e1abc9c",
+  "prepared/CAN03050520.csv.gz": "c47eaffa5bf2ee0b3bd491e3192da329576e023e03a5869350fb8b509d17a745",
+  "prepared/CAN03053520.csv.gz": "688b771e57d2b81b9dddb7b452fc61069ad19d68aec093b4db9922f204f8f77f",
+  "prepared/CAN03053760.csv.gz": "367bfddc7660df996307f0997b2545804beeec527b553be6bf3002b6b65e2eb1",
+  "prepared/CAN03062244.csv.gz": "4a22612a18bae463b9fe89096bd6d716c5812d52eda3dbdbe1ac68caaf1a8a75",
+  "prepared/CAN03062693.csv.gz": "74e1a0815cc685754ae9c1978d1907c534aa882e8f21c3d5dc8dc8bf8bc8b380",
+  "prepared/CAN03072658.csv.gz": "5a9ec2f348867f8a10689c9d1883c2e4aefa7cda19b7f66c963d9d5f5fe5ae1a",
+  "prepared/CAN03072720.csv.gz": "17a5e09c463196af9a0913b6a7ef99d61bd621188541f58127c92111a51c6a58",
+  "prepared/CAN03072920.csv.gz": "60ed8023f238ae60ba5482a39148d085b52fbccd923b046094b1470b35350339",
+  "prepared/CAN03075040.csv.gz": "be5e3472d45c03ef3bc0778155969f131a428d06986b147af197d7fd00179c82",
+  "prepared/CAN03081680.csv.gz": "3401f438aaeeb5a64995861635b89c9868b04b355329005ee7160d4ee58facb6",
+  "prepared/CAN04010879.csv.gz": "37c2b78b64034b75a361254d80e5a0754b1cf6ba6877a92f00f21726b80e47fc",
+  "prepared/CAN04015320.csv.gz": "a4568576f8f199a1ea128fefc376470919b4fd29917c9fc94030c69c8bf48ad4",
+  "prepared/CAN04016560.csv.gz": "1efabe1ae35d100ac00dda7b330b38824dec99940c8003a5200a3fc80b5ececb",
+  "prepared/CAN04019035.csv.gz": "f90c6156376b6a3b79258715e35f884932d955cdd3a23d2b9fd7a0dce7c66652",
+  "prepared/CAN04028060.csv.gz": "592669056f5e67d7dea2eded4ac125d7c65dea3aba2a086d4baec83003e62a63",
+  "prepared/CAN04056240.csv.gz": "584d1859a6620c6209e144a3ded5d992670a9fa9d12f70c3d08723632e3e904d",
+  "prepared/CAN04061590.csv.gz": "6e285a1895b645bb9ff4a3d1423edb4fb23f1900045ad1ab7648ca861793432f",
+  "prepared/CAN04061861.csv.gz": "bb5c40c13a9da1b45e13ff942c2068ab4bd64c7a1ab61640191b962f77c6a143",
+  "prepared/CAN04075518.csv.gz": "5e403a8fe61c26b801d2ffd373ed5ce7475fc6ee4f2c801c1bd7912f8a51c315",
+  "prepared/CAN04083321.csv.gz": "af436dd8e9d0284a70d2434af9e9ca1979bb0f17c46897d680a052daef814de3",
+  "prepared/CAN05012320.csv.gz": "d560a8e9043e642220925fb8d0fee8d4cfbff853536c9dff7ac8a50613871113",
+  "prepared/CAN05023222.csv.gz": "a33b689dbc4bc58d7c5f0dfb1e50500cc50ebefe4cc3e7eeb14f00bf7e4a4092",
+  "prepared/CAN05031038.csv.gz": "ef2d375bbc111133706c6da57d75fbc0f9963941c719cf147b1055c89f4b4c13",
+  "prepared/CAN05040680.csv.gz": "33f49bcce0d1b3df70fa134105d6443f2a6359d85f53e2702f67a1ada23079b1",
+  "prepared/CAN05052880.csv.gz": "d19036e1a2a6fadec1966b805c23c19638a54af5d80ad3bb76ed2c16ff51ba8a",
+  "prepared/CAN05060600.csv.gz": "25f325983fc1deb777bd2692b446ef8e8197276690c666eaf3815d8c69000464",
+  "prepared/CAN05061001.csv.gz": "8e83e6ef4aadf87fd3aea5aca3fa55521a61510bbb41b5e2f74b68695713e10f",
+  "prepared/CAN05061376.csv.gz": "d4d65fefbe41dfefd3749b1275f4dea1d9b1aea89539254fea3e97bc8ddc1ad3"
+ },
+ "stations": {
+  "CAN03011880": {
+   "overlap_snow_years": 21,
+   "first": 1965,
+   "last": 1993,
+   "calibration_snow_years": [
+    1966,
+    1967,
+    1968,
+    1969,
+    1970
+   ],
+   "calibration_obs": 91,
+   "calibration_obs_on_depth_dates": 91,
+   "heldout_snow_years": 16,
+   "heldout_obs": 237,
+   "input_days": 10438
+  },
+  "CAN03012205": {
+   "overlap_snow_years": 15,
+   "first": 1970,
+   "last": 1984,
+   "calibration_snow_years": [
+    1971,
+    1972,
+    1973,
+    1974,
+    1975
+   ],
+   "calibration_obs": 87,
+   "calibration_obs_on_depth_dates": 87,
+   "heldout_snow_years": 10,
+   "heldout_obs": 142,
+   "input_days": 5479
+  },
+  "CAN03012210": {
+   "overlap_snow_years": 21,
+   "first": 1965,
+   "last": 1994,
+   "calibration_snow_years": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974
+   ],
+   "calibration_obs": 91,
+   "calibration_obs_on_depth_dates": 91,
+   "heldout_snow_years": 16,
+   "heldout_obs": 217,
+   "input_days": 10844
+  },
+  "CAN0301222F": {
+   "overlap_snow_years": 34,
+   "first": 1980,
+   "last": 2024,
+   "calibration_snow_years": [
+    2009,
+    2010,
+    2011,
+    2012,
+    2013
+   ],
+   "calibration_obs": 58,
+   "calibration_obs_on_depth_dates": 57,
+   "heldout_snow_years": 29,
+   "heldout_obs": 256,
+   "input_days": 15924
+  },
+  "CAN03023720": {
+   "overlap_snow_years": 19,
+   "first": 1967,
+   "last": 1995,
+   "calibration_snow_years": [
+    1967,
+    1968,
+    1969,
+    1970,
+    1971
+   ],
+   "calibration_obs": 49,
+   "calibration_obs_on_depth_dates": 49,
+   "heldout_snow_years": 14,
+   "heldout_obs": 100,
+   "input_days": 9410
+  },
+  "CAN03033890": {
+   "overlap_snow_years": 17,
+   "first": 1966,
+   "last": 1984,
+   "calibration_snow_years": [
+    1971,
+    1972,
+    1973,
+    1974,
+    1975
+   ],
+   "calibration_obs": 53,
+   "calibration_obs_on_depth_dates": 53,
+   "heldout_snow_years": 12,
+   "heldout_obs": 107,
+   "input_days": 6929
+  },
+  "CAN03050520": {
+   "overlap_snow_years": 21,
+   "first": 1966,
+   "last": 1994,
+   "calibration_snow_years": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974
+   ],
+   "calibration_obs": 106,
+   "calibration_obs_on_depth_dates": 106,
+   "heldout_snow_years": 16,
+   "heldout_obs": 263,
+   "input_days": 10432
+  },
+  "CAN03053520": {
+   "overlap_snow_years": 21,
+   "first": 1966,
+   "last": 1994,
+   "calibration_snow_years": [
+    1973,
+    1974,
+    1975,
+    1976,
+    1977
+   ],
+   "calibration_obs": 102,
+   "calibration_obs_on_depth_dates": 102,
+   "heldout_snow_years": 16,
+   "heldout_obs": 271,
+   "input_days": 10575
+  },
+  "CAN03053760": {
+   "overlap_snow_years": 28,
+   "first": 1980,
+   "last": 2007,
+   "calibration_snow_years": [
+    1980,
+    1981,
+    1982,
+    1983,
+    1984
+   ],
+   "calibration_obs": 16,
+   "calibration_obs_on_depth_dates": 16,
+   "heldout_snow_years": 23,
+   "heldout_obs": 69,
+   "input_days": 7677
+  },
+  "CAN03062244": {
+   "overlap_snow_years": 17,
+   "first": 1969,
+   "last": 1993,
+   "calibration_snow_years": [
+    1969,
+    1970,
+    1971,
+    1972,
+    1973
+   ],
+   "calibration_obs": 109,
+   "calibration_obs_on_depth_dates": 87,
+   "heldout_snow_years": 12,
+   "heldout_obs": 207,
+   "input_days": 8740
+  },
+  "CAN03062693": {
+   "overlap_snow_years": 27,
+   "first": 1962,
+   "last": 1995,
+   "calibration_snow_years": [
+    1968,
+    1969,
+    1970,
+    1971,
+    1972
+   ],
+   "calibration_obs": 106,
+   "calibration_obs_on_depth_dates": 106,
+   "heldout_snow_years": 22,
+   "heldout_obs": 334,
+   "input_days": 12292
+  },
+  "CAN03072658": {
+   "overlap_snow_years": 21,
+   "first": 1972,
+   "last": 1993,
+   "calibration_snow_years": [
+    1975,
+    1976,
+    1977,
+    1978,
+    1979
+   ],
+   "calibration_obs": 28,
+   "calibration_obs_on_depth_dates": 28,
+   "heldout_snow_years": 16,
+   "heldout_obs": 62,
+   "input_days": 6097
+  },
+  "CAN03072720": {
+   "overlap_snow_years": 19,
+   "first": 1967,
+   "last": 1985,
+   "calibration_snow_years": [
+    1971,
+    1972,
+    1973,
+    1974,
+    1975
+   ],
+   "calibration_obs": 104,
+   "calibration_obs_on_depth_dates": 93,
+   "heldout_snow_years": 14,
+   "heldout_obs": 224,
+   "input_days": 6355
+  },
+  "CAN03072920": {
+   "overlap_snow_years": 26,
+   "first": 1961,
+   "last": 1994,
+   "calibration_snow_years": [
+    1965,
+    1966,
+    1967,
+    1968,
+    1969
+   ],
+   "calibration_obs": 100,
+   "calibration_obs_on_depth_dates": 100,
+   "heldout_snow_years": 21,
+   "heldout_obs": 325,
+   "input_days": 12321
+  },
+  "CAN03075040": {
+   "overlap_snow_years": 19,
+   "first": 1964,
+   "last": 1984,
+   "calibration_snow_years": [
+    1969,
+    1970,
+    1971,
+    1972,
+    1973
+   ],
+   "calibration_obs": 91,
+   "calibration_obs_on_depth_dates": 91,
+   "heldout_snow_years": 14,
+   "heldout_obs": 234,
+   "input_days": 7637
+  },
+  "CAN03081680": {
+   "overlap_snow_years": 27,
+   "first": 1965,
+   "last": 1999,
+   "calibration_snow_years": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974
+   ],
+   "calibration_obs": 94,
+   "calibration_obs_on_depth_dates": 94,
+   "heldout_snow_years": 22,
+   "heldout_obs": 317,
+   "input_days": 12697
+  },
+  "CAN04010879": {
+   "overlap_snow_years": 27,
+   "first": 1964,
+   "last": 1993,
+   "calibration_snow_years": [
+    1965,
+    1966,
+    1967,
+    1968,
+    1969
+   ],
+   "calibration_obs": 93,
+   "calibration_obs_on_depth_dates": 93,
+   "heldout_snow_years": 22,
+   "heldout_obs": 316,
+   "input_days": 10768
+  },
+  "CAN04015320": {
+   "overlap_snow_years": 30,
+   "first": 1965,
+   "last": 1998,
+   "calibration_snow_years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998
+   ],
+   "calibration_obs": 95,
+   "calibration_obs_on_depth_dates": 86,
+   "heldout_snow_years": 25,
+   "heldout_obs": 285,
+   "input_days": 12101
+  },
+  "CAN04016560": {
+   "overlap_snow_years": 24,
+   "first": 1968,
+   "last": 1993,
+   "calibration_snow_years": [
+    1970,
+    1971,
+    1972,
+    1973,
+    1974
+   ],
+   "calibration_obs": 39,
+   "calibration_obs_on_depth_dates": 39,
+   "heldout_snow_years": 19,
+   "heldout_obs": 123,
+   "input_days": 9480
+  },
+  "CAN04019035": {
+   "overlap_snow_years": 27,
+   "first": 1964,
+   "last": 1990,
+   "calibration_snow_years": [
+    1969,
+    1970,
+    1971,
+    1972,
+    1973
+   ],
+   "calibration_obs": 101,
+   "calibration_obs_on_depth_dates": 101,
+   "heldout_snow_years": 22,
+   "heldout_obs": 326,
+   "input_days": 9727
+  },
+  "CAN04028060": {
+   "overlap_snow_years": 33,
+   "first": 1966,
+   "last": 1999,
+   "calibration_snow_years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998
+   ],
+   "calibration_obs": 48,
+   "calibration_obs_on_depth_dates": 40,
+   "heldout_snow_years": 28,
+   "heldout_obs": 199,
+   "input_days": 12209
+  },
+  "CAN04056240": {
+   "overlap_snow_years": 33,
+   "first": 1964,
+   "last": 1996,
+   "calibration_snow_years": [
+    1969,
+    1970,
+    1971,
+    1972,
+    1973
+   ],
+   "calibration_obs": 96,
+   "calibration_obs_on_depth_dates": 96,
+   "heldout_snow_years": 28,
+   "heldout_obs": 454,
+   "input_days": 12029
+  },
+  "CAN04061590": {
+   "overlap_snow_years": 15,
+   "first": 1982,
+   "last": 1998,
+   "calibration_snow_years": [
+    1994,
+    1995,
+    1996,
+    1997,
+    1998
+   ],
+   "calibration_obs": 110,
+   "calibration_obs_on_depth_dates": 65,
+   "heldout_snow_years": 10,
+   "heldout_obs": 147,
+   "input_days": 2735
+  },
+  "CAN04061861": {
+   "overlap_snow_years": 18,
+   "first": 1974,
+   "last": 1992,
+   "calibration_snow_years": [
+    1987,
+    1988,
+    1989,
+    1990,
+    1991
+   ],
+   "calibration_obs": 125,
+   "calibration_obs_on_depth_dates": 125,
+   "heldout_snow_years": 13,
+   "heldout_obs": 266,
+   "input_days": 6820
+  },
+  "CAN04075518": {
+   "overlap_snow_years": 27,
+   "first": 1973,
+   "last": 1999,
+   "calibration_snow_years": [
+    1978,
+    1979,
+    1980,
+    1981,
+    1982
+   ],
+   "calibration_obs": 102,
+   "calibration_obs_on_depth_dates": 102,
+   "heldout_snow_years": 22,
+   "heldout_obs": 387,
+   "input_days": 9616
+  },
+  "CAN04083321": {
+   "overlap_snow_years": 14,
+   "first": 1980,
+   "last": 1999,
+   "calibration_snow_years": [
+    1987,
+    1988,
+    1989,
+    1990,
+    1991
+   ],
+   "calibration_obs": 105,
+   "calibration_obs_on_depth_dates": 104,
+   "heldout_snow_years": 9,
+   "heldout_obs": 158,
+   "input_days": 4439
+  },
+  "CAN05012320": {
+   "overlap_snow_years": 26,
+   "first": 1965,
+   "last": 1991,
+   "calibration_snow_years": [
+    1975,
+    1976,
+    1977,
+    1978,
+    1979
+   ],
+   "calibration_obs": 83,
+   "calibration_obs_on_depth_dates": 83,
+   "heldout_snow_years": 21,
+   "heldout_obs": 278,
+   "input_days": 9797
+  },
+  "CAN05023222": {
+   "overlap_snow_years": 31,
+   "first": 1966,
+   "last": 1996,
+   "calibration_snow_years": [
+    1966,
+    1967,
+    1968,
+    1969,
+    1970
+   ],
+   "calibration_obs": 92,
+   "calibration_obs_on_depth_dates": 92,
+   "heldout_snow_years": 26,
+   "heldout_obs": 385,
+   "input_days": 11251
+  },
+  "CAN05031038": {
+   "overlap_snow_years": 20,
+   "first": 1971,
+   "last": 1990,
+   "calibration_snow_years": [
+    1984,
+    1985,
+    1986,
+    1987,
+    1988
+   ],
+   "calibration_obs": 82,
+   "calibration_obs_on_depth_dates": 82,
+   "heldout_snow_years": 15,
+   "heldout_obs": 190,
+   "input_days": 7182
+  },
+  "CAN05040680": {
+   "overlap_snow_years": 28,
+   "first": 1961,
+   "last": 1993,
+   "calibration_snow_years": [
+    1965,
+    1966,
+    1967,
+    1968,
+    1969
+   ],
+   "calibration_obs": 96,
+   "calibration_obs_on_depth_dates": 96,
+   "heldout_snow_years": 23,
+   "heldout_obs": 323,
+   "input_days": 11909
+  },
+  "CAN05052880": {
+   "overlap_snow_years": 50,
+   "first": 1961,
+   "last": 2017,
+   "calibration_snow_years": [
+    1964,
+    1965,
+    1966,
+    1967,
+    1968
+   ],
+   "calibration_obs": 59,
+   "calibration_obs_on_depth_dates": 59,
+   "heldout_snow_years": 45,
+   "heldout_obs": 441,
+   "input_days": 19982
+  },
+  "CAN05060600": {
+   "overlap_snow_years": 41,
+   "first": 1964,
+   "last": 2007,
+   "calibration_snow_years": [
+    1967,
+    1968,
+    1969,
+    1970,
+    1971
+   ],
+   "calibration_obs": 61,
+   "calibration_obs_on_depth_dates": 61,
+   "heldout_snow_years": 36,
+   "heldout_obs": 353,
+   "input_days": 14069
+  },
+  "CAN05061001": {
+   "overlap_snow_years": 38,
+   "first": 1971,
+   "last": 2010,
+   "calibration_snow_years": [
+    1978,
+    1979,
+    1980,
+    1981,
+    1982
+   ],
+   "calibration_obs": 114,
+   "calibration_obs_on_depth_dates": 114,
+   "heldout_snow_years": 33,
+   "heldout_obs": 564,
+   "input_days": 14323
+  },
+  "CAN05061376": {
+   "overlap_snow_years": 28,
+   "first": 1971,
+   "last": 1998,
+   "calibration_snow_years": [
+    1976,
+    1977,
+    1978,
+    1979,
+    1980
+   ],
+   "calibration_obs": 110,
+   "calibration_obs_on_depth_dates": 110,
+   "heldout_snow_years": 23,
+   "heldout_obs": 418,
+   "input_days": 10108
+  }
+ },
+ "excluded": {
+  "CAN03064964": {
+   "station_name": "PADDLE RIVER",
+   "calibration_snow_years": [
+    1981,
+    1982,
+    1983,
+    1984,
+    1985
+   ],
+   "calibration_obs": 20,
+   "calibration_obs_on_depth_dates": 1,
+   "snow_years_with_calibration_on_depth_dates": [
+    1985
+   ],
+   "reason": "calibration SWE in fewer than two snow years of the prepared input"
+  }
+ },
+ "totals": {
+  "stations": 34,
+  "calibration_obs": 2896,
+  "heldout_obs": 8978,
+  "heldout_snow_years": 693
+ }
+}

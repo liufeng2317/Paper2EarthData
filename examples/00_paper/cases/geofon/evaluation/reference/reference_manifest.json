@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "bytes": 1703,
+      "path": "contract.json",
+      "sha256": "f9e3143feb2d60968303bcfd4377303f3302a3ad35bf4e6a2f6528b10f5b7599"
+    },
+    {
+      "bytes": 2395,
+      "path": "event_metadata.json",
+      "sha256": "da696cfd85f82449d1bd894fdb20e18848a4e9f9b2e0754d16b4ab81da56bf43"
+    },
+    {
+      "bytes": 299,
+      "path": "expert.json",
+      "sha256": "d777504828966064df9b5dc2de513d4b7c493cdb21de70e5051e8de92a2f17a1"
+    },
+    {
+      "bytes": 1027,
+      "path": "independent.json",
+      "sha256": "18d565fbf0bfd08e2fd250bd581974915b9dcfaa4e0154f48e884ddfec026311"
+    }
+  ],
+  "schema_version": "1.0"
+}

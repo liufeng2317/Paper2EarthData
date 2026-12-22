@@ -1,0 +1,107 @@
+{
+ "case": "gcnet",
+ "set": "held_out",
+ "seed": 2,
+ "base": "r_gcnet",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "27eda1363c9eb3e33435c0ca13fc05c9bdbbd64e878e6e9748e0a7a1ae2c3a59"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "a80e386fd9752f0853a07988fecc185793bb5dd342088fe243a8531a69bb4bb2"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "cc000785bba1baa09c34919026cebd28f1f49fbbe20f0a225aa0e841d9059b89"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "a3bd364d7580618532646783d7533d4aa674982919ae217da29af76a24c92bff"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "6a1e3e1b50b22e9871ac84e69ae571d7cbb3de8c8a5587597ce67faf7c054c39"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "3ea9e9fb34a434afe84e4cdd2a3ae897d78560c79802dee99cbd235a8c2837e5"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "110f31517c7543d2d929eda944dfbcc2d0a8079826ee07b45c83e418e4502ab1"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "406a36934b4506350691c63da2038408271d2710ade820b5bdb868ac01368a22"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "a0939039023e4270ee1bafd451f664e6b3ce48541dcdf7aadb782a1f073bc733"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "87f629c39393a2ad748c41f4c2ccf7bd97546e44dca2186f89c05bfb1c291aaa"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "46319a75cb7b4aacf05767f0b162c36bfe08abb8c31a0c24690e244b4da8aff6"
+   }
+  }
+ ]
+}

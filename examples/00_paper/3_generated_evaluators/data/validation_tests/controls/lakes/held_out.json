@@ -1,0 +1,85 @@
+{
+ "case": "lakes",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_lakes_1",
+ "controls": [
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "c1333fc7c7b7f40b2d63ed9f13e61a19cd3bdab0defd43864fddf96ed8c83081",
+    "greenland_lake_area_change.csv": "1e26f7e77a6122de27979199f6ab7c4260fa408b209f80ed1ca48b28e551a457",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "31c6cbc3a15681554006aace35e08f421a1920530d4f7f25ba2a88fb2d4367a1",
+    "greenland_lake_area_change.csv": "8a3d6e7b25e8aa0237ee0989e4ad17276012f057ff8d1c18c8279164ca737826",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "cd41d6884226dfc263dcbd3ac22e5cbb7dea05c21e5788e2552b2699cc37336d",
+    "greenland_lake_area_change.csv": "108a2c1d6317123d40f13890399fe9a09df06c3af42c1f3531436f3ebb246386",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "840c3129853249f1f3788cb4f7faeee2d6c6c35691cb7a8ed464cd97d0928d6b",
+    "greenland_lake_area_change.csv": "0217ee7e499d26ddb1943705ac869782f8b74063f61b567216eae25d2ddf2e26",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "2c4d2ba78bb4ed85b8e18429e954c480c9260ab25dd1e34f07e4a6782970709b",
+    "greenland_lake_area_change.csv": "6fbb16c7485fbe75d74d5b2488c4c35f1f8ec37ba6ebdb6dd519635ff845a9ec",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "f6ceebc9fbb1902357b3195073118ff5f82c774a7b7b604ad82549baa5ceb770",
+    "greenland_lake_area_change.csv": "b9955076cfd2677d758442daf29fc5adfd071454e4d42c8cfd3667edc6281b7a",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "greenland_lake_annual_inventory.gpkg": "3e6500219ac7118faac6476b96693e0f393b05cfa59142ce13104eecb601b465",
+    "greenland_lake_area_change.csv": "2fe47c314d062e860e3b34ab9728b059e56a25a1f6dd9421483ffd2953644b86",
+    "greenland_lake_surface_temperature.csv": "b6c7bf10ba486fa57d604f69d68509c4951d03e2047088106f8d2c961e7c4525"
+   }
+  }
+ ]
+}

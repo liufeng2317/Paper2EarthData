@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022wpnl|2022-11-18T13:37:09.2|-4.772|100.899|10.0|||GFZ|gfz2022wpnl|Mw|6.83||Southwest of Sumatra, Indonesia|

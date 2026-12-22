@@ -1,0 +1,15 @@
+{
+  "schema_version": "params/v1",
+  "parameters": {
+    "input_file": {"value": "kuhtai_daily_input.csv.gz", "type": "string", "description": "Relative path, within the runner input directory, of the gzip CSV to process.", "stage": "construct", "source": "literal"},
+    "site_label": {"value": "Kühtai", "type": "string", "description": "Station or site label used in human-readable figure and construction metadata. The selected input file supplies the station records.", "stage": "construct", "source": "literal"},
+    "date_windows": {"value": [{"start_date": "1992-09-01", "end_date": "2000-08-31"}, {"start_date": "2002-09-01", "end_date": "2014-08-31"}], "type": "array", "description": "Inclusive output date windows. Each item has ISO start_date and end_date; records keep source order and state resets between windows. Use an empty array for every date in the selected file.", "stage": "construct", "source": "literal"},
+    "fresh_density_candidates_kg_m3": {"value": [60, 80, 100, 120, 140, 160, 180], "type": "array", "description": "Predeclared fresh-snow density candidate grid (kg m^-3).", "stage": "construct", "source": "agent"},
+    "maximum_density_candidates_kg_m3": {"value": [300, 350, 400, 450, 500, 550, 600], "type": "array", "description": "Predeclared maximum bulk-density candidate grid (kg m^-3).", "stage": "construct", "source": "agent"},
+    "date_gap_days": {"value": 1, "type": "integer", "minimum": 1, "maximum": 1, "description": "Expected interval for continuous daily state.", "stage": "construct", "source": "literal"},
+    "zero_depth_tolerance_m": {"value": 0.0, "type": "number", "minimum": 0, "maximum": 0, "description": "Exact supplied zero-depth threshold (m).", "stage": "construct", "source": "literal"},
+    "new_snow_threshold_m": {"value": 0.024, "type": "number", "minimum": 0, "maximum": 0.1, "description": "New-snow threshold tau (m): new snow is added only when the daily depth gain exceeds it; a smaller gain adds no mass.", "stage": "construct", "source": "article Table 2, tau = 2.4 cm; new-snow module activated if dHS > tau (l.116)"},
+    "output_decimals": {"value": 3, "type": "integer", "minimum": 3, "maximum": 6, "description": "Decimal places for output SWE in mm.", "stage": "construct", "source": "agent"},
+    "figure_dpi": {"value": 150, "type": "integer", "minimum": 72, "maximum": 600, "description": "Representative PNG resolution.", "stage": "construct", "source": "agent"}
+  }
+}

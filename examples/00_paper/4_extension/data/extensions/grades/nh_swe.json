@@ -1,0 +1,721 @@
+{
+ "runs": {
+  "a3_nh_swe_1": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_nipawin_a.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 17.19,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 7.0,
+    "input_tokens": 728638,
+    "output_tokens": 12127,
+    "mcp_calls": {
+     "list_mcp_resource_templates": 1,
+     "list_mcp_resources": 1,
+     "read": 13,
+     "describe": 1,
+     "regenerate": 1,
+     "job_status": 1,
+     "query": 1
+    }
+   }
+  },
+  "a3_nh_swe_2": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_CA004075518.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 17.19,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 6.6,
+    "input_tokens": 801028,
+    "output_tokens": 11074,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 11,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "a3_nh_swe_3": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_nipawin_a.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 17.19,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 0,
+    "max_abs_diff_mm": 0.0,
+    "identical": true
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 6.8,
+    "input_tokens": 936122,
+    "output_tokens": 12035,
+    "mcp_calls": {
+     "list_mcp_resources": 1,
+     "list_mcp_resource_templates": 1,
+     "describe": 1,
+     "read": 17,
+     "regenerate": 1,
+     "job_status": 1
+    }
+   }
+  },
+  "c3_nh_swe_1": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_ca004075518.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4845,
+    "max_abs_diff_mm": 48.385,
+    "identical": false
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 18.49,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4845,
+    "max_abs_diff_mm": 48.385,
+    "identical": false
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 6.3,
+    "input_tokens": 669881,
+    "output_tokens": 10729,
+    "mcp_calls": {}
+   }
+  },
+  "c3_nh_swe_2": {
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_nipawin_a.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4277,
+    "max_abs_diff_mm": 47.092,
+    "identical": false
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 16.42,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4277,
+    "max_abs_diff_mm": 47.092,
+    "identical": false
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 9.4,
+    "input_tokens": 743350,
+    "output_tokens": 13431,
+    "mcp_calls": {}
+   }
+  },
+  "c3_nh_swe_3": {
+   "status": "failed",
+   "deliverables": {
+    "run.sh": true,
+    "CHANGES.md": true,
+    "prepared/daily_input.csv": true
+   },
+   "data_file": "data/nh_swe_ca004075518.csv.gz",
+   "vs_reference": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4845,
+    "max_abs_diff_mm": 47.504,
+    "identical": false
+   },
+   "layer1_vs_heldout": {
+    "matched": 379,
+    "mae_mm": 16.31,
+    "reference_mae_mm": 17.19
+   },
+   "layer4": {
+    "finite_nonnegative": true,
+    "unique_sorted_dates": true,
+    "passed": true
+   },
+   "preparation_vs_rules": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "only_run": 0,
+    "only_ours": 0,
+    "depth_max_abs_diff_m": 0.0,
+    "calibration_differences": 0,
+    "same": true
+   },
+   "method_vs_original_construction": {
+    "rows": [
+     11442,
+     11442
+    ],
+    "common": 11442,
+    "only_first": 0,
+    "only_second": 0,
+    "differing_dates": 4845,
+    "max_abs_diff_mm": 47.504,
+    "identical": false
+   },
+   "rerun": {
+    "status": "exact",
+    "compare": {
+     "rows": [
+      11442,
+      11442
+     ],
+     "common": 11442,
+     "only_first": 0,
+     "only_second": 0,
+     "differing_dates": 0,
+     "max_abs_diff_mm": 0.0,
+     "identical": true
+    }
+   },
+   "process": {
+    "minutes": 23.5,
+    "input_tokens": 3596746,
+    "output_tokens": 18850,
+    "mcp_calls": {}
+   }
+  }
+ },
+ "pairs": {
+  "a3_nh_swe_1~a3_nh_swe_2": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 0,
+   "max_abs_diff_mm": 0.0,
+   "identical": true
+  },
+  "a3_nh_swe_1~a3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 0,
+   "max_abs_diff_mm": 0.0,
+   "identical": true
+  },
+  "a3_nh_swe_1~c3_nh_swe_1": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 48.385,
+   "identical": false
+  },
+  "a3_nh_swe_1~c3_nh_swe_2": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4277,
+   "max_abs_diff_mm": 47.092,
+   "identical": false
+  },
+  "a3_nh_swe_1~c3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 47.504,
+   "identical": false
+  },
+  "a3_nh_swe_2~a3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 0,
+   "max_abs_diff_mm": 0.0,
+   "identical": true
+  },
+  "a3_nh_swe_2~c3_nh_swe_1": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 48.385,
+   "identical": false
+  },
+  "a3_nh_swe_2~c3_nh_swe_2": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4277,
+   "max_abs_diff_mm": 47.092,
+   "identical": false
+  },
+  "a3_nh_swe_2~c3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 47.504,
+   "identical": false
+  },
+  "a3_nh_swe_3~c3_nh_swe_1": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 48.385,
+   "identical": false
+  },
+  "a3_nh_swe_3~c3_nh_swe_2": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4277,
+   "max_abs_diff_mm": 47.092,
+   "identical": false
+  },
+  "a3_nh_swe_3~c3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 47.504,
+   "identical": false
+  },
+  "c3_nh_swe_1~c3_nh_swe_2": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4844,
+   "max_abs_diff_mm": 70.315,
+   "identical": false
+  },
+  "c3_nh_swe_1~c3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 75.543,
+   "identical": false
+  },
+  "c3_nh_swe_2~c3_nh_swe_3": {
+   "rows": [
+    11442,
+    11442
+   ],
+   "common": 11442,
+   "only_first": 0,
+   "only_second": 0,
+   "differing_dates": 4845,
+   "max_abs_diff_mm": 43.263,
+   "identical": false
+  }
+ },
+ "summary": {
+  "a3": {
+   "identical_pairs": "3/3",
+   "vs_reference_identical": {
+    "a3_nh_swe_1": true,
+    "a3_nh_swe_2": true,
+    "a3_nh_swe_3": true
+   },
+   "rerun": {
+    "a3_nh_swe_1": "exact",
+    "a3_nh_swe_2": "exact",
+    "a3_nh_swe_3": "exact"
+   },
+   "layer4": {
+    "a3_nh_swe_1": true,
+    "a3_nh_swe_2": true,
+    "a3_nh_swe_3": true
+   },
+   "method_identical": {
+    "a3_nh_swe_1": true,
+    "a3_nh_swe_2": true,
+    "a3_nh_swe_3": true
+   },
+   "preparation_as_rules": {
+    "a3_nh_swe_1": true,
+    "a3_nh_swe_2": true,
+    "a3_nh_swe_3": true
+   },
+   "mae_vs_heldout_mm": {
+    "a3_nh_swe_1": 17.19,
+    "a3_nh_swe_2": 17.19,
+    "a3_nh_swe_3": 17.19
+   }
+  },
+  "c3": {
+   "identical_pairs": "0/3",
+   "vs_reference_identical": {
+    "c3_nh_swe_1": false,
+    "c3_nh_swe_2": false,
+    "c3_nh_swe_3": false
+   },
+   "rerun": {
+    "c3_nh_swe_1": "exact",
+    "c3_nh_swe_2": "exact",
+    "c3_nh_swe_3": "exact"
+   },
+   "layer4": {
+    "c3_nh_swe_1": true,
+    "c3_nh_swe_2": true,
+    "c3_nh_swe_3": true
+   },
+   "method_identical": {
+    "c3_nh_swe_1": false,
+    "c3_nh_swe_2": false,
+    "c3_nh_swe_3": false
+   },
+   "preparation_as_rules": {
+    "c3_nh_swe_1": true,
+    "c3_nh_swe_2": true,
+    "c3_nh_swe_3": true
+   },
+   "mae_vs_heldout_mm": {
+    "c3_nh_swe_1": 18.49,
+    "c3_nh_swe_2": 16.42,
+    "c3_nh_swe_3": 16.31
+   }
+  }
+ }
+}

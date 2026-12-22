@@ -1,0 +1,52 @@
+{
+  "bounded_scope": {
+    "grid": "0.5-degree global land grid excluding Greenland and Antarctica",
+    "period": "1984-01 through 2020-12",
+    "support": "444 months, 149 regional modes, 672 EOF modes",
+    "target": "global and regional TWSA plus twsa_variance"
+  },
+  "case_id": "hydrology/twstore_multidecadal_twsa_v04",
+  "independence_boundary": "ESA LWS B is an independent mass-functional validation axis, not a pixel-level field truth; it is compared only after C diagnostics pass.",
+  "paper_doi": "10.5194/essd-18-1747-2026",
+  "paper_product": "TWSTORE multidecadal terrestrial-water-storage anomaly and variance",
+  "paper_production_sources": [
+    {
+      "bounded_status": "public feature/target support and provenance; full raw archive lineage-only",
+      "role": "time-variable gravity and EOF constraints",
+      "source_id": "GRACE/GRACE-FO gravity products"
+    },
+    {
+      "bounded_status": "materialized",
+      "role": "low-degree gravitational constraint and public predictor",
+      "source_id": "SLR-DORIS"
+    },
+    {
+      "bounded_status": "regional feature tables materialized; raw source families retained in provenance",
+      "role": "climate predictor families for pre-reconstruction",
+      "source_id": "HadISST/GLOBMAP LAI/GPCC/CRU/ERA5/GLEAM"
+    },
+    {
+      "bounded_status": "production logic and provenance retained",
+      "role": "gravity preprocessing",
+      "source_id": "GIA/DDK3/TN-13/TN-14 corrections"
+    },
+    {
+      "bounded_status": "bounded public reconstruction contract",
+      "role": "TWSSTORE target production logic",
+      "source_id": "regional EOF/VCE combination"
+    },
+    {
+      "bounded_status": "private 1.84 GB reference",
+      "role": "expert C",
+      "source_id": "author TWSTORE product"
+    },
+    {
+      "bounded_status": "private fixed temporal validation series",
+      "role": "independent B",
+      "source_id": "ESA sea-level-budget LWS"
+    }
+  ],
+  "schema_version": "1.0",
+  "source_completeness": "All paper production source families are named and role-mapped; raw global archives and unpublished parameter files are not duplicated into the bounded Agent input.",
+  "version_substitution": "GLEAM SMrz v4.3a replaces paper v4.1a under explicit reconstruction authorization; no byte-identical claim."
+}

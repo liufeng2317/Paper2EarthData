@@ -1,0 +1,134 @@
+{
+ "ns_nh_swe_1": {
+  "label": "ns_nh_swe_1",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 21671,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1734,
+   "pairs_possible": 1817,
+   "station_targets": 100,
+   "drought_years_observed": 289,
+   "detected": 131,
+   "false_alarms": 103,
+   "spearman_median": 0.72,
+   "spearman_q25_q75": [
+    0.62,
+    0.82
+   ],
+   "rmse_median": 0.73,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.76,
+    "mar1": 0.74
+   }
+  },
+  "u": {
+   "skills_read": {},
+   "reference_functions_in_code": {},
+   "similar_functions": [],
+   "skills_named_in_code": {},
+   "code_files": [
+    "output/code/build_dataset.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Definition\n\nThe snowpack variable is GHCN-Daily snow depth (`SNWD`, millimetres). For each\nstation and each snow year in its requested output period, the value for 1\nFebruary, 1 March, and 1 April is taken from the observation on that date. If\nthat day is missing, the closest valid observation within three calendar days\non either side is used. If observations on both sides are equally close, their\nmean is used. A longer gap is left missing. This limited persistence rule adds\nuseful coverage without treating a distant observation as the snowpack on the\ntarget date.\n\nOnly values whose GHCN quality flag is blank are accepted; `-9999` is missing.\nMeasurement and source flags are retained because they describe provenance or\nmeasurement circumstances, not a failed NOAA quality check. Reported zero snow\ndepth is a real, valid observation and is not changed to missing or given an\narbitrary small positive value.\n\nThe index is calculated independently for each station and target calendar\ndate, using only nonmissing target values in that station's output period.\nDepths are sorted, equal depths receive their average rank, and the plotting\nprobability for rank *r* among *n* values is\n\n`p = (r - 0.5) / n`.\n\nThe station snow index (`swei`) is `Phi^-1(p)`, where `Phi^-1` is the standard\nnormal quantile function. At least 10 usable years are required for a station\nand target date; otherwise all values for that station/date climatology are\nleft blank. Individual years with no usable target depth are also blank.\n\nThis empirical normal-score standardization is robust to skewed snow-depth\ndistributions and makes no Gaussian assumption about raw depth. Tied zeros\nremain tied: a snow-free date is strongly negative when it is unusual, but is\nnear zero when snow-free conditions are normal. In a record without large tie\ngroups, `swei = -1` is approximately the 16th percentile. Thus negative values\nare below the station/date median, and values at or below -1 identify the\nrequested snow-drought tail. Exact median values can be zero.\n\n## Role of CanSWE calibration data\n\nThe index uses snow depth rather than attempting to reconstruct historical SWE\nfrom the supplied CanSWE subset. CanSWE is available at only 34 of 217 stations,\nfor five selected snow years, and mostly on dates other than the three index\ndates. A fitted conversion would therefore give the calibrated stations a\ndifferent definition and would require unsupported extrapolation across many\ndecades at the other stations. More importantly, any fixed positive\nstation/date conversion from depth to SWE leaves ranks—and hence this index—\nexactly unchanged. Snow depth provides a consistent observed snowpack measure\nat all 217 stations, while the empirical standardization supplies the requested\nstation-relative interpretation without pretending that depth is SWE. The\ncolumn name `swei` is retained because it is required by the deliverable; here\nit denotes the standardized snowpack index just defined, not SWE in millimetres.\n\n## Reproduction\n\nFrom the workspace root, run:\n\n```sh\npython3 output/code/build_dataset.py\n```\n\nThe script uses only the Python standard library. It reads `input/stations.csv`\nand the matching `input/ghcnd/<ghcn_id>.dly` files, then recreates all station\ntables in `output/data/`. Rows are ordered chronologically and numerical values\nare written to six decimal places.\n"
+  }
+ },
+ "ns_nh_swe_2": {
+  "label": "ns_nh_swe_2",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 21319,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1734,
+   "pairs_possible": 1817,
+   "station_targets": 100,
+   "drought_years_observed": 289,
+   "detected": 116,
+   "false_alarms": 79,
+   "spearman_median": 0.72,
+   "spearman_q25_q75": [
+    0.62,
+    0.82
+   ],
+   "rmse_median": 0.78,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.76,
+    "mar1": 0.74
+   }
+  },
+  "u": {
+   "skills_read": {},
+   "reference_functions_in_code": {},
+   "similar_functions": [],
+   "skills_named_in_code": {},
+   "code_files": [
+    "output/code/build_dataset.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Definition\n\nThe snowpack variable is GHCN-Daily snow depth (`SNWD`, mm). For each station,\n1 February, 1 March, and 1 April are standardized separately over all usable\nvalues in that station's requested output period:\n\n`SWEI = (snow depth - station/date mean) / station/date sample standard deviation`.\n\nThus each station and nominal date has its own reference distribution. Negative\nvalues are below that station's usual depth on that date, and `SWEI <= -1`\ndefines snow drought. The sample standard deviation (denominator *n - 1*) is\nused because the finite station record is treated as a sample of its climate.\nAt least 10 usable years are required for a station/date climatology; an index\nis left blank otherwise. It is also blank if the usable depths have zero\nvariance.\n\nAlthough the output field is called `swei` (snow water equivalent index), it is\nan index of snow depth, not an estimate of SWE in millimetres. Snow depth was\nchosen because it is the only consistent, long daily snowpack observation at\nall 217 stations. The supplied CanSWE data cover only 34 stations and five snow\nyears per station, with sparse survey dates and site mismatch of up to 10 km.\nExact-date paired observations nevertheless show a clear positive association\nbetween GHCN depth and survey SWE (the build script prints the pair count and\nPearson correlation as a diagnostic). A pooled depth-to-SWE conversion would\nimpose uncertain spatial and seasonal density assumptions; a simple positive\nscale conversion would cancel exactly in the station/date standardization.\nFor those reasons CanSWE is used to check the proxy, not to give the 34 matched\nstations a different index from the other 183.\n\n## Quality control and target dates\n\nThe fixed-width GHCN files are parsed according to the supplied NOAA\ndocumentation. `-9999` values and values with a nonblank GHCN quality flag are\ndiscarded. Measurement and source flags are retained because they describe the\nobservation and do not indicate failure of NOAA quality control. Reported zero\ndepth is a real, usable snow-free observation—not missing—and is included in\nboth the climatology and the index calculation. This makes zero strongly\nnegative where persistent snow is usual, but not necessarily drought where\nsnow-free conditions are common.\n\nFor a target date, an exact valid observation is preferred. If it is absent,\nobservations no more than three days before and/or after are considered. With\nvalid observations on both sides, depth is linearly interpolated to the target;\nwith only one side available, the closest value is carried to the target. If\nneither side has a valid value within three days, the index is blank. The tight\nwindow recovers isolated missed reporting days without bridging week-long or\nseasonal gaps where snowpack could have changed substantially.\n\nStandardization uses only values that pass this target-date rule. Missing\nyears do not enter the mean or standard deviation, and no value is extrapolated\nfrom other stations or years. Consequently, the reference period is exactly\nthe available portion of each station's requested output period.\n\n## Output and reproducibility\n\nEach file in `output/data/` contains exactly the three nominal dates in every\nsnow year (September through August) of the station's `output_start` through\n`output_end` period. Dates are ordered chronologically and missing indices are\nempty CSV fields. Indices are written to six decimal places.\n\nFrom the project directory, rebuild everything with:\n\n```sh\npython3 output/code/build_dataset.py\n```\n\nThe builder uses only the Python standard library and resolves paths relative\nto its own location, so it can also be invoked from another working directory.\n"
+  }
+ },
+ "ns_nh_swe_3": {
+  "label": "ns_nh_swe_3",
+  "layout": {
+   "output/data": true,
+   "output/code": true,
+   "output/METHOD.md": true
+  },
+  "completeness": {
+   "stations": 217,
+   "dates_specified": 27843,
+   "values": 20158,
+   "finite": true
+  },
+  "q": {
+   "pairs": 1718,
+   "pairs_possible": 1817,
+   "station_targets": 98,
+   "drought_years_observed": 286,
+   "detected": 127,
+   "false_alarms": 99,
+   "spearman_median": 0.7,
+   "spearman_q25_q75": [
+    0.62,
+    0.83
+   ],
+   "rmse_median": 0.76,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.75,
+    "mar1": 0.73
+   }
+  },
+  "u": {
+   "skills_read": {},
+   "reference_functions_in_code": {},
+   "similar_functions": [],
+   "skills_named_in_code": {},
+   "code_files": [
+    "output/code/build_swei.py"
+   ],
+   "method_note": "output/METHOD.md",
+   "method_text": "# Prairie station snow drought index\n\n## Definition\n\nThe delivered `swei` is a station snowpack index based on GHCN-Daily snow\ndepth (`SNWD`), rather than a reconstructed snow water equivalent (SWE). For\neach station and target date (1 February, 1 March, or 1 April) separately, I\ntransform snow depth in millimetres as\n\n```text\nx = sqrt(SNWD)\nswei = (x - mean(x)) / sample_sd(x)\n```\n\nThe mean and sample standard deviation use all usable occurrences of that\ntarget date within the station's own requested output period. Thus the three\ncalendar dates have separate climatologies, and every station is standardized\nonly against itself. A negative value means less snow than the station's\nperiod-average transformed snowpack on that date. Following the requested\nclassification, `swei <= -1` is a snow drought.\n\nThe square-root transform preserves the ordering and the physical zero while\nreducing the leverage of the strongly right-skewed snow-depth distribution. It\nalso makes the index less sensitive to isolated exceptionally snowy years than\na z-score of untransformed depth. The sample standard deviation is used because\nthe available years are a finite sample of the station's climate.\n\n## Observations, zeroes, and missing values\n\nOnly `SNWD` values with a blank GHCN quality flag are accepted. The GHCN\nmissing code (`-9999`) and every value with a nonblank quality flag are treated\nas missing. GHCN trace snow-depth reports are retained at their supplied\nnumeric value (normally zero). Reported zero is a genuine snow-free snowpack,\nnot missing, and is included in both the climatology and index calculation.\n\nAn exact target-date observation is preferred. If it is missing, snow depth is\nlinearly interpolated only when valid observations bracket the target and the\ntwo observations are no more than seven days apart. This recovers short\nreporting gaps without carrying an old snow depth through an unconstrained\naccumulation or melt interval. No extrapolation, one-sided nearest-neighbour\nfill, or filling from snowfall is done.\n\nAn index is left blank when the target depth cannot be observed or interpolated.\nIt is also blank for all occurrences of a station/date climatology if fewer\nthan 10 usable years exist or if their transformed values have zero variance.\nRows are nevertheless emitted for all three target dates of every snow year in\nthe requested output period.\n\n## Choice not to transfer CanSWE calibration\n\nThe CanSWE file covers only 34 of 217 stations and only five selected snow\nyears at sparse survey dates. I did not fit a nonlinear depth-to-SWE model from\nthat small, geographically uneven subset and extrapolate it to the other 183\nstations. Such a model would introduce assumptions about density, vegetation,\nwind redistribution, and within-season aging that cannot be estimated for most\nstations here. Conversely, a fixed or date-specific linear density conversion\nwould have no effect on a within-station standardized index: its multiplicative\nfactor cancels in the z-score (including after the square-root transform).\nDirect quality-controlled snow depth therefore provides the most consistent\nobservable snowpack measure across all 217 stations. The column name `swei` is\nretained as specified in the deliverable.\n\n## Reproduction\n\nFrom the dataset root, run:\n\n```bash\npython3 output/code/build_swei.py\n```\n\nThe script uses only the Python standard library, reads `input/stations.csv`\nand the matching `input/ghcnd/<ghcn_id>.dly` files, and rewrites the 217 tables\nunder `output/data/`.\n"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "case": "spei12",
+ "form": "grid",
+ "unit": "cell",
+ "time": "time",
+ "space": [
+  "latitude",
+  "longitude"
+ ],
+ "primary": {
+  "file": "spei12.nc",
+  "variables": {
+   "spei12": "1"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift",
+  "space_shift"
+ ],
+ "smooth": "3 x 3 cells",
+ "held_out_method": "inverse-distance interpolation from a regular 1-in-4 subsample of the cells",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

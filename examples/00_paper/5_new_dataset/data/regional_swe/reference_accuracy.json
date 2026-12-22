@@ -1,0 +1,444 @@
+{
+ "summary": {
+  "reference": {
+   "stations": 34,
+   "obs": 8671,
+   "mae_median": 13.9,
+   "mae_range": [
+    3.18,
+    50.58
+   ],
+   "bias_median": -2.9,
+   "bias_range": [
+    -32.08,
+    13.07
+   ]
+  },
+  "fixed_density": {
+   "stations": 34,
+   "obs": 8671,
+   "mae_median": 16.6,
+   "mae_range": [
+    5.71,
+    63.1
+   ],
+   "bias_median": 4.2,
+   "bias_range": [
+    -27.76,
+    38.48
+   ]
+  },
+  "reference_better_than_fixed_density": 28,
+  "nipawin_round3_mae": 17.2
+ },
+ "stations": {
+  "CAN03011880": {
+   "reference": {
+    "n": 237,
+    "mae": 12.4,
+    "bias": 1.41
+   },
+   "fixed_density": {
+    "n": 237,
+    "mae": 14.66,
+    "bias": 2.12
+   }
+  },
+  "CAN03012205": {
+   "reference": {
+    "n": 142,
+    "mae": 9.68,
+    "bias": 4.93
+   },
+   "fixed_density": {
+    "n": 142,
+    "mae": 13.93,
+    "bias": 3.21
+   }
+  },
+  "CAN03012210": {
+   "reference": {
+    "n": 216,
+    "mae": 12.56,
+    "bias": 0.8
+   },
+   "fixed_density": {
+    "n": 216,
+    "mae": 15.05,
+    "bias": 3.75
+   }
+  },
+  "CAN0301222F": {
+   "reference": {
+    "n": 244,
+    "mae": 10.49,
+    "bias": -3.13
+   },
+   "fixed_density": {
+    "n": 244,
+    "mae": 12.82,
+    "bias": 5.77
+   }
+  },
+  "CAN03023720": {
+   "reference": {
+    "n": 82,
+    "mae": 7.74,
+    "bias": -3.99
+   },
+   "fixed_density": {
+    "n": 82,
+    "mae": 16.07,
+    "bias": 15.02
+   }
+  },
+  "CAN03033890": {
+   "reference": {
+    "n": 107,
+    "mae": 3.18,
+    "bias": 0.15
+   },
+   "fixed_density": {
+    "n": 107,
+    "mae": 5.71,
+    "bias": 4.06
+   }
+  },
+  "CAN03050520": {
+   "reference": {
+    "n": 263,
+    "mae": 18.69,
+    "bias": 13.07
+   },
+   "fixed_density": {
+    "n": 263,
+    "mae": 26.57,
+    "bias": 21.87
+   }
+  },
+  "CAN03053520": {
+   "reference": {
+    "n": 271,
+    "mae": 14.44,
+    "bias": -7.94
+   },
+   "fixed_density": {
+    "n": 271,
+    "mae": 17.11,
+    "bias": 2.47
+   }
+  },
+  "CAN03053760": {
+   "reference": {
+    "n": 49,
+    "mae": 36.47,
+    "bias": -10.01
+   },
+   "fixed_density": {
+    "n": 49,
+    "mae": 37.27,
+    "bias": -27.76
+   }
+  },
+  "CAN03062244": {
+   "reference": {
+    "n": 207,
+    "mae": 19.84,
+    "bias": -18.42
+   },
+   "fixed_density": {
+    "n": 207,
+    "mae": 22.19,
+    "bias": -2.21
+   }
+  },
+  "CAN03062693": {
+   "reference": {
+    "n": 334,
+    "mae": 12.99,
+    "bias": -8.73
+   },
+   "fixed_density": {
+    "n": 334,
+    "mae": 18.79,
+    "bias": 10.09
+   }
+  },
+  "CAN03072658": {
+   "reference": {
+    "n": 29,
+    "mae": 32.68,
+    "bias": -32.08
+   },
+   "fixed_density": {
+    "n": 29,
+    "mae": 63.1,
+    "bias": 38.48
+   }
+  },
+  "CAN03072720": {
+   "reference": {
+    "n": 205,
+    "mae": 13.7,
+    "bias": -7.98
+   },
+   "fixed_density": {
+    "n": 205,
+    "mae": 14.06,
+    "bias": 2.37
+   }
+  },
+  "CAN03072920": {
+   "reference": {
+    "n": 325,
+    "mae": 16.27,
+    "bias": 2.91
+   },
+   "fixed_density": {
+    "n": 325,
+    "mae": 21.46,
+    "bias": 7.0
+   }
+  },
+  "CAN03075040": {
+   "reference": {
+    "n": 234,
+    "mae": 15.35,
+    "bias": 3.46
+   },
+   "fixed_density": {
+    "n": 234,
+    "mae": 30.28,
+    "bias": 26.25
+   }
+  },
+  "CAN03081680": {
+   "reference": {
+    "n": 317,
+    "mae": 15.38,
+    "bias": 4.29
+   },
+   "fixed_density": {
+    "n": 317,
+    "mae": 17.19,
+    "bias": 4.82
+   }
+  },
+  "CAN04010879": {
+   "reference": {
+    "n": 309,
+    "mae": 11.54,
+    "bias": -1.17
+   },
+   "fixed_density": {
+    "n": 309,
+    "mae": 12.8,
+    "bias": 3.21
+   }
+  },
+  "CAN04015320": {
+   "reference": {
+    "n": 285,
+    "mae": 9.92,
+    "bias": -6.34
+   },
+   "fixed_density": {
+    "n": 285,
+    "mae": 13.26,
+    "bias": 5.44
+   }
+  },
+  "CAN04016560": {
+   "reference": {
+    "n": 123,
+    "mae": 9.66,
+    "bias": 3.49
+   },
+   "fixed_density": {
+    "n": 123,
+    "mae": 12.61,
+    "bias": 2.7
+   }
+  },
+  "CAN04019035": {
+   "reference": {
+    "n": 326,
+    "mae": 11.71,
+    "bias": 7.87
+   },
+   "fixed_density": {
+    "n": 326,
+    "mae": 9.97,
+    "bias": 2.6
+   }
+  },
+  "CAN04028060": {
+   "reference": {
+    "n": 199,
+    "mae": 15.67,
+    "bias": -13.92
+   },
+   "fixed_density": {
+    "n": 199,
+    "mae": 10.04,
+    "bias": -2.53
+   }
+  },
+  "CAN04056240": {
+   "reference": {
+    "n": 454,
+    "mae": 12.29,
+    "bias": 8.49
+   },
+   "fixed_density": {
+    "n": 454,
+    "mae": 13.82,
+    "bias": 8.65
+   }
+  },
+  "CAN04061590": {
+   "reference": {
+    "n": 90,
+    "mae": 32.12,
+    "bias": -32.07
+   },
+   "fixed_density": {
+    "n": 90,
+    "mae": 26.79,
+    "bias": 21.52
+   }
+  },
+  "CAN04061861": {
+   "reference": {
+    "n": 256,
+    "mae": 10.04,
+    "bias": -4.88
+   },
+   "fixed_density": {
+    "n": 256,
+    "mae": 18.04,
+    "bias": 14.12
+   }
+  },
+  "CAN04075518": {
+   "reference": {
+    "n": 379,
+    "mae": 17.19,
+    "bias": -8.4
+   },
+   "fixed_density": {
+    "n": 379,
+    "mae": 20.14,
+    "bias": 8.91
+   }
+  },
+  "CAN04083321": {
+   "reference": {
+    "n": 145,
+    "mae": 12.12,
+    "bias": -2.02
+   },
+   "fixed_density": {
+    "n": 145,
+    "mae": 18.44,
+    "bias": -1.76
+   }
+  },
+  "CAN05012320": {
+   "reference": {
+    "n": 278,
+    "mae": 10.84,
+    "bias": -2.6
+   },
+   "fixed_density": {
+    "n": 278,
+    "mae": 15.65,
+    "bias": 5.71
+   }
+  },
+  "CAN05023222": {
+   "reference": {
+    "n": 380,
+    "mae": 14.11,
+    "bias": 3.65
+   },
+   "fixed_density": {
+    "n": 380,
+    "mae": 15.39,
+    "bias": 4.27
+   }
+  },
+  "CAN05031038": {
+   "reference": {
+    "n": 182,
+    "mae": 18.94,
+    "bias": -16.38
+   },
+   "fixed_density": {
+    "n": 182,
+    "mae": 11.98,
+    "bias": 3.72
+   }
+  },
+  "CAN05040680": {
+   "reference": {
+    "n": 322,
+    "mae": 10.24,
+    "bias": 4.37
+   },
+   "fixed_density": {
+    "n": 322,
+    "mae": 14.56,
+    "bias": 8.52
+   }
+  },
+  "CAN05052880": {
+   "reference": {
+    "n": 438,
+    "mae": 19.68,
+    "bias": -14.97
+   },
+   "fixed_density": {
+    "n": 438,
+    "mae": 27.87,
+    "bias": 2.92
+   }
+  },
+  "CAN05060600": {
+   "reference": {
+    "n": 287,
+    "mae": 50.58,
+    "bias": 11.57
+   },
+   "fixed_density": {
+    "n": 287,
+    "mae": 40.49,
+    "bias": -6.35
+   }
+  },
+  "CAN05061001": {
+   "reference": {
+    "n": 550,
+    "mae": 26.43,
+    "bias": -7.68
+   },
+   "fixed_density": {
+    "n": 550,
+    "mae": 30.03,
+    "bias": 8.22
+   }
+  },
+  "CAN05061376": {
+   "reference": {
+    "n": 406,
+    "mae": 28.41,
+    "bias": -18.22
+   },
+   "fixed_density": {
+    "n": 406,
+    "mae": 24.79,
+    "bias": -1.08
+   }
+  }
+ }
+}

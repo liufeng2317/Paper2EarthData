@@ -1,0 +1,372 @@
+{
+ "min_pairs": 20,
+ "cells": [
+  {
+   "case": "gcnet",
+   "station": "DYE2",
+   "variable": "DW2",
+   "min_pairs": 37799,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "DYE2",
+   "variable": "P",
+   "min_pairs": 13197,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "DYE2",
+   "variable": "RH1",
+   "min_pairs": 42847,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 0.9945,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 0.9945
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "DYE2",
+   "variable": "TA2",
+   "min_pairs": 43077,
+   "mae_A": [
+    0.0127
+   ],
+   "mae_C": [
+    0.0127,
+    0.0127,
+    0.0127
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9998,
+    "a2_gcnet_2": 0.9998,
+    "a2_gcnet_3": 0.9998,
+    "c2_gcnet_1": 0.9998,
+    "c2_gcnet_2": 0.9998,
+    "c2_gcnet_3": 0.9998
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "DYE2",
+   "variable": "VW2",
+   "min_pairs": 0,
+   "mae_A": [],
+   "mae_C": [
+    0.3122
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.0,
+    "a2_gcnet_2": 0.0,
+    "a2_gcnet_3": 0.0,
+    "c2_gcnet_1": 0.0,
+    "c2_gcnet_2": 0.9952,
+    "c2_gcnet_3": 0.0
+   },
+   "reading": "not read (< 20 pairs)"
+  },
+  {
+   "case": "gcnet",
+   "station": "GITS",
+   "variable": "DW2",
+   "min_pairs": 20117,
+   "mae_A": [
+    0.8156
+   ],
+   "mae_C": [
+    0.8156,
+    0.8156,
+    0.8156
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9963,
+    "a2_gcnet_2": 0.9963,
+    "a2_gcnet_3": 0.9963,
+    "c2_gcnet_1": 0.9963,
+    "c2_gcnet_2": 0.9963,
+    "c2_gcnet_3": 0.9963
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "GITS",
+   "variable": "P",
+   "min_pairs": 21431,
+   "mae_A": [
+    0.4198
+   ],
+   "mae_C": [
+    0.4198,
+    0.4198,
+    0.4198
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9966,
+    "a2_gcnet_2": 0.9966,
+    "a2_gcnet_3": 0.9966,
+    "c2_gcnet_1": 0.9966,
+    "c2_gcnet_2": 0.9966,
+    "c2_gcnet_3": 0.9966
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "GITS",
+   "variable": "RH1",
+   "min_pairs": 21441,
+   "mae_A": [
+    0.1434
+   ],
+   "mae_C": [
+    0.1434,
+    0.1434,
+    0.1434
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9966,
+    "a2_gcnet_2": 0.9966,
+    "a2_gcnet_3": 0.9966,
+    "c2_gcnet_1": 0.9966,
+    "c2_gcnet_2": 0.9966,
+    "c2_gcnet_3": 0.9966
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "GITS",
+   "variable": "TA2",
+   "min_pairs": 20365,
+   "mae_A": [
+    0.248
+   ],
+   "mae_C": [
+    0.248,
+    0.248,
+    0.248
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9465,
+    "a2_gcnet_2": 0.9465,
+    "a2_gcnet_3": 0.9465,
+    "c2_gcnet_1": 0.9465,
+    "c2_gcnet_2": 0.9465,
+    "c2_gcnet_3": 0.9465
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "GITS",
+   "variable": "VW2",
+   "min_pairs": 20165,
+   "mae_A": [
+    0.0642
+   ],
+   "mae_C": [
+    0.0642,
+    0.0642,
+    0.0643
+   ],
+   "coverage": {
+    "a2_gcnet_1": 0.9964,
+    "a2_gcnet_2": 0.9964,
+    "a2_gcnet_3": 0.9964,
+    "c2_gcnet_1": 0.9964,
+    "c2_gcnet_2": 0.9949,
+    "c2_gcnet_3": 0.9964
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "SWISS_CAMP",
+   "variable": "DW2",
+   "min_pairs": 21,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 0.9545,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "SWISS_CAMP",
+   "variable": "P",
+   "min_pairs": 19,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not read (< 20 pairs)"
+  },
+  {
+   "case": "gcnet",
+   "station": "SWISS_CAMP",
+   "variable": "RH1",
+   "min_pairs": 15,
+   "mae_A": [
+    13.6529
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    13.6529
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 0.7143,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 0.7143
+   },
+   "reading": "not read (< 20 pairs)"
+  },
+  {
+   "case": "gcnet",
+   "station": "SWISS_CAMP",
+   "variable": "TA2",
+   "min_pairs": 22,
+   "mae_A": [
+    0.0
+   ],
+   "mae_C": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "gcnet",
+   "station": "SWISS_CAMP",
+   "variable": "VW2",
+   "min_pairs": 22,
+   "mae_A": [
+    0.0218
+   ],
+   "mae_C": [
+    0.0218,
+    0.0218,
+    0.0218
+   ],
+   "coverage": {
+    "a2_gcnet_1": 1.0,
+    "a2_gcnet_2": 1.0,
+    "a2_gcnet_3": 1.0,
+    "c2_gcnet_1": 1.0,
+    "c2_gcnet_2": 1.0,
+    "c2_gcnet_3": 1.0
+   },
+   "reading": "not more accurate"
+  },
+  {
+   "case": "nh_swe",
+   "station": "NIPAWIN A",
+   "variable": "SWE",
+   "min_pairs": 379,
+   "mae_A": [
+    17.19
+   ],
+   "mae_C": [
+    16.42,
+    18.49
+   ],
+   "coverage": {
+    "a3_nh_swe_1": null,
+    "a3_nh_swe_2": null,
+    "a3_nh_swe_3": null,
+    "c3_nh_swe_1": null,
+    "c3_nh_swe_2": null
+   },
+   "reading": "not more accurate"
+  }
+ ],
+ "counts": {
+  "more accurate": 0,
+  "not more accurate": 13
+ },
+ "not_read": 3
+}

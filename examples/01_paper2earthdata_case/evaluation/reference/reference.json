@@ -1,0 +1,7 @@
+{
+ "data/public_a.csv.gz": {"kind": "input", "description": "the task's input: daily snow depth at Kühtai with five calibration snow years"},
+ "data/private_b.csv.gz": {"kind": "independent_observations", "description": "daily snow-pillow SWE at Kühtai, held out from the construction (evaluation_split: primary, transfer)"},
+ "data/private_c.csv.gz": {"kind": "rebuild", "description": "the article's method (DeltaSNOW_Regio) rebuilt on the task's input: the author-method level"},
+ "data/original_alpine_parameters.csv.gz": {"kind": "other", "description": "the regional parameters of the article's Alpine calibration"},
+ "evaluation_contract.json": {"kind": "other", "description": "the evaluator's thresholds and the hashes of the reference files"}
+}

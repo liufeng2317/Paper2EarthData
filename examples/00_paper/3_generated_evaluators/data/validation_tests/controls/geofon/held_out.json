@@ -1,0 +1,78 @@
+{
+ "case": "geofon",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_geofon_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "ddb593f20c93972e7259cfcf4d813f9255f46a3dc0c172cee78a8439acf7d7de",
+    "station-energy-magnitude.csv": "3094e6a558712bba9b8f4e5d9c90103eb5867bd3fabdbea54bb218980b761cf1"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "f293c6f4c69a1483bfe6807b03152534c7ea2e313326311e34fa1ff20e95c374",
+    "station-energy-magnitude.csv": "ccb8dab75bb58ee5a10657f68e9fdc3ae8d8a59dc47ac780b3e9d8247668e922"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "2dbdc3c7883936ebae820bd767e3ba471f5fff1917873a1b46d8852c98ba04ab",
+    "station-energy-magnitude.csv": "45276799bfbd3d5369ef825ab94a874fedf0ef2d2041df910e2f50248473a72d"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "4979ae06df2fac0eabf649cf267a5cb23cd1999eab0ea2af4c9cb3bbe8e6315f",
+    "station-energy-magnitude.csv": "98726e7007d349e0c581c4ba6fe3fbec4a04f44cf6975404f9e644090ed73747"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "1f6eb30d3f02de770313316db66fa4110a27a8139131e55845206d6b93992a72",
+    "station-energy-magnitude.csv": "4dd11a85a443e1377994e4cf72f734b2c57631bd4c99ea706c6a86b49d53e91b"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "c75c2ccc0eece3a544ae3a021a60134e4c85cb190f31e9f631481dc883641ecf",
+    "station-energy-magnitude.csv": "f9db9cbdf843a74c9a339d72ac155a7a07bb4235b03095a2f01d196520ef2c24"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "7879bd9d603c9eddb9f40a6fb87354b0b4b4116a9b25fdf929650afb6e52df66",
+    "station-energy-magnitude.csv": "e2d19e5a6601a6f2fd5fde6b10ec1fdf49daea31a312f0dcffbddc8dee890267"
+   }
+  }
+ ]
+}

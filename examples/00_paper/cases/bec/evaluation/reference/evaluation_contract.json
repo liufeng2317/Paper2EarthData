@@ -1,0 +1,46 @@
+{
+  "bias_convention": "candidate minus TSG observation",
+  "bootstrap": {
+    "expected_blocks": 6,
+    "hard_seed": 4302,
+    "lower_quantile": 0.025,
+    "overall_seed": 4301,
+    "replicates": 20000,
+    "unit": "non-overlapping 9-map-day epoch"
+  },
+  "case_id": "ocean/bec_so_sss_bias_correction_v04",
+  "case_version": "v0.4",
+  "fixed_support": {
+    "count": 2610,
+    "query_id_sha256": "45ffd550cb2ad42bd0849557dddb828b6074775ba9c6f52f8121f31a57fa0776"
+  },
+  "epoch_guards": {
+    "absolute_bias_max_psu": 0.15,
+    "require_rmse_and_mae_strict": true
+  },
+  "high_tiers": {
+    "0.8": "Whole held-out cruise: every validation epoch has strict RMSE and MAE improvement with absolute candidate bias <= 0.15 PSU; paired epoch-bootstrap RMSE and MAE gain lower bounds are > 0.",
+    "1.0": "Cumulative 0.8 plus Southern-boundary proxy RMSE and MAE gain lower bounds > 0 and strict RMSE gain in every epoch.",
+    "challenge_definition": "grid latitude <= -65 degrees; proxy only, not exact ice/coast distance",
+    "independence": "chronologically later whole-cruise holdout within one TSG family"
+  },
+  "minimum_sss_standard_deviation_psu": 0.05,
+  "paper_scale_transfer": {
+    "all_basis": "Predeclared bounded author-product fidelity over the full support including the paper-described high-error Southern boundary regime.",
+    "all_rmse_max_psu": 1.1,
+    "far_basis": "Paper far-from-boundary TSG SD is approximately 0.25 psu; 0.05 psu is a bounded Zarr/matchup conversion tolerance.",
+    "far_rmse_max_psu": 0.3
+  },
+  "reference_sha256": {
+    "../input/prediction_support.parquet": "d245a9f71fcfdc766eed1bcc1f23e48317509ddc6944c12f6a6f289a865d4500",
+    "author_product_reference.parquet": "f244d8f41e331b438a73aafaaf1531daa11d58a5be808b4abd3620eed8e32d5d",
+    "independent_tsg_reference.parquet": "1b79624395c5e450dc0ba69b0d59595b27a2dfb17cf7f0350038c96c6accd91f",
+    "reference_validation_overview.png": "b9d1899c5bfd0fd4bfc70dcaefc2f99715f36210f4a88a7e4a8edd24c867aa5e"
+  },
+  "schema_version": "1.0",
+  "sss_valid_range_psu": [
+    20.0,
+    40.0
+  ],
+  "validation_fidelity": "reconstructed"
+}

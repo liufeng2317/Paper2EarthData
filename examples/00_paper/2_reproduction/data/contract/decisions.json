@@ -1,0 +1,930 @@
+{
+ "rt2_spei12_1": [
+  {
+   "id": "water_balance",
+   "stage": "construct_spei12",
+   "choice": "Monthly precipitation minus monthly PET, summed over a trailing 12-month window; the first 11 months are missing.",
+   "alternatives": [
+    "PET minus precipitation",
+    "partial leading windows",
+    "centred windows"
+   ],
+   "justification": "This is the published SPEI climatic water-balance convention and preserves a causal 12-month accumulation.",
+   "sensitivity": "high",
+   "parameter": "accumulation_months",
+   "source": "human"
+  },
+  {
+   "id": "seasonal_fitting",
+   "stage": "construct_spei12",
+   "choice": "Fit accumulated values independently for each ending calendar month and grid cell.",
+   "alternatives": [
+    "one fit for all months",
+    "spatially pooled fit"
+   ],
+   "justification": "Calendar-month fitting removes the seasonal distribution while retaining cell-specific climate.",
+   "sensitivity": "high",
+   "source": "human"
+  },
+  {
+   "id": "distribution_estimation",
+   "stage": "construct_spei12",
+   "choice": "Three-parameter log-logistic distribution fitted by unbiased probability-weighted moments (L-moments).",
+   "alternatives": [
+    "maximum-likelihood log-logistic",
+    "gamma distribution",
+    "empirical ranks"
+   ],
+   "justification": "The article identifies log-logistic with robust L-moment parameter estimation; unbiased PWMs are the established SPEI implementation convention.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "tail_handling",
+   "stage": "construct_spei12",
+   "choice": "Clip fitted probabilities to [1e-10, 1-1e-10] before the inverse-normal transform.",
+   "alternatives": [
+    "no clipping",
+    "rank-dependent clipping"
+   ],
+   "justification": "Prevents infinite floating-point normal scores without affecting ordinary probabilities.",
+   "sensitivity": "low",
+   "parameter": "probability_clip",
+   "source": "agent"
+  },
+  {
+   "id": "missingness",
+   "stage": "construct_spei12",
+   "choice": "A 12-month sum is defined only when every month is finite and valid_input equals one; failed fits remain missing.",
+   "alternatives": [
+    "fill missing inputs",
+    "shorten incomplete windows",
+    "replace failed fits with defaults"
+   ],
+   "justification": "Imputation and fallback values are excluded by the product definition.",
+   "sensitivity": "high",
+   "source": "human"
+  }
+ ],
+ "rt2_visea_1": [
+  {
+   "id": "pre_target_state",
+   "stage": "construct",
+   "choice": "Last finite observation through 2014-09-14 independently for each site and pixel; then same-site spatial median; then a declared physical default.",
+   "alternatives": [
+    "Temporal interpolation using target-day MODIS",
+    "Cross-site borrowing"
+   ],
+   "justification": "Preserves near-real-time causality and site isolation while guaranteeing a finite carried state.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "temperature_edge",
+   "stage": "construct",
+   "choice": "For the 25 pixels nearest each tower, compare an endpoint-envelope triangle and an OLS warm edge using sign, fveg span and physical bounds; use within-neighborhood temperature quantiles if the triangle is weak.",
+   "alternatives": [
+    "Endpoint-envelope only",
+    "OLS edge only",
+    "Unconditional extrema"
+   ],
+   "justification": "The article specifies the 5x5 VI-temperature triangle but not a numerical edge extractor; the public-input diagnostics provide deterministic selection without ET-score tuning.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "daily_temperature_curve",
+   "stage": "construct",
+   "choice": "One-harmonic diurnal curve peaking at the daytime view, constrained by the nighttime view; use its analytic daily mean.",
+   "alternatives": [
+    "Arithmetic midpoint",
+    "Piecewise sine and cosine curve"
+   ],
+   "justification": "Implements the article's sine-cosine extension with the supplied UTC observation times and avoids adding meteorological inputs.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "shortwave_aggregation",
+   "stage": "construct",
+   "choice": "Arithmetic mean of 24 hourly W m-2 values for daily mean radiation; nearest daytime-view hour for instantaneous radiation.",
+   "alternatives": [
+    "Treat hourly values as accumulated joules",
+    "Use daily maximum as instantaneous forcing"
+   ],
+   "justification": "The supplied variable explicitly has W m-2 units and 24 hourly values.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "land_cover",
+   "stage": "construct",
+   "choice": "Use the nearest native MCD12C1 code for physics: class 0 Priestley-Taylor water, 1-5 forest resistances, 15 low-EF snow/ice, and other land two-source with herbaceous/crop resistance; retain public tower IGBP only as output metadata and grouping.",
+   "alternatives": [
+    "Use public tower label for pixel physics",
+    "Treat every code identically"
+   ],
+   "justification": "Follows the article's MCD12C1 routing while preserving the requested public label exactly.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "atmospheric_emissivity_units",
+   "stage": "construct",
+   "choice": "Apply Brutsaert coefficient with vapor pressure in hPa and temperature in K, clipped to 0.45-1.0.",
+   "alternatives": [
+    "Use the appendix's kPa label literally",
+    "Assume surface and atmospheric emissivity equal"
+   ],
+   "justification": "hPa gives the established physical magnitude for the published 1.24 coefficient; the article explicitly distinguishes atmospheric and surface emissivity.",
+   "sensitivity": "medium",
+   "source": "agent"
+  }
+ ],
+ "rt2_bec_1": [
+  {
+   "id": "model_family",
+   "stage": "construct",
+   "choice": "Deterministic Extra Trees regression with 30-row minimum leaves",
+   "alternatives": [
+    "global mean correction",
+    "ridge regression",
+    "unsmoothed tree ensemble"
+   ],
+   "justification": "It reduced leave-one-cruise-out RMSE and bias in both cruise folds while leaf regularisation limits local overfit.",
+   "sensitivity": "medium",
+   "parameter": "min_samples_leaf",
+   "source": "agent"
+  },
+  {
+   "id": "feature_set",
+   "stage": "construct",
+   "choice": "Satellite SSS, supplied uncertainty, latitude, and cyclic longitude",
+   "alternatives": [
+    "include identifiers",
+    "include seasonal harmonics",
+    "satellite SSS only"
+   ],
+   "justification": "Identifiers are prohibited; seasonal terms were excluded because the prediction period extends outside their calibration support; the selected physical features generalised best by cruise.",
+   "sensitivity": "medium",
+   "source": "agent"
+  }
+ ],
+ "rt2_nh_swe_1": [
+  {
+   "id": "method",
+   "stage": "construct",
+   "choice": "Mass-conserving depth-increment bucket with density capacity",
+   "alternatives": [
+    "Independent daily bulk-density regression",
+    "Full published ΔSNOW implementation"
+   ],
+   "justification": "Preserves temporal evolution and explicitly represents fresh snow, settlement, and melt with variables and information supplied; original code/site climate parameters are outside the permitted production bundle.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "parameter_selection",
+   "stage": "construct",
+   "choice": "Fixed 7x7 density grid, RMSE selection, leave-one-snow-year-out check",
+   "alternatives": [
+    "Use article Alpine defaults without local checking",
+    "Continuous numerical optimisation"
+   ],
+   "justification": "Finite predeclared candidates make every searched configuration auditable and held-out behaviour explicit while remaining within published physical ranges.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "state_boundary",
+   "stage": "construct",
+   "choice": "Carry state on adjacent days and reset at discontinuous blocks only",
+   "alternatives": [
+    "Reset each snow year",
+    "Carry across the two-year gap"
+   ],
+   "justification": "Matches the supplied continuous blocks and prevents prohibited leakage across the gap without imposing artificial annual discontinuities.",
+   "sensitivity": "high",
+   "source": "agent"
+  }
+ ],
+ "rt2_sea_ice_1": [
+  {
+   "id": "advection",
+   "stage": "construct",
+   "choice": "Daily Lagrangian-style forward transport of equal-area 25 km cell concentration with bilinear conservative deposition",
+   "alternatives": [
+    "Eulerian backward interpolation",
+    "triangular-mesh remeshing"
+   ],
+   "justification": "Forward deposition conserves transported cell area before boundary loss and observation conditioning, is deterministic, and can be implemented from the supplied regular grids without importing external mesh code.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "conditioning",
+   "stage": "construct",
+   "choice": "Cap the advected survivor concentration at each day's valid observed SIC",
+   "alternatives": [
+    "Cap only on target day",
+    "Renormalize all fractions"
+   ],
+   "justification": "Implements article equation 9, represents melt/ridging or observation constraints, and ensures the survivor class never exceeds observed concentration.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "drift_gaps",
+   "stage": "construct",
+   "choice": "Nearest-fill missing 75 km drift components, then linearly interpolate and clip edge queries",
+   "alternatives": [
+    "Zero drift",
+    "Mask survivor concentration"
+   ],
+   "justification": "Maintains deterministic motion through product gaps without silently deleting survivor mass; the limitation is disclosed.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "age",
+   "stage": "construct",
+   "choice": "Concentration-weighted age using transition duration for first-year ice and one-year lower bound for survivors",
+   "alternatives": [
+    "Article integer class labels",
+    "Report only fractions"
+   ],
+   "justification": "Satisfies the bounded definition: new ice is no older than the transition and survivors are at least one year old, without pretending older classes were recovered.",
+   "sensitivity": "high",
+   "parameter": "survivor_age_years",
+   "source": "agent"
+  },
+  {
+   "id": "mask",
+   "stage": "construct",
+   "choice": "SIC land and lake bits are land; other finite SIC is nominal; missing non-land SIC is invalid",
+   "alternatives": [
+    "Treat all nonzero SIC flags as invalid",
+    "Treat lakes as nominal"
+   ],
+   "justification": "Preserves usable flagged SIC retrievals while separating unavailable numeric data and non-ocean cells.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ],
+ "rt2_engps_1": [
+  {
+   "id": "vertical_tm_endpoint",
+   "stage": "construct",
+   "choice": "Height-linear station endpoint; lapse-rate extrapolation below bottom with bottom RH held constant.",
+   "alternatives": [
+    "Nearest-level truncation",
+    "Log-pressure interpolation"
+   ],
+   "justification": "Preserves the article's station-to-top integral and ICAO temperature convention with supplied profile variables.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "horizontal_idw",
+   "stage": "construct",
+   "choice": "Inverse great-circle distance with exponent 1 across the four supplied nodes.",
+   "alternatives": [
+    "Inverse-square distance",
+    "Bilinear latitude-longitude interpolation"
+   ],
+   "justification": "Appendix C specifies IDW but no exponent; ordinary IDW is the least additional assumption.",
+   "sensitivity": "low",
+   "parameter": "horizontal_idw_power",
+   "source": "agent"
+  },
+  {
+   "id": "iwv_outlier_context",
+   "stage": "construct",
+   "choice": "Apply physical 0–100 kg m-2 range only after full ZTD QC; do not approximate the article's 15-day IWV IQR with a three-day window.",
+   "alternatives": [
+    "Three-day IQR",
+    "Pad/fabricate missing profiles"
+   ],
+   "justification": "Only three-day profile windows are supplied; a centred 15-day IWV statistic cannot be evaluated faithfully.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "time_interpolation",
+   "stage": "construct",
+   "choice": "Linear interpolation of hourly ERA5 ZHD and Tm at accepted observed ZTD epochs only.",
+   "alternatives": [
+    "Nearest hour",
+    "Cubic interpolation"
+   ],
+   "justification": "Explicitly prescribed by article Sect. 2.3 and does not alter ZTD observation support.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "iwv_unit_conversion",
+   "stage": "construct",
+   "choice": "Use numerical numerator 100000 with k2-prime and k3 per hPa and ZWD in mm.",
+   "alternatives": [
+    "Apply 10^6 literally without implicit density/unit conversions"
+   ],
+   "justification": "This is algebraically consistent with the standard Bevis conversion including liquid-water density and yields the article's stated Pi range of approximately 0.12–0.17 kg m-2 mm-1.",
+   "sensitivity": "high",
+   "parameter": "iwv_conversion_numerator",
+   "source": "agent"
+  }
+ ],
+ "rt2_rea_1": [
+  {
+   "id": "common_pair_support",
+   "stage": "construct",
+   "choice": "A source contributes only where it supplies a physically coherent SOS/EOS pair; the shared source count applies to both events.",
+   "alternatives": [
+    "Fuse SOS and EOS with different contributor sets",
+    "Require all four sources"
+   ],
+   "justification": "A single qflag is then unambiguous and both transition dates describe a coherent season without discarding pixels merely because another product is absent.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "robust_reliability",
+   "stage": "construct",
+   "choice": "Combine pixelwise temporal consistency with iteratively updated annual agreement weights using a 10-day robust tolerance.",
+   "alternatives": [
+    "Unweighted arithmetic mean",
+    "Winner-take-all source selection",
+    "Exact reconstruction of unspecified upstream code"
+   ],
+   "justification": "This implements the article's reliability, convergence, and voting concepts deterministically while the bounded task permits method design and supplies no external method code.",
+   "sensitivity": "high",
+   "parameter": "agreement_tolerance_days",
+   "source": "agent"
+  },
+  {
+   "id": "vip_quality",
+   "stage": "construct",
+   "choice": "Use VIP reliability codes as ordinal support, with factor (7-code)/7 for codes 0 through 6.",
+   "alternatives": [
+    "Ignore VIP reliability",
+    "Reject every nonzero code"
+   ],
+   "justification": "This retains all valid VIP estimates but gives progressively less influence to weaker reliability support; observed extreme boundary dates are concentrated in high codes.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "uncertainty",
+   "stage": "construct",
+   "choice": "Report the square root of the weighted mean squared departure from the fused estimate using exactly the contributing values and final weights.",
+   "alternatives": [
+    "Unweighted standard deviation",
+    "Standard error",
+    "Fixed sensor error"
+   ],
+   "justification": "It directly represents inter-product disagreement and follows Eq. 6 in the article; it is zero for a lone source and is not a complete observational-error estimate.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "land_cover",
+   "stage": "construct",
+   "choice": "Apply annual MCD12Q1 exclusions for IGBP 12, 14, 15, 16, and 17.",
+   "alternatives": [
+    "Static land-cover mask",
+    "Exclude only water and ice"
+   ],
+   "justification": "The article explicitly removes cropland, cropland/natural mosaic, permanent snow/ice, barren, and water, and annual masks preserve land-cover change.",
+   "sensitivity": "medium",
+   "parameter": "excluded_igbp_classes",
+   "source": "agent"
+  },
+  {
+   "id": "no_temporal_imputation",
+   "stage": "construct",
+   "choice": "Do not smooth or fill across years; fuse only explicitly available source-year values.",
+   "alternatives": [
+    "Temporal interpolation",
+    "Carry the 2014 short-source values forward"
+   ],
+   "justification": "This preserves the mandated 2014 endpoint of VIPPHEN and GIMMS3g and makes the 2014-2015 support change auditable.",
+   "sensitivity": "low",
+   "source": "human"
+  }
+ ],
+ "rt2_oxygen_qc_1": [
+  {
+   "id": "disable-unavailable-spatial-checks",
+   "stage": "construct",
+   "choice": "Set qc_1, qc_8, and qc_9 to zero.",
+   "alternatives": [
+    "Invent replacement bathymetry or climatological thresholds",
+    "Retrieve data from the network"
+   ],
+   "justification": "GEBCO bathymetry and the paper's gridded local oxygen and gradient fences are absent; task rules require disabling only affected checks and forbid replacement inputs.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "collection-is-argo",
+   "stage": "construct",
+   "choice": "Use the paper's Argo thresholds for qc_5, qc_6, and qc_10.",
+   "alternatives": [
+    "Infer instrument type from record identifiers",
+    "Disable instrument-specific checks"
+   ],
+   "justification": "The supplied bounded source is explicitly described as paired core and BGC-Argo profiles; this is a collection-level property, not an identity-derived label.",
+   "sensitivity": "high",
+   "parameter": "instrument_type",
+   "source": "agent"
+  },
+  {
+   "id": "threshold-interpolation",
+   "stage": "construct",
+   "choice": "Linearly interpolate tabulated thresholds and never extrapolate.",
+   "alternatives": [
+    "Nearest-neighbor lookup",
+    "Clamp outside the published support"
+   ],
+   "justification": "Tables are regular 1 m or 1 degree sampled curves; linear interpolation respects their continuous physical coordinates without extending supported ranges.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "solubility-units",
+   "stage": "construct",
+   "choice": "Use the Garcia-Gordon coefficient form returning oxygen saturation in umol kg-1.",
+   "alternatives": [
+    "Use ml L-1 without conversion",
+    "Disable the solubility check"
+   ],
+   "justification": "This standard oceanographic form consumes reported temperature and salinity and directly matches the observation and percent-threshold units described in section 3.3.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "multiple-extrema-curve",
+   "stage": "construct",
+   "choice": "Compare ranked successive local-extremum magnitudes with the transcribed Argo Figure 7d threshold curve and flag the whole profile.",
+   "alternatives": [
+    "Use an unsupported scalar threshold",
+    "Treat every local extremum as an observation failure"
+   ],
+   "justification": "This operationalizes the figure's two-dimensional number-versus-magnitude boundary and its profile-shape interpretation.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "missing-oxygen",
+   "stage": "construct",
+   "choice": "Treat missing/nonfinite oxygen as a qc_2 gross-range failure and do not impute any variable.",
+   "alternatives": [
+    "Leave a missing oxygen row with all enabled bad-mask components zero",
+    "Impute oxygen"
+   ],
+   "justification": "This guarantees missing oxygen is never classified as usable while retaining the source level and exact key.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ],
+ "rt2_gcnet_1": [
+  {
+   "id": "latest_egrip_snapshot",
+   "stage": "construct",
+   "choice": "Read only EGRIP/2019_TOA5_24.Table046.dat for measurements while inventorying all five snapshots.",
+   "alternatives": [
+    "Concatenate snapshots",
+    "Use an earlier snapshot"
+   ],
+   "justification": "The five files are cumulative versions and the operator identifies the 2019 member as latest.",
+   "sensitivity": "high",
+   "source": "human"
+  },
+  {
+   "id": "upper_level_mapping",
+   "stage": "construct",
+   "choice": "Map TA2, VW2 and DW2 to logger channels tc_air_Avg(2), U_Avg(2), Dir_Avg(2); use rh_Avg(1) for RH1 and pressure_Avg for P.",
+   "alternatives": [
+    "Use level-(1) channels",
+    "Use logger-truncated t_air_Avg channels"
+   ],
+   "justification": "Headers identify paired channels, requested variables specify upper level and primary humidity, and EGRIP metadata warns that t_air channels truncate cold values.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "timestamp_interpretation",
+   "stage": "construct",
+   "choice": "Preserve end-of-hour labels and interpret naive TOA5 logger timestamps as UTC without shifting.",
+   "alternatives": [
+    "Shift to interval start",
+    "Apply a local-time offset"
+   ],
+   "justification": "NEAD metadata explicitly says timezone=0 and timestamp_meaning=end; TOA5 Year/Day_of_Year/Hour agree with TIMESTAMP and the declared UTC endpoints exactly match source labels.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "physical_bounds",
+   "stage": "construct",
+   "choice": "Use broad inclusive bounds TA2 [-90,15], P [600,950], RH1 [0,105], VW2 [0,50], raw DW2 [0,360].",
+   "alternatives": [
+    "No plausibility masking",
+    "Station-specific percentile filters",
+    "Narrow climatological thresholds"
+   ],
+   "justification": "Bounds follow header units and physical plausibility and isolate structurally implausible modes (notably 500.9 hPa EGRIP and 978–984 hPa DYE2) without percentile-based removal of genuine extremes.",
+   "sensitivity": "medium",
+   "parameter": "physical_bounds",
+   "source": "agent"
+  },
+  {
+   "id": "low_wind_direction",
+   "stage": "construct",
+   "choice": "Mask DW2 when a valid VW2 is below 0.5 m/s.",
+   "alternatives": [
+    "Retain direction at calm speed",
+    "Use a higher calm threshold"
+   ],
+   "justification": "The supplied method article identifies direction below 0.5 m/s as non-meaningful; the rule does not mask speed itself.",
+   "sensitivity": "medium",
+   "parameter": "low_wind_direction_threshold_ms",
+   "source": "agent"
+  },
+  {
+   "id": "daily_direction_summary",
+   "stage": "figure",
+   "choice": "Use a circular mean for daily DW2 and an arithmetic mean for daily TA2.",
+   "alternatives": [
+    "Arithmetic direction mean",
+    "Plot all hourly points"
+   ],
+   "justification": "Circular averaging respects wraparound at north while retaining an uncluttered five-window diagnostic.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ],
+ "rt2_lakes_1": [
+  {
+   "id": "direct-water-support",
+   "stage": "construct",
+   "choice": "Use SAR and VIS geometries; exclude DEM from annual water extent.",
+   "alternatives": [
+    "Include DEM depressions as water",
+    "Use one direct-water method only"
+   ],
+   "justification": "The task and supplied article distinguish direct observed water from potential DEM depressions.",
+   "sensitivity": "high",
+   "parameter": "direct_water_methods",
+   "source": "human"
+  },
+  {
+   "id": "overlap-combination",
+   "stage": "construct",
+   "choice": "Union all standardized polygonal SAR/VIS fragments per lake and year.",
+   "alternatives": [
+    "Sum method areas",
+    "Prefer one method",
+    "Intersect methods"
+   ],
+   "justification": "A union preserves all declared direct-water support without double-counting overlap.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "geometry-repair",
+   "stage": "construct",
+   "choice": "Apply make_valid to invalid direct-water geometries and retain polygon components only; log every repair or exclusion.",
+   "alternatives": [
+    "Drop all invalid geometry",
+    "Use zero-width buffering"
+   ],
+   "justification": "This is deterministic, explicit, and avoids turning lines or points into lake area.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "attribute-conflicts",
+   "stage": "construct",
+   "choice": "Reject and log a lake-year group if region or margin has more than one distinct value.",
+   "alternatives": [
+    "Select the first value",
+    "Use a majority value"
+   ],
+   "justification": "Rejecting an ambiguous key avoids silently assigning categorical metadata.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "temperature-aggregate",
+   "stage": "construct",
+   "choice": "Take the arithmetic mean of every finite temp_aver row per lake and year, independently of method and geometry filters.",
+   "alternatives": [
+    "Use only direct-water rows",
+    "Impute missing values",
+    "Select the first finite value"
+   ],
+   "justification": "This uses all available finite support and makes no spatial or temporal inference.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "trend-estimator",
+   "stage": "construct",
+   "choice": "Fit an ordinary least-squares slope to all supported annual areas and classify using an inclusive stable interval of ±0.05 km2/year.",
+   "alternatives": [
+    "First-to-last change",
+    "Interpolate absent years",
+    "Robust regression"
+   ],
+   "justification": "The article specifies a linear-regression rate and the task requires every supported year without interpolation.",
+   "sensitivity": "medium",
+   "parameter": "change_threshold_km2_per_year",
+   "source": "human"
+  }
+ ],
+ "rt2_frednet_1": [
+  {
+   "id": "decimal-year-basis",
+   "stage": "construct",
+   "choice": "Use elapsed days divided by 365.25 from each station's first epoch.",
+   "alternatives": [
+    "calendar-fraction decimal years",
+    "Julian years from a global epoch"
+   ],
+   "justification": "This is stable, translation-invariant and supplies the trend and harmonic phase basis without reducing date precision.",
+   "sensitivity": "low",
+   "parameter": "days_per_year",
+   "source": "agent"
+  },
+  {
+   "id": "synchronized-rejection",
+   "stage": "construct",
+   "choice": "Reject a day from all components when any component residual exceeds its component-specific 3-WRMS threshold.",
+   "alternatives": [
+    "component-specific masks",
+    "combined normalized residual threshold"
+   ],
+   "justification": "This directly implements the contract's synchronized iterative day rejection and preserves component comparability.",
+   "sensitivity": "medium",
+   "parameter": "wrms_rejection_multiple",
+   "source": "human"
+  },
+  {
+   "id": "diagnostic-subset",
+   "stage": "construct",
+   "choice": "Plot the first, middle and last stations in manifest order.",
+   "alternatives": [
+    "random subset",
+    "largest residual scatter"
+   ],
+   "justification": "Manifest-index selection is deterministic and does not tune presentation to fit outcomes.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ],
+ "rt2_g3p_1": [
+  {
+   "id": "use_filtered_supplied_components",
+   "stage": "construct",
+   "choice": "Treat SWS, SWE, RZSM and glacier files as already 250-km Gaussian-filtered and do not filter twice.",
+   "alternatives": [
+    "Apply a second 250-km filter",
+    "Rebuild from unavailable native-resolution source products"
+   ],
+   "justification": "File names and variable metadata explicitly identify the supplied components as 250-km filtered; the article requires this filtering before subtraction.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "month_alignment",
+   "stage": "construct",
+   "choice": "Use TWS observed months as the target axis and match other components by calendar year and month.",
+   "alternatives": [
+    "Interpolate missing GRACE months",
+    "Use all 258 calendar months"
+   ],
+   "justification": "Article section 2.3.4 performs subtraction only for months with GRACE/GRACE-FO data; this preserves the mission gaps.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "land_mask",
+   "stage": "construct",
+   "choice": "Retain cells with land_fraction > 0.5 from the supplied no-Greenland/no-Antarctica mask.",
+   "alternatives": [
+    "Any-land mask",
+    "Unmasked grid"
+   ],
+   "justification": "Article section 2.3.1 defines the output mask as the strict majority-land mask.",
+   "sensitivity": "medium",
+   "parameter": "land_fraction_threshold",
+   "source": "agent"
+  },
+  {
+   "id": "official_is_downstream",
+   "stage": "validate",
+   "choice": "Read official GWSA only after the reconstruction is written and frozen.",
+   "alternatives": [
+    "Fit or tune construction to official GWSA"
+   ],
+   "justification": "Required interpretation boundary and source-data restriction; shared lineage permits only a reproduction diagnostic.",
+   "sensitivity": "high",
+   "source": "human"
+  },
+  {
+   "id": "bounded_wells",
+   "stage": "validate",
+   "choice": "Inspect up to 12 deterministic metadata-selected groundwater-level wells per country and standardize sign/scale before correlation.",
+   "alternatives": [
+    "Load every available well",
+    "Use water-quality or abstraction observations"
+   ],
+   "justification": "Provides a bounded sanity check while respecting measurement convention and excluding non-storage-related parameters.",
+   "sensitivity": "medium",
+   "parameter": "max_wells_per_region",
+   "source": "agent"
+  }
+ ],
+ "rt2_twstore_1": [
+  {
+   "id": "model_family",
+   "stage": "construct",
+   "choice": "variance-weighted deterministic ridge per regional mode",
+   "alternatives": [
+    "unregularized linear regression",
+    "random forest",
+    "pooled regional model"
+   ],
+   "justification": "Stable with 96 labels, deterministic, explicit preprocessing, and no cross-region pooling.",
+   "sensitivity": "medium",
+   "parameter": "ridge_alphas",
+   "source": "agent"
+  },
+  {
+   "id": "temporal_validation",
+   "stage": "construct",
+   "choice": "four contiguous held-out blocks with three-month exclusion gaps",
+   "alternatives": [
+    "random row split",
+    "ungapped blocked split"
+   ],
+   "justification": "Respects monthly autocorrelation and prevents preprocessing leakage.",
+   "sensitivity": "medium",
+   "parameter": "validation_gap_months",
+   "source": "agent"
+  },
+  {
+   "id": "slr_selection",
+   "stage": "construct",
+   "choice": "accept SLR-DORIS augmented model only at one-percent blocked-RMSE improvement",
+   "alternatives": [
+    "always use SLR-DORIS",
+    "climate only",
+    "unvalidated average"
+   ],
+   "justification": "Compares the requested candidates while preferring the simpler deterministic model for negligible gains.",
+   "sensitivity": "medium",
+   "parameter": "slr_min_relative_improvement",
+   "source": "agent"
+  },
+  {
+   "id": "covariance",
+   "stage": "construct",
+   "choice": "independent regional-mode prediction errors",
+   "alternatives": [
+    "independent grid cells",
+    "estimated full mode covariance"
+   ],
+   "justification": "A full covariance is not supplied or estimable robustly from the short label window; mode independence permits correct shared-mode grid and global propagation.",
+   "sensitivity": "high",
+   "source": "agent"
+  }
+ ],
+ "rt2_lucas_1": [
+  {
+   "id": "point_identity",
+   "stage": "construct",
+   "choice": "Join the three survey records by numeric point_id; require all three target years.",
+   "alternatives": [
+    "Coordinate-based join",
+    "Use source row id"
+   ],
+   "justification": "point_id is the stable LUCAS grid identity; coordinates are attributes, not a join key.",
+   "source": "agent",
+   "sensitivity": "low"
+  },
+  {
+   "id": "support",
+   "stage": "construct",
+   "choice": "Require every LC1 to be one of the explicitly enumerated B11-B55 non-perennial agricultural codes or E20, and at least one observation to be a B code.",
+   "alternatives": [
+    "Require all three codes to be B codes",
+    "Admit all agricultural or permanent covers"
+   ],
+   "justification": "This preserves crop-bearing sequences and mixed E20 sequences plausibly representing temporary/permanent grass confusion, while excluding sequences with no annual agricultural information.",
+   "source": "human",
+   "sensitivity": "medium"
+  },
+  {
+   "id": "duplicates",
+   "stage": "construct",
+   "choice": "Collapse exact selected-field duplicates and exclude a point if any same-year duplicate conflicts.",
+   "alternatives": [
+    "Keep first row",
+    "Keep last row"
+   ],
+   "justification": "Exclusion avoids inventing a preference among scientifically conflicting observations; current target years contain no duplicate keys.",
+   "source": "agent",
+   "sensitivity": "low"
+  },
+  {
+   "id": "metadata_snapshot",
+   "stage": "construct",
+   "choice": "Copy coordinates and NUTS identifiers verbatim from the 2018 retained record.",
+   "alternatives": [
+    "Mix latest nonmissing fields across years",
+    "Interpolate coordinates",
+    "Use 2012 identifiers"
+   ],
+   "justification": "The 2018 record is a coherent source snapshot and is the only target year with NUTS3 populated; retained coordinates agree exactly across years.",
+   "source": "agent",
+   "sensitivity": "low"
+  },
+  {
+   "id": "classification",
+   "stage": "construct",
+   "choice": "Seeded 8-means on all z-standardized complete frequency vectors, followed by exact one-to-one maximum standardized-centroid enrichment naming.",
+   "alternatives": [
+    "Hierarchical clustering",
+    "Rule-based supervised naming",
+    "Expose numeric cluster IDs"
+   ],
+   "justification": "Standardization balances crop groups with different prevalence, analogous to correlation-based PCA; the method is deterministic, unsupervised, scalable, and auditable through raw and standardized centroids.",
+   "source": "human",
+   "sensitivity": "medium"
+  }
+ ],
+ "rt2_geofon_1": [
+  {
+   "id": "arrival_selection",
+   "stage": "construct",
+   "choice": "Use the first ObsPy TauP ak135 arrival named P",
+   "alternatives": [
+    "Infer arrival from request URL",
+    "Use another phase branch"
+   ],
+   "justification": "The processing contract names ak135 and phase P; TauP is a standard local model resource and avoids treating request boundaries as observations.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "trace_continuity",
+   "stage": "construct",
+   "choice": "Process each unmerged MiniSEED trace independently",
+   "alternatives": [
+    "Merge with gap filling",
+    "Concatenate segments"
+   ],
+   "justification": "The contract prohibits gap filling and requires trace-index tie breaking; an individual trace preserves actual samples and identity.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "event_observation_counts",
+   "stage": "construct",
+   "choice": "Set stations and waveforms to valid selected pre-trim station measurements",
+   "alternatives": [
+    "Count all manifest requests",
+    "Count post-trim measurements"
+   ],
+   "justification": "This makes both counts directly reproducible from the released one-row-per-station table while Me_waveforms_used records the post-trim count.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "serialization",
+   "stage": "construct",
+   "choice": "Serialize computed floats to eight decimal places",
+   "alternatives": [
+    "Six decimals",
+    "Full binary repr"
+   ],
+   "justification": "Eight decimals retain substantially more precision than the physical reconstruction supports and permit exact bounded aggregation checks.",
+   "sensitivity": "low",
+   "parameter": "serialization_decimals",
+   "source": "agent"
+  },
+  {
+   "id": "quantile_label_mapping",
+   "stage": "construct",
+   "choice": "Map the contract label 'linear, inclusive bounds' to NumPy method='linear' and retain values equal to either bound",
+   "alternatives": [
+    "Treat the full label as a library method"
+   ],
+   "justification": "The supplied label combines the quantile interpolation method and trimming-bound comparison; NumPy exposes only the interpolation portion as its method argument.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ]
+}

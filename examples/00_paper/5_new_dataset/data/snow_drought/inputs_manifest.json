@@ -1,0 +1,1569 @@
+{
+ "dir": "<regional_swe>/agent_inputs_drought",
+ "stations": 217,
+ "validation_stations": 34,
+ "missing_files": [],
+ "periods": {
+  "CAN03010815": [
+   1989,
+   2025,
+   31,
+   false
+  ],
+  "CAN03010830": [
+   1960,
+   2010,
+   49,
+   false
+  ],
+  "CAN03011240": [
+   1980,
+   2025,
+   45,
+   false
+  ],
+  "CAN03011241": [
+   1980,
+   2015,
+   34,
+   false
+  ],
+  "CAN03011880": [
+   1954,
+   1993,
+   40,
+   true
+  ],
+  "CAN03011953": [
+   1980,
+   2025,
+   40,
+   false
+  ],
+  "CAN03012205": [
+   1960,
+   2011,
+   52,
+   true
+  ],
+  "CAN03012208": [
+   1954,
+   2004,
+   51,
+   false
+  ],
+  "CAN03012210": [
+   1955,
+   1994,
+   40,
+   true
+  ],
+  "CAN0301222F": [
+   1980,
+   2025,
+   46,
+   true
+  ],
+  "CAN03012230": [
+   1980,
+   2015,
+   36,
+   false
+  ],
+  "CAN03012275": [
+   1981,
+   2025,
+   41,
+   false
+  ],
+  "CAN03012280": [
+   1960,
+   1996,
+   36,
+   false
+  ],
+  "CAN03012515": [
+   1980,
+   2025,
+   46,
+   false
+  ],
+  "CAN03012652": [
+   1967,
+   2022,
+   54,
+   false
+  ],
+  "CAN03012710": [
+   1980,
+   2025,
+   44,
+   false
+  ],
+  "CAN03013961": [
+   1981,
+   2026,
+   46,
+   false
+  ],
+  "CAN03013C44": [
+   1981,
+   2017,
+   36,
+   false
+  ],
+  "CAN03014600": [
+   1982,
+   2025,
+   44,
+   false
+  ],
+  "CAN03015400": [
+   1960,
+   1990,
+   31,
+   false
+  ],
+  "CAN03015405": [
+   1980,
+   2013,
+   34,
+   false
+  ],
+  "CAN03015960": [
+   1960,
+   2003,
+   44,
+   false
+  ],
+  "CAN03016494": [
+   1980,
+   2013,
+   34,
+   false
+  ],
+  "CAN03016650": [
+   1994,
+   2025,
+   32,
+   false
+  ],
+  "CAN03016761": [
+   1960,
+   1993,
+   34,
+   false
+  ],
+  "CAN03016GF0": [
+   1980,
+   2025,
+   43,
+   false
+  ],
+  "CAN0301FFNJ": [
+   1986,
+   2018,
+   33,
+   false
+  ],
+  "CAN03021940": [
+   1983,
+   2017,
+   35,
+   false
+  ],
+  "CAN03022159": [
+   1980,
+   2010,
+   31,
+   false
+  ],
+  "CAN03023720": [
+   1960,
+   1994,
+   35,
+   true
+  ],
+  "CAN03024920": [
+   1960,
+   2013,
+   54,
+   false
+  ],
+  "CAN03024961": [
+   1980,
+   2011,
+   32,
+   false
+  ],
+  "CAN03025441": [
+   1980,
+   2012,
+   33,
+   false
+  ],
+  "CAN03025480": [
+   1954,
+   2013,
+   60,
+   false
+  ],
+  "CAN03025770": [
+   1970,
+   2006,
+   37,
+   false
+  ],
+  "CAN03025928": [
+   1988,
+   2017,
+   30,
+   false
+  ],
+  "CAN03026KNQ": [
+   1995,
+   2025,
+   31,
+   false
+  ],
+  "CAN03030QLP": [
+   1988,
+   2025,
+   31,
+   false
+  ],
+  "CAN03031093": [
+   1954,
+   2011,
+   58,
+   false
+  ],
+  "CAN03031320": [
+   1960,
+   2004,
+   35,
+   false
+  ],
+  "CAN03031400": [
+   1980,
+   2010,
+   31,
+   false
+  ],
+  "CAN03031640": [
+   1954,
+   2025,
+   33,
+   false
+  ],
+  "CAN03031805": [
+   1980,
+   2011,
+   32,
+   false
+  ],
+  "CAN03032640": [
+   1962,
+   2004,
+   43,
+   false
+  ],
+  "CAN03032800": [
+   1970,
+   2005,
+   36,
+   false
+  ],
+  "CAN03033880": [
+   1954,
+   2006,
+   52,
+   false
+  ],
+  "CAN03033890": [
+   1960,
+   2024,
+   47,
+   true
+  ],
+  "CAN03034480": [
+   1954,
+   2007,
+   54,
+   false
+  ],
+  "CAN03034596": [
+   1980,
+   2012,
+   33,
+   false
+  ],
+  "CAN03035340": [
+   1961,
+   2025,
+   65,
+   false
+  ],
+  "CAN03036240": [
+   1954,
+   2008,
+   55,
+   false
+  ],
+  "CAN03036360": [
+   1946,
+   2025,
+   48,
+   false
+  ],
+  "CAN03036681": [
+   1960,
+   1989,
+   30,
+   false
+  ],
+  "CAN0303M9JM": [
+   1989,
+   2025,
+   37,
+   false
+  ],
+  "CAN0303N1G3": [
+   1986,
+   2022,
+   37,
+   false
+  ],
+  "CAN03044200": [
+   1960,
+   1989,
+   30,
+   false
+  ],
+  "CAN03050519": [
+   1995,
+   2025,
+   30,
+   false
+  ],
+  "CAN03050520": [
+   1954,
+   2024,
+   69,
+   true
+  ],
+  "CAN03050600": [
+   1980,
+   2011,
+   32,
+   false
+  ],
+  "CAN030506GN": [
+   1980,
+   2009,
+   30,
+   false
+  ],
+  "CAN03053520": [
+   1936,
+   1995,
+   51,
+   true
+  ],
+  "CAN03053536": [
+   1995,
+   2025,
+   30,
+   false
+  ],
+  "CAN03053600": [
+   1980,
+   2025,
+   46,
+   false
+  ],
+  "CAN03053604": [
+   1980,
+   2015,
+   34,
+   false
+  ],
+  "CAN03053760": [
+   1980,
+   2006,
+   24,
+   true
+  ],
+  "CAN03060321": [
+   1980,
+   2010,
+   31,
+   false
+  ],
+  "CAN03060903": [
+   1985,
+   2025,
+   41,
+   false
+  ],
+  "CAN03061200": [
+   1980,
+   2012,
+   33,
+   false
+  ],
+  "CAN03062244": [
+   1969,
+   1993,
+   25,
+   true
+  ],
+  "CAN03062246": [
+   1995,
+   2025,
+   31,
+   false
+  ],
+  "CAN03062451": [
+   1987,
+   2026,
+   40,
+   false
+  ],
+  "CAN03062693": [
+   1954,
+   2006,
+   53,
+   true
+  ],
+  "CAN03063620": [
+   1980,
+   2009,
+   30,
+   false
+  ],
+  "CAN03064528": [
+   1993,
+   2025,
+   31,
+   false
+  ],
+  "CAN03067372": [
+   1978,
+   2013,
+   36,
+   false
+  ],
+  "CAN03070560": [
+   1960,
+   2004,
+   45,
+   false
+  ],
+  "CAN03072520": [
+   1954,
+   1990,
+   37,
+   false
+  ],
+  "CAN03072658": [
+   1967,
+   2006,
+   34,
+   true
+  ],
+  "CAN03072720": [
+   1960,
+   1984,
+   25,
+   true
+  ],
+  "CAN03072920": [
+   1954,
+   2012,
+   59,
+   true
+  ],
+  "CAN03073140": [
+   1977,
+   2011,
+   35,
+   false
+  ],
+  "CAN03073146": [
+   1970,
+   2019,
+   50,
+   false
+  ],
+  "CAN03075040": [
+   1958,
+   2013,
+   56,
+   true
+  ],
+  "CAN03075937": [
+   1980,
+   2021,
+   41,
+   false
+  ],
+  "CAN03081680": [
+   1954,
+   2025,
+   72,
+   true
+  ],
+  "CAN04010400": [
+   1960,
+   2004,
+   31,
+   false
+  ],
+  "CAN04010879": [
+   1964,
+   2025,
+   55,
+   true
+  ],
+  "CAN04010984": [
+   1990,
+   2022,
+   33,
+   false
+  ],
+  "CAN04011980": [
+   1980,
+   2017,
+   35,
+   false
+  ],
+  "CAN04012300": [
+   1980,
+   2024,
+   41,
+   false
+  ],
+  "CAN04012400": [
+   1954,
+   2017,
+   64,
+   false
+  ],
+  "CAN04012485": [
+   1980,
+   2011,
+   31,
+   false
+  ],
+  "CAN04012943": [
+   1980,
+   2009,
+   30,
+   false
+  ],
+  "CAN04013480": [
+   1958,
+   2025,
+   66,
+   false
+  ],
+  "CAN04013490": [
+   1961,
+   1995,
+   34,
+   false
+  ],
+  "CAN04013660": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN04014040": [
+   1960,
+   2026,
+   61,
+   false
+  ],
+  "CAN04014115": [
+   1960,
+   1997,
+   30,
+   false
+  ],
+  "CAN04014145": [
+   1990,
+   2019,
+   30,
+   false
+  ],
+  "CAN04014156": [
+   1982,
+   2025,
+   37,
+   false
+  ],
+  "CAN04014322": [
+   1981,
+   2026,
+   42,
+   false
+  ],
+  "CAN04014481": [
+   1981,
+   2024,
+   44,
+   false
+  ],
+  "CAN04015320": [
+   1954,
+   1998,
+   45,
+   true
+  ],
+  "CAN04015440": [
+   1970,
+   2022,
+   44,
+   false
+  ],
+  "CAN04015800": [
+   1960,
+   2025,
+   54,
+   false
+  ],
+  "CAN04015870": [
+   1983,
+   2023,
+   33,
+   false
+  ],
+  "CAN04016322": [
+   1962,
+   2025,
+   60,
+   false
+  ],
+  "CAN04016560": [
+   1954,
+   2007,
+   54,
+   true
+  ],
+  "CAN04016640": [
+   1958,
+   1993,
+   36,
+   false
+  ],
+  "CAN04018160": [
+   1974,
+   2008,
+   34,
+   false
+  ],
+  "CAN04018760": [
+   1980,
+   2012,
+   32,
+   false
+  ],
+  "CAN04019035": [
+   1964,
+   2004,
+   41,
+   true
+  ],
+  "CAN04019040": [
+   1960,
+   2016,
+   45,
+   false
+  ],
+  "CAN04019080": [
+   1954,
+   2005,
+   52,
+   false
+  ],
+  "CAN0401HP5R": [
+   1995,
+   2025,
+   31,
+   false
+  ],
+  "CAN04020130": [
+   1962,
+   1997,
+   32,
+   false
+  ],
+  "CAN04020560": [
+   1963,
+   2026,
+   64,
+   false
+  ],
+  "CAN04022363": [
+   1990,
+   2022,
+   32,
+   false
+  ],
+  "CAN04024936": [
+   1960,
+   2007,
+   37,
+   false
+  ],
+  "CAN04026847": [
+   1980,
+   2026,
+   46,
+   false
+  ],
+  "CAN04027485": [
+   1971,
+   2002,
+   31,
+   false
+  ],
+  "CAN04027775": [
+   1990,
+   2021,
+   32,
+   false
+  ],
+  "CAN04028040": [
+   1954,
+   2007,
+   48,
+   false
+  ],
+  "CAN04028060": [
+   1960,
+   2025,
+   62,
+   true
+  ],
+  "CAN04031844": [
+   1980,
+   2017,
+   30,
+   false
+  ],
+  "CAN04031999": [
+   1992,
+   2025,
+   33,
+   false
+  ],
+  "CAN04034910": [
+   1990,
+   2025,
+   32,
+   false
+  ],
+  "CAN04036844": [
+   1970,
+   2024,
+   36,
+   false
+  ],
+  "CAN04038400": [
+   1966,
+   2009,
+   37,
+   false
+  ],
+  "CAN04040587": [
+   1988,
+   2020,
+   33,
+   false
+  ],
+  "CAN04040600": [
+   1960,
+   2004,
+   32,
+   false
+  ],
+  "CAN04041000": [
+   1980,
+   2025,
+   46,
+   false
+  ],
+  "CAN04045600": [
+   1941,
+   2004,
+   56,
+   false
+  ],
+  "CAN04047240": [
+   1960,
+   2025,
+   52,
+   false
+  ],
+  "CAN04047644": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN04048520": [
+   1981,
+   2014,
+   30,
+   false
+  ],
+  "CAN04051080": [
+   1960,
+   1995,
+   34,
+   false
+  ],
+  "CAN04055085": [
+   1961,
+   1997,
+   37,
+   false
+  ],
+  "CAN04055736": [
+   1990,
+   2025,
+   34,
+   false
+  ],
+  "CAN04056240": [
+   1954,
+   2024,
+   71,
+   true
+  ],
+  "CAN04057120": [
+   1954,
+   2007,
+   54,
+   false
+  ],
+  "CAN04057180": [
+   1963,
+   2016,
+   48,
+   false
+  ],
+  "CAN04060982": [
+   1979,
+   2012,
+   34,
+   false
+  ],
+  "CAN04060983": [
+   1977,
+   2025,
+   35,
+   false
+  ],
+  "CAN04061570": [
+   1987,
+   2025,
+   39,
+   false
+  ],
+  "CAN04061590": [
+   1980,
+   1998,
+   15,
+   true
+  ],
+  "CAN04061632": [
+   1992,
+   2025,
+   34,
+   false
+  ],
+  "CAN04061861": [
+   1969,
+   1992,
+   24,
+   true
+  ],
+  "CAN04063560": [
+   1954,
+   2003,
+   31,
+   false
+  ],
+  "CAN04063755": [
+   1980,
+   2017,
+   38,
+   false
+  ],
+  "CAN04064150": [
+   1965,
+   2012,
+   48,
+   false
+  ],
+  "CAN04064600": [
+   1960,
+   2004,
+   43,
+   false
+  ],
+  "CAN04065058": [
+   1977,
+   2012,
+   36,
+   false
+  ],
+  "CAN04067655": [
+   1995,
+   2025,
+   31,
+   false
+  ],
+  "CAN04067723": [
+   1995,
+   2025,
+   31,
+   false
+  ],
+  "CAN04068340": [
+   1961,
+   2024,
+   47,
+   false
+  ],
+  "CAN04068559": [
+   1992,
+   2025,
+   32,
+   false
+  ],
+  "CAN04071560": [
+   1960,
+   1993,
+   30,
+   false
+  ],
+  "CAN04074640": [
+   1960,
+   1994,
+   30,
+   false
+  ],
+  "CAN04075518": [
+   1973,
+   2004,
+   32,
+   true
+  ],
+  "CAN04083321": [
+   1977,
+   2024,
+   33,
+   true
+  ],
+  "CAN04085052": [
+   1985,
+   2018,
+   34,
+   false
+  ],
+  "CAN04086000": [
+   1970,
+   2015,
+   34,
+   false
+  ],
+  "CAN04086001": [
+   1980,
+   2018,
+   38,
+   false
+  ],
+  "CAN05010140": [
+   1981,
+   2025,
+   40,
+   false
+  ],
+  "CAN05010480": [
+   1961,
+   2012,
+   52,
+   false
+  ],
+  "CAN05010485": [
+   1959,
+   2007,
+   49,
+   false
+  ],
+  "CAN05010QFQ": [
+   1987,
+   2025,
+   39,
+   false
+  ],
+  "CAN05012054": [
+   1961,
+   2007,
+   37,
+   false
+  ],
+  "CAN05012080": [
+   1964,
+   2006,
+   33,
+   false
+  ],
+  "CAN05012320": [
+   1954,
+   1991,
+   38,
+   true
+  ],
+  "CAN05012321": [
+   1980,
+   2025,
+   43,
+   false
+  ],
+  "CAN05012545": [
+   1981,
+   2015,
+   33,
+   false
+  ],
+  "CAN05012960": [
+   1970,
+   2004,
+   33,
+   false
+  ],
+  "CAN05013117": [
+   1986,
+   2025,
+   31,
+   false
+  ],
+  "CAN0501B4G2": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN0501BMMA": [
+   1987,
+   2026,
+   40,
+   false
+  ],
+  "CAN0501KE01": [
+   1990,
+   2023,
+   34,
+   false
+  ],
+  "CAN05021054": [
+   1970,
+   2001,
+   32,
+   false
+  ],
+  "CAN05021220": [
+   1955,
+   2025,
+   37,
+   false
+  ],
+  "CAN05021302": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN05021695": [
+   1980,
+   2025,
+   45,
+   false
+  ],
+  "CAN05021737": [
+   1980,
+   2015,
+   36,
+   false
+  ],
+  "CAN05021848": [
+   1958,
+   1998,
+   41,
+   false
+  ],
+  "CAN05022051": [
+   1988,
+   2021,
+   34,
+   false
+  ],
+  "CAN05022125": [
+   1957,
+   2025,
+   56,
+   false
+  ],
+  "CAN05022575": [
+   1981,
+   2025,
+   37,
+   false
+  ],
+  "CAN05022623": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN05022791": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN05023222": [
+   1954,
+   2007,
+   54,
+   true
+  ],
+  "CAN05030203": [
+   1984,
+   2025,
+   37,
+   false
+  ],
+  "CAN05031038": [
+   1971,
+   1991,
+   21,
+   true
+  ],
+  "CAN05031111": [
+   1965,
+   2016,
+   30,
+   false
+  ],
+  "CAN05031301": [
+   1980,
+   2013,
+   34,
+   false
+  ],
+  "CAN05031320": [
+   1960,
+   2026,
+   58,
+   false
+  ],
+  "CAN05032162": [
+   1963,
+   2014,
+   49,
+   false
+  ],
+  "CAN05032360": [
+   1990,
+   2025,
+   34,
+   false
+  ],
+  "CAN0503B1ER": [
+   1992,
+   2025,
+   31,
+   false
+  ],
+  "CAN05040218": [
+   1969,
+   2000,
+   31,
+   false
+  ],
+  "CAN05040680": [
+   1954,
+   2007,
+   53,
+   true
+  ],
+  "CAN05040985": [
+   1970,
+   2015,
+   46,
+   false
+  ],
+  "CAN05040FJ3": [
+   1990,
+   2022,
+   32,
+   false
+  ],
+  "CAN05041530": [
+   1970,
+   2000,
+   31,
+   false
+  ],
+  "CAN05041685": [
+   1990,
+   2025,
+   36,
+   false
+  ],
+  "CAN05043158": [
+   1980,
+   2025,
+   42,
+   false
+  ],
+  "CAN0504K80K": [
+   1996,
+   2025,
+   30,
+   false
+  ],
+  "CAN05050920": [
+   1980,
+   2025,
+   39,
+   false
+  ],
+  "CAN05050960": [
+   1980,
+   2017,
+   37,
+   false
+  ],
+  "CAN05052880": [
+   1954,
+   2017,
+   64,
+   true
+  ],
+  "CAN05060520": [
+   1954,
+   2008,
+   38,
+   false
+  ],
+  "CAN05060600": [
+   1954,
+   2006,
+   53,
+   true
+  ],
+  "CAN05061001": [
+   1970,
+   2013,
+   44,
+   true
+  ],
+  "CAN05061376": [
+   1970,
+   2014,
+   45,
+   true
+  ],
+  "CAN05061646": [
+   1968,
+   2004,
+   37,
+   false
+  ],
+  "CAN05061648": [
+   1977,
+   2006,
+   30,
+   false
+  ],
+  "CAN05062922": [
+   1966,
+   2024,
+   59,
+   false
+  ],
+  "CAN0506B047": [
+   1972,
+   2004,
+   33,
+   false
+  ]
+ },
+ "files": {
+  "README.md": "58ba473dddba77d3e1ccf4070acf1b8ccb11a304ba0be0f3f242fd9af6d7b627",
+  "canswe_calibration_swe.csv": "5a563187df0c7a04881e6c3e153415a1e227ee57d32dc3e4d8d5943af6dc633d",
+  "ghcnd/CAN03010815.dly": "00cc1c981b802723a5a5082feb9c156d76197616020d5fbb5e75cd674dfb40c7",
+  "ghcnd/CAN03010830.dly": "197d678ceea8f22ea7f83ff8e761109a060c65e2190cc50e8a29d1f244628159",
+  "ghcnd/CAN03011240.dly": "e49b8d71f97bc3a8ac382d9d4ba51f352115d476e98f1262430fa788aec53afe",
+  "ghcnd/CAN03011241.dly": "24ea7f43e6c0fbe6eadca3b702cdc5e587bf3abfcbe867f44ca737030cb3eb5b",
+  "ghcnd/CAN03011880.dly": "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f",
+  "ghcnd/CAN03011953.dly": "f2b89f0667f39637d998ef999b2dc60a309bb31507b69673023f4c56e5e29de5",
+  "ghcnd/CAN03012205.dly": "f69943c0927888fce92c750f988c3d00618257febcc04d526fb239799b2034a0",
+  "ghcnd/CAN03012208.dly": "4512bc2587013140aea1e9c6e92176a8ddba1ab4c855c33a4dcb0a880737ccb1",
+  "ghcnd/CAN03012210.dly": "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59",
+  "ghcnd/CAN0301222F.dly": "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242",
+  "ghcnd/CAN03012230.dly": "de3a46b74fb640d94d3366604e70b7ac180952dac7392af9459d6885bd024cc4",
+  "ghcnd/CAN03012275.dly": "1f3a59e9a73c75e2b4a6e786bdb2d5b4b401f901f32bfbdcb95861210bd051a5",
+  "ghcnd/CAN03012280.dly": "2e7d78c2e326d2b7c3eb905f3992095636af8b5d9a97001b660ede51cd944216",
+  "ghcnd/CAN03012515.dly": "2189f1934810753c2df04644dab352dce65b2c573d1db468e5c38b5ab79e850b",
+  "ghcnd/CAN03012652.dly": "1ce46c95385b83069c2cc7536d4b8841974bfa61dd27b83575981b87b491c0fd",
+  "ghcnd/CAN03012710.dly": "82279cd9e5253ebbffea5907e2b6d8d1a77c7079904d04d16d9aeadc97d10f34",
+  "ghcnd/CAN03013961.dly": "c5289c4a8d301fdaada251d2a3acff93540ea1c0ed720d6a8bcc0ca2c70b5287",
+  "ghcnd/CAN03013C44.dly": "30700f383e845971b758325e9d1be77582752fbe431da21a7aee68713c749cbf",
+  "ghcnd/CAN03014600.dly": "0e63d77cc361fdc8bd2aa1437eb6a6057ee6f0cea48e2fa78e7f73ea78c00f59",
+  "ghcnd/CAN03015400.dly": "c522c5af9972bafdea375b8306da75e395c618c8c42f56be72e5a6c126ae6264",
+  "ghcnd/CAN03015405.dly": "6adbefe6fc5a2dd15b82d6175eb1a89b24011713b6a5a6f05ce61be3165b6cc5",
+  "ghcnd/CAN03015960.dly": "4a82591accb7d8718b469f6ddceb25ee9b8cf7ebaeb6787bd43ffbc84569b2b4",
+  "ghcnd/CAN03016494.dly": "de97294776c4eedc5a7fed51761ad1e596d838f56a2cc0079724c93dc0cb2807",
+  "ghcnd/CAN03016650.dly": "f0bd303d826677dc0d212717470b67097d9fdf5fc8cc91f03808d537a76ee1bf",
+  "ghcnd/CAN03016761.dly": "32c5b3ad7a40ffa7b868b70aac9c4edde2941ade44d1962310eff1078f192cf9",
+  "ghcnd/CAN03016GF0.dly": "f0c1d810e43c9e9b83988ca4ca23e61487308bf6754f17efd3abf92da916d9a3",
+  "ghcnd/CAN0301FFNJ.dly": "4173f8730502d59437385b2e0a0ccbf576a3702526475fa72d14b09567ee5b05",
+  "ghcnd/CAN03021940.dly": "d35787d3e40c64978765d3bf2e2fee32eb2bd418e9bda3c01504adeca40e6b59",
+  "ghcnd/CAN03022159.dly": "320ac8342ee12a6dadc2698311b3d68fbe8f52309fc9c229419d3dde91ce5c19",
+  "ghcnd/CAN03023720.dly": "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377",
+  "ghcnd/CAN03024920.dly": "6e634e94ca117dd931cb08e20928ab9425e3c0d4935de2dae191dcb8b1f3759d",
+  "ghcnd/CAN03024961.dly": "34d8bc3b46c16869ed44b48ba41d426ad1dd0fdbdf72f30e4ac61646619e4d20",
+  "ghcnd/CAN03025441.dly": "75912d8f4760bd01e8244124ae31585c4760c64233fa50fe4c5858d6856920fd",
+  "ghcnd/CAN03025480.dly": "14f86ba50106233cb22391536aa2c79202f3c1cc933429bb7de758b277090848",
+  "ghcnd/CAN03025770.dly": "2db0c928e0c92dff7ecab7ebde085919013f938d4fb4df308f9a0bb919fa76ae",
+  "ghcnd/CAN03025928.dly": "da2bb75b1a38affd44cab0eb205ea02eeae69b06c4d438e349c559f86aab26e8",
+  "ghcnd/CAN03026KNQ.dly": "541560f0caf9f07a3cf977c1bcfb03f28e887930968a7eb3234ba5d9a6cdb551",
+  "ghcnd/CAN03030QLP.dly": "17fb6f6e84228b50fde4b0c30622cc45f5294ad823d3a13f24a44a6a67b51216",
+  "ghcnd/CAN03031093.dly": "f68fafb4f7cf598b67471712f37b5b96fd2acb22e0f5586e3234ae20f1b52eaa",
+  "ghcnd/CAN03031320.dly": "3462d483e5f32aa372e9d9a9e1d27384d391e33944c5357051bc0f7cfaf8dee4",
+  "ghcnd/CAN03031400.dly": "331e41af5feeeaa598de91d405cd3a66d2ceec688199b887533efb0ca3885c2d",
+  "ghcnd/CAN03031640.dly": "fbbd95d0cddf8e21442aabefe8d10bc56af3017f0d3e2440a6b1708e0f33cbfd",
+  "ghcnd/CAN03031805.dly": "62b37d64c3efdeb441853bac581247ba9319415bf2877d4ad26b2fa83a596103",
+  "ghcnd/CAN03032640.dly": "c13dd03bfb83688478819f002f1352bc6c39f7fb46ca5b5585ef96ea0843e09b",
+  "ghcnd/CAN03032800.dly": "f052d1e93860cebd0810d4602fe32ee54a9244455f43a01fd88d6fc8dc421048",
+  "ghcnd/CAN03033880.dly": "47dc37eefe13f3577e275bc2c59c3f57b562ab49ac6e8ede0d91a546bb77b851",
+  "ghcnd/CAN03033890.dly": "570735255a9a7bc56867514deab07fcf8c70cbb444e9ee8c089f07031ece5fb7",
+  "ghcnd/CAN03034480.dly": "50a0aa1f3dbe9f37c3cb039dc59d251acc0642490c916bca182fb9f466182463",
+  "ghcnd/CAN03034596.dly": "be02facdf3f06f18a26fd0945e966e85bcb87719504b302ba54deb1579513c24",
+  "ghcnd/CAN03035340.dly": "0280d493c6895b05a678562e2d974187b4d9608754da04d55aadce2620e9677f",
+  "ghcnd/CAN03036240.dly": "f82a256bbcc9074b7088758d181b262b2bc755de6136606b2e798fd6296f0738",
+  "ghcnd/CAN03036360.dly": "32ae599192722e0f339cff8707697eda3eea9053e22fe2e39b6a355b6733dc0d",
+  "ghcnd/CAN03036681.dly": "843a044de3b61c2e4bc2de01d6abf73b604ea8a9f0574f7c7abe7ef0333f67bf",
+  "ghcnd/CAN0303M9JM.dly": "5b0ddcd391bf3c10baf1178cf6e02e1fec2280c3b996288fda5349b60cf76856",
+  "ghcnd/CAN0303N1G3.dly": "366e01dbbc47326009902677a8f527d3493b3d3ab12f8feea4e502fd6ebd9474",
+  "ghcnd/CAN03044200.dly": "83e8a3a8df6f7447a5d049eedabb4356560bdb25b2fb9a398b56c2a1c0586ea5",
+  "ghcnd/CAN03050519.dly": "7b39c19f86d72e527edf65c38f0c76c3eb2536ea6cda17e0d29d0b3428b39965",
+  "ghcnd/CAN03050520.dly": "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2",
+  "ghcnd/CAN03050600.dly": "5d0d39cbf042c12ee479d8d6bcaec8313791ec861f060fca798d9b6264e69731",
+  "ghcnd/CAN030506GN.dly": "91fe5cb3e5ac0e7585703930a76a33978b724aa4acefc7fdec6436c1801f1633",
+  "ghcnd/CAN03053520.dly": "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df",
+  "ghcnd/CAN03053536.dly": "1e555f7ddde5ea696073dd82fba048b03261f1466aa0a5169de162827776a8c9",
+  "ghcnd/CAN03053600.dly": "83fa08e01a5bb3ee7f18ebc679eb416edcc752650e767e1bf1464eef33114dfa",
+  "ghcnd/CAN03053604.dly": "774267fbc362c1fc2decc37b07c1dd90f7996d75ccd488d4609e32809ddc385d",
+  "ghcnd/CAN03053760.dly": "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65",
+  "ghcnd/CAN03060321.dly": "6ce9e5847cfb39651b76a2da18a6a42490e83db5c42a4ba3a62c0e8bd350f838",
+  "ghcnd/CAN03060903.dly": "46e3ef21f1ef60c324e009ecd581feb3c551f7e306af332de74dfe574927c931",
+  "ghcnd/CAN03061200.dly": "14d07221245bf897e29bcd972c3dd85ddc0bac0cd603dcc67c71c920e4767dde",
+  "ghcnd/CAN03062244.dly": "7797d640f41eaf7d7016e668b3591fa15dd07c7ce1b9e52ba31746022fd47ccb",
+  "ghcnd/CAN03062246.dly": "d2b3d572cf909abd41aa571975d114f2b281b2a837d4208444273f9b9577c61f",
+  "ghcnd/CAN03062451.dly": "886e57ef84718825608dd90e9e129f544d2b8986ccd06d9cd210c0c2650c629a",
+  "ghcnd/CAN03062693.dly": "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f",
+  "ghcnd/CAN03063620.dly": "aca328c389efb40fb344a3b4a641106ce4f231c578edb672e8c9d3ad5d596e61",
+  "ghcnd/CAN03064528.dly": "4b1f74c4496dc48bf73d5fa6c0959237577197ed1688504775f36183a502b9f2",
+  "ghcnd/CAN03067372.dly": "64bb7d9b66bad34ab90b209ac4d58bdc16e7063fecc766e041e0d53f12d99906",
+  "ghcnd/CAN03070560.dly": "66feb4898fe7bbcd85fc71ccd7a1c0b57d3d97d553210e4b7bfdc376f119d5bf",
+  "ghcnd/CAN03072520.dly": "938d13f98337872aead34335e87023f5ca493944d30643962be48d3fcf7181a9",
+  "ghcnd/CAN03072658.dly": "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1",
+  "ghcnd/CAN03072720.dly": "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8",
+  "ghcnd/CAN03072920.dly": "8359bd3c1bad2062cd7f4de7d9e9e0656c19780acff04bdc2e5de84e8bae31dc",
+  "ghcnd/CAN03073140.dly": "e9da7f150617d31ae0128e343c746d0f6c8fb0ecf0f7eba5fafb5356d188902e",
+  "ghcnd/CAN03073146.dly": "2269bba4b66bee74599c81614af06815b55b0b73264524c3a4eb80e3b9ac437e",
+  "ghcnd/CAN03075040.dly": "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e",
+  "ghcnd/CAN03075937.dly": "947524b43647de473059efb782d40e790fb6fe6f61dfed0dc9a109ca7fa44016",
+  "ghcnd/CAN03081680.dly": "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6",
+  "ghcnd/CAN04010400.dly": "00b30f92babbca4dfb9129f3168f2c445c8583137e878d89c66567f44869a908",
+  "ghcnd/CAN04010879.dly": "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09",
+  "ghcnd/CAN04010984.dly": "a82bf20357ec30b64f8aa8b6cea97cb31ad02b5cd376de15c934ce75d036564d",
+  "ghcnd/CAN04011980.dly": "9606aa9a0bac128675470876157f8c84caf25b4be8efe23b1d3b36a8120e2f53",
+  "ghcnd/CAN04012300.dly": "19e1439bc68d8d1e1c1f5ca1ba7a581a522aad9c9fed4deddd862fa613f3e1f6",
+  "ghcnd/CAN04012400.dly": "bb88afe5a4d3a7c1ef0613f0ca36faaddab4f4241d7c538ea8a0774f617ab850",
+  "ghcnd/CAN04012485.dly": "fe5bfb33a982bbc723f11e33e7ba4ca55a9ab105c053b8aa0cf5682bd510d2c2",
+  "ghcnd/CAN04012943.dly": "7b9731db4f9a8c83362fe1aa61acf6761b44664e3e27e3dae34f10557f24fc00",
+  "ghcnd/CAN04013480.dly": "e37c507bd23ce1cada6cd668d2306fae25e30efe974cad44c0a9d45b6ff5e707",
+  "ghcnd/CAN04013490.dly": "b23656d769a238168781ffeb259b463d55da69d9502948263596e6a0aca71cb2",
+  "ghcnd/CAN04013660.dly": "218cb86e6c5c47df845d33d582fa2f7ba23440a675877863a49ba052fd2666c0",
+  "ghcnd/CAN04014040.dly": "c6f3aa9871a9e093143c2c46b67440afd8b14eea4bce8095e1f6617d1f58be7a",
+  "ghcnd/CAN04014115.dly": "ef389f9466cfaf945f2d1f1c6d5cf70c26360b778fa5a9fe8d689333b82a39de",
+  "ghcnd/CAN04014145.dly": "838e4a4132e98d92aa94f2e0ce3292dcd2b49d534fb64671cbdbb21d2055348a",
+  "ghcnd/CAN04014156.dly": "bd1fdfa3902038c78f8b04049d766c9c564b1c82b31133a2ad6de808106a62b6",
+  "ghcnd/CAN04014322.dly": "fd13cd2e464adbaa9624aafa866dc7b63bb5497062c6e6f64443af062568c011",
+  "ghcnd/CAN04014481.dly": "f7db4a109fa4470642e77cadcc0c8ceb9d9f1a1c20798e2203a8d69c3ced6bd3",
+  "ghcnd/CAN04015320.dly": "2fc921565a7b969d85f0a3b2ff92602e61a9eb6ee97300468b9a49a2374fb765",
+  "ghcnd/CAN04015440.dly": "672e93fc3702d67b13870c225321ff671db9e55806396e8f7b2b4a073cd8f96a",
+  "ghcnd/CAN04015800.dly": "f531c0f39cd54354a419e9b94beff88a706f320ec3484d93ed0e00d92b1cd9eb",
+  "ghcnd/CAN04015870.dly": "64bfcf3ef4a66dab425e693c187bccc0b1a549ec165e6d34cb5512103067b800",
+  "ghcnd/CAN04016322.dly": "319cf9770aa97305c1ea48fc33f3e1d30807c4928a1f8524342733e017125531",
+  "ghcnd/CAN04016560.dly": "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b",
+  "ghcnd/CAN04016640.dly": "105e3567608e151bf37f44bb407cfc73cd476edbfb9b9d14b7c10a1ea03dc598",
+  "ghcnd/CAN04018160.dly": "e43bb79ae5a12e08d452d59d267f684e781d0550cfa945439e4a3eb8f5360819",
+  "ghcnd/CAN04018760.dly": "dc36c2dce519882f0af1d66fbaed50cbe51c5cb4939096c5bc20715c7de877fd",
+  "ghcnd/CAN04019035.dly": "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6",
+  "ghcnd/CAN04019040.dly": "3eb585dc12254b11e7c59ab868f7027c8ade780a8d784e2bd5b0caca63c076ec",
+  "ghcnd/CAN04019080.dly": "7358ef06531e8e397b31650fc25265b5f55152de2dcb9cd1d46e3756707a19a0",
+  "ghcnd/CAN0401HP5R.dly": "f12343e3dbdba610403fd6217eae9a803144e4db87516af0153e69433e6d179a",
+  "ghcnd/CAN04020130.dly": "7f61eda5a2b35a5b41580e9e266b848573075a60bacbe8788c77a31739bf4004",
+  "ghcnd/CAN04020560.dly": "db8dcf0611469b7b93289cf01c4a15027335158f2e988e111ad87ba606dbda72",
+  "ghcnd/CAN04022363.dly": "4cd6d5df13d18e9ea366c196c2ade3243917b0f1b48ad9c23f86dc7a0022ce9e",
+  "ghcnd/CAN04024936.dly": "7b70d774576dc4fb8fcb3eb8b69fcf4519e789d3f5f7554008be01bbe3d97274",
+  "ghcnd/CAN04026847.dly": "2ba1ce6e0ff79288c09bbf1bf216370c015d03b88fc91f08409fb19d8bfe3bcc",
+  "ghcnd/CAN04027485.dly": "29917b976f1895cc3ab7027dc9534f57d695e7a59a4523bb2f43cbda07797b0c",
+  "ghcnd/CAN04027775.dly": "04a4f401bd1fbef02176843522d3c2fecc51db0d2f71f6729dbf6e647126f058",
+  "ghcnd/CAN04028040.dly": "81112ec116af13162cdc07d350310c66ebaacd7dcb11928ed97fc0ea75ba8d5c",
+  "ghcnd/CAN04028060.dly": "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2",
+  "ghcnd/CAN04031844.dly": "3696233e26519dfbb5ec1a73ca0d9a558500ddee0016624f6a20ffc0caaecf96",
+  "ghcnd/CAN04031999.dly": "3db5090b7961c3c9d6e5fb35d074ca480d54ce1abf160dc1ffcec46aa7f6bd26",
+  "ghcnd/CAN04034910.dly": "5109e232493562764624a4fa56b9f96a0afcff0b8031cf1d3116ae857c4b0e11",
+  "ghcnd/CAN04036844.dly": "d7458f656fd3b8ef0e96e18652f069be6ab89ba19961d1bcd76eca421eebd9bd",
+  "ghcnd/CAN04038400.dly": "1e738bfc1ea274d0a025d110f1169ea303f64437c0f1db85c858c20b8bd06ddd",
+  "ghcnd/CAN04040587.dly": "1ecce04207c1dac46478e3451a92eadd2f08a3b78ae2d40d42ae6e6dc3a977be",
+  "ghcnd/CAN04040600.dly": "eda46dd228c3222499c5a70b6430fe12ecbfaa5091f1150aa4adaf162fe34390",
+  "ghcnd/CAN04041000.dly": "d7033141fb39f0087de92df89348719985ce516e9d3aa82a5fe381e94834d96e",
+  "ghcnd/CAN04045600.dly": "e6056450cfeea1e40c83530207d05c6a8f3a319de2608c17258713acff0273cb",
+  "ghcnd/CAN04047240.dly": "5b78ef56c50f8047b4d8c9c5ac261de32b3502ccf1adbabb6bc5257144677183",
+  "ghcnd/CAN04047644.dly": "153dae095dfc1d4da38f306934c1c4b63c0d14c08b3a9f8164f0f700a6ca8b39",
+  "ghcnd/CAN04048520.dly": "d6f32390664771eb6b741f501489a950e6eb448dfc560f3072e27d4c13c5f7da",
+  "ghcnd/CAN04051080.dly": "b1d35deed6772ee08d40f46a7d72a2f1cc3a520a183a2a0d55653503d89e4011",
+  "ghcnd/CAN04055085.dly": "ec9b418693c6a3198672ac0a426206e4242cebf7d14e4c5949cd8cf9c82c1f46",
+  "ghcnd/CAN04055736.dly": "c13a70628995b64fa195ff33f6039ec2783e11eb1d19c93dd0f037f4e467e547",
+  "ghcnd/CAN04056240.dly": "84aded85b10c84db43a0e17348e883a315fddfd6e8d900f10f6c1b7a89fbd966",
+  "ghcnd/CAN04057120.dly": "d6698f6c32247849e1bcd6cdfd35e0c957d2842ddc98401f5622987da1577f79",
+  "ghcnd/CAN04057180.dly": "45f36f829690f97ee5454496b3dd20f4619f20a528b9835454fd2bf5329ab083",
+  "ghcnd/CAN04060982.dly": "e7d5889aada56c0c85f23118096a88271449d907373d286847618d01c806ca29",
+  "ghcnd/CAN04060983.dly": "deac6c47daa9a323710ae56ab1d70dca724f5d76ba222cc04e17012a49ead7a3",
+  "ghcnd/CAN04061570.dly": "56135cd00b1058bcb21862a099900f3b3bb119bc4713fdb9f8b5b0da856ad9c9",
+  "ghcnd/CAN04061590.dly": "f64fd57901eceb54a3318e842554880da83e223b639b56504cd5e86a01af90bb",
+  "ghcnd/CAN04061632.dly": "e4e9abbba651411e67035006ac26a198ef795f6e1793410cbf115a09c50d5902",
+  "ghcnd/CAN04061861.dly": "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e",
+  "ghcnd/CAN04063560.dly": "09155e3f95340b310b1cce5e5dec6d33392d9db6cfe71d33b8e9f41d25c375a6",
+  "ghcnd/CAN04063755.dly": "9ebc63e7d31dc9e2ef492093a8c3c04e6df789b34553b654d70073947dd9b321",
+  "ghcnd/CAN04064150.dly": "f15fe36f6eb5af35b2c7e827b024afe2d8df5009e17eaff868bbbde0dc597091",
+  "ghcnd/CAN04064600.dly": "7f68354807b079cda4d3ef47264ea8598a6fd6d4444ca9c4de0b7bdecfdeb23f",
+  "ghcnd/CAN04065058.dly": "4127cea53f24e6a76d8a02a31f2a8b98cf6cc0e9c0bd183d5530bb89fc159809",
+  "ghcnd/CAN04067655.dly": "e6a9529f07f91bbd30b22ab2ee6ddde3550a7e459b81b9ebc37548e4c62b8378",
+  "ghcnd/CAN04067723.dly": "8b3b361aa0185a5e162fee361d3f2ece03a9aebc256dc821a329b5c8dae9174e",
+  "ghcnd/CAN04068340.dly": "438ec2141ccc729d1b8e6ce987926c00de295589069350e8f38fb6b973478b51",
+  "ghcnd/CAN04068559.dly": "f162e77ef9d88a71d6c3aff0e390177a522a416eea31fa0b6d5581590af1e70f",
+  "ghcnd/CAN04071560.dly": "00718941449e948b231f7ec7c9495ff658055f37681a80fa1f1a040281d5cad5",
+  "ghcnd/CAN04074640.dly": "a985936d792171e55267093a71844f054aee58f436c9d2d69e6a121c389205f7",
+  "ghcnd/CAN04075518.dly": "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09",
+  "ghcnd/CAN04083321.dly": "7ecc329cef630dd3ce1d2494c8116db3f9ada62dd9de8df917e54de7b070fda2",
+  "ghcnd/CAN04085052.dly": "407d2df9cf6486f82565d2ed1f61eb9d6360eeb53d043df4dea1be3f6e959fb3",
+  "ghcnd/CAN04086000.dly": "3850711733224401de9f253b68a2cd6dbff53de983e18bd404bc8b90a27af0f9",
+  "ghcnd/CAN04086001.dly": "ee121303451b381e24e1b3fbf770236567e01f0d7b9419cf692f16d32713f004",
+  "ghcnd/CAN05010140.dly": "2af691d0986ec2843ccc2eb937222ad40f4650e93f8c41564e51b272bbc7c803",
+  "ghcnd/CAN05010480.dly": "4c24eb20d76833efc81a06dc7b18c3a039350f600854bd0db71b13bf5ced1ba0",
+  "ghcnd/CAN05010485.dly": "89375bbf4dbb83cf75024c44835ceb68951d5a65e8472e3b994d51a0201f8179",
+  "ghcnd/CAN05010QFQ.dly": "d65e4124e19dbcd039af1facfe91278a2166b59252e64c9c534e584890dcecce",
+  "ghcnd/CAN05012054.dly": "af3766cd3e2eb2e126734496ce914ebca56a864bf7bcbd4ad07a7ff400fb5b2b",
+  "ghcnd/CAN05012080.dly": "1a8147f4d72dab144e3d9dcf05d54d11aafa3d912b6e04c2c08149b12408a861",
+  "ghcnd/CAN05012320.dly": "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74",
+  "ghcnd/CAN05012321.dly": "0633f72cb489fa394131c8205cd39b498fd88ec7b6387ed9192d7cc619a98343",
+  "ghcnd/CAN05012545.dly": "65bb75422ebf63cf61db7b3755c624570593b5b9a943f0e1a9000644de6056d9",
+  "ghcnd/CAN05012960.dly": "b3fd9f7cc19eabda658d8a3857310bfd5b0383aee2a2ef0fb359f491e2d1b99a",
+  "ghcnd/CAN05013117.dly": "898bbe5b4135cd0cde2b0f86e51c8ca928acb0339296fc12851a8b87a605bd49",
+  "ghcnd/CAN0501B4G2.dly": "668a19571e02fcc62b56b576ae21c3246049cd15885dd18d7c593651cc730102",
+  "ghcnd/CAN0501BMMA.dly": "d9d57e3c4afa88144c34eb2a85b09767908245366ef71fe4144f9cca7c756b3b",
+  "ghcnd/CAN0501KE01.dly": "157d68c3c5a885edfeb59a567e6887980e717ae5127516a5d9507e8feac0bc13",
+  "ghcnd/CAN05021054.dly": "ea26524d2e032ac96dfbd49b3e9f9b31d533b2a3e0a022912820c4e618783cc7",
+  "ghcnd/CAN05021220.dly": "1935044d2c5d835bb04519e0b3b5b3305cd6045944f685ff91c681228413d50a",
+  "ghcnd/CAN05021302.dly": "c0447aa7d567b91d786fbeae6f87a4bdbf7fad2e6be7c48e742a309650632143",
+  "ghcnd/CAN05021695.dly": "284191d0d7967e42d2168f1418c76314246bdcf09ec66e01f5ebd902b104072b",
+  "ghcnd/CAN05021737.dly": "30a7fe286e083c06880d2b7bcacfa02f9ac0fa72556596e39afece12f7935753",
+  "ghcnd/CAN05021848.dly": "a14a10656b6bdfecbcdfcf0cab70a09046b898c15f73e64ded1da52101c632c4",
+  "ghcnd/CAN05022051.dly": "58eb9a7db2131aa5fe2b6a3ef5a8387652ce5efb89cd8bd9989a8628dafe882b",
+  "ghcnd/CAN05022125.dly": "1322bcef1c5c507767d34a22a5f4b5f89dbca2867d402874a586c2e292874847",
+  "ghcnd/CAN05022575.dly": "9d621b95f8f8021567aa75a2d711fa135431b630a5009cfd02645a2b1e04018a",
+  "ghcnd/CAN05022623.dly": "7e26139a14ff00de97cab63034dba1f1fae8f46308f01837d7a46af469a2a31b",
+  "ghcnd/CAN05022791.dly": "99727a93b3fc17293591d805e80195b2372412d006b818db8625699418764606",
+  "ghcnd/CAN05023222.dly": "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1",
+  "ghcnd/CAN05030203.dly": "30be23a3ba841262a1698c20ce4268a177b1a112d77591653189548d242aebc8",
+  "ghcnd/CAN05031038.dly": "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae",
+  "ghcnd/CAN05031111.dly": "fe3dffe84b99122c6545acf33ef9b2daf75d73a0339623b438330aa2cba1f9c9",
+  "ghcnd/CAN05031301.dly": "b8b2f9aa8b7f9af68581ddcaaab7cc30226f6ac15a71dbcf2b03c64f0fb3d9cb",
+  "ghcnd/CAN05031320.dly": "dc29910b9775911e349af82070cee3e1d1a5b167b50e22eed18d0c1c06e8bb6e",
+  "ghcnd/CAN05032162.dly": "f840b05fe36ffb77d65b048cca524c79291e63e0373f930067ed7d42d9442484",
+  "ghcnd/CAN05032360.dly": "3606eb0a63d3e8bfbf91efbcf062ac11c36fdcbf0007588b9679b6552a0bdd11",
+  "ghcnd/CAN0503B1ER.dly": "18cb14690f4950f66a3cef4de976288dadaaa88b57f364a70a60f64ba1fc1013",
+  "ghcnd/CAN05040218.dly": "b23c7989cbcd0d80d99e073ff9036d9e85ff02ac56daaaccbaecb52a095515f2",
+  "ghcnd/CAN05040680.dly": "9131e300df23461bc79e87c306e623e2fe4c65fa5a415dabd74de4cfb4ad85bb",
+  "ghcnd/CAN05040985.dly": "53c663dcf942ea208e5769a186a7674b2566f9e2c090a99a5898813d38503677",
+  "ghcnd/CAN05040FJ3.dly": "39c469c9e73f503fe059844a16caa2a85f628ef143115787b4a045977d21ff0b",
+  "ghcnd/CAN05041530.dly": "9f06c0dc29b8ecf43cc69ac5418313a47bb8cd8f1a3eda08b293ab7e506d8264",
+  "ghcnd/CAN05041685.dly": "a27826db0bb0e80ec9977eafff871fefb94ccf42212ca6c38a0dab4b935825cf",
+  "ghcnd/CAN05043158.dly": "430a1016b1b91e45e8d979b5c06bef77ed553d9d5d495096f9a886ca27d9e293",
+  "ghcnd/CAN0504K80K.dly": "27f09011aae944061eb400c0b4fa8f562b15b780f30e07e9f717f565df6ddbde",
+  "ghcnd/CAN05050920.dly": "d7f69a1135879c42c51b9ac3699074782757356ad659eec1f7fc0fa649426e95",
+  "ghcnd/CAN05050960.dly": "366301fd3daacaeac298d1bf262992727974f17664cb6c7fc87cb87687530cfa",
+  "ghcnd/CAN05052880.dly": "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8",
+  "ghcnd/CAN05060520.dly": "90025669d71bd7d19f27df2f9a3f4355201a18fb41b3377e26754af72ef718a5",
+  "ghcnd/CAN05060600.dly": "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8",
+  "ghcnd/CAN05061001.dly": "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e",
+  "ghcnd/CAN05061376.dly": "53387210daf7c0c8b02d1ac15584904ae7e3cc73415405ff53c3a1544f626cb9",
+  "ghcnd/CAN05061646.dly": "08a240ed441f42de5e549c5d9571f969a8e891ab7fbdf5199a309b590551f9a8",
+  "ghcnd/CAN05061648.dly": "c4bfbce56467ee798a79d9da2d275f47b1be58104f04f8289adc2c4236f44d39",
+  "ghcnd/CAN05062922.dly": "cd42d98b92fe4bb796e6782da70f70a4bb4d98ca48e9cf75a4c43667a73a26c9",
+  "ghcnd/CAN0506B047.dly": "fc3c011a045abd7eb572a3cf60db977f7389c8f7f5630fae3c4972bca5cde848",
+  "ghcnd/readme.txt": "0e4e6f0e6947cf1add884c328a01760f31c56ef5fb86b85ed57dd5dc4c4aeaa6",
+  "stations.csv": "9c203a1365361945b42126e3e36d317f38e945797593b1208fe451107964e8b4"
+ },
+ "prepared_full": {
+  "prepared_full/CAN03011880.csv.gz": "58f604d327c09b6e080e56358be7899be6ac3ca19cdd6212c91a0f9c7356ab78",
+  "prepared_full/CAN03012205.csv.gz": "ad3704ebfcc9ec535192dce5862a75b0be1f3c18d7e5bd002da824f279dbdfff",
+  "prepared_full/CAN03012210.csv.gz": "74e39ad2d636f2b99ae0c79898aa323f77c2d64e6e4a972b0109fda7071b7a60",
+  "prepared_full/CAN0301222F.csv.gz": "1b78ed118eb57e8ceecbcb53de6b181e3f9dee0748dbb03872d032c7d4add480",
+  "prepared_full/CAN03023720.csv.gz": "2ff257214a9271fd8214d48b8aa306fa339009f6bd1c518ce1ca94239ea1b84f",
+  "prepared_full/CAN03033890.csv.gz": "f45ab0659e4b5cfe4c5ab825ffdb89ff44d57f3aa992cc3ffbd644693a9b1d3c",
+  "prepared_full/CAN03050520.csv.gz": "3d57d5313001f01436632e3ebbdfb40718c9d0e9e873b288845476c3c8d6a78a",
+  "prepared_full/CAN03053520.csv.gz": "81bfe18a7c2b1a72b52dbc4df084da02bce890f58dfc945816a7b346a134888b",
+  "prepared_full/CAN03053760.csv.gz": "ec44144ccf8d5b96971b0e18fc53c81ebfe2716cf4c31c3ffccea5b2df8e51c4",
+  "prepared_full/CAN03062244.csv.gz": "4a22612a18bae463b9fe89096bd6d716c5812d52eda3dbdbe1ac68caaf1a8a75",
+  "prepared_full/CAN03062693.csv.gz": "0d359708c90a8ddbef8f32b319b2d0b083fc4a2db4adf3ff530c22518afbc180",
+  "prepared_full/CAN03072658.csv.gz": "b973656dfe304c4577bd0367c8d7ff21e3d13a5a92cc448d2821957c75329578",
+  "prepared_full/CAN03072720.csv.gz": "71b14cd9351c51f28ea31fdcf9eb4f33bf08d57fe9d20f3426eb4d091531b121",
+  "prepared_full/CAN03072920.csv.gz": "45c01cf11ee59f09a6ce5bf187ae53c3aabf2b3c613cbebd494fb085f25b4f19",
+  "prepared_full/CAN03075040.csv.gz": "2fe60dbdbe353772c8b598a18152bfddfb07bdced43583791233d65f51dd446a",
+  "prepared_full/CAN03081680.csv.gz": "fe1434f185b258fd6cd6b1327bb35a92af6e52b90192277579083a29c5ed5aa7",
+  "prepared_full/CAN04010879.csv.gz": "827e465d98cfa3e7f9c3eeeec9ec660fc165cae2ff2e8aa31d962a305dc730bd",
+  "prepared_full/CAN04015320.csv.gz": "32612d1639b7db35d50a67cb835ec53ba864cb8c53db3873c1909645a0afbb94",
+  "prepared_full/CAN04016560.csv.gz": "0b783f9f44a5646f6168611b0af8677418761c02d93816187d6cd210eea1bdf4",
+  "prepared_full/CAN04019035.csv.gz": "9380bb2abe1ad0ae1170de635af455d54d7650ae5719c7037c2d4e9281fedeec",
+  "prepared_full/CAN04028060.csv.gz": "f70f29b6cf7e32cee03f8f23acc73eb6d75bfa0ce9466ee3d6033d5b8b6c8a07",
+  "prepared_full/CAN04056240.csv.gz": "a71e8e3a0943ffe7379d88ff3572ef0c60070ffca9ace1019068fffc09e27a26",
+  "prepared_full/CAN04061590.csv.gz": "aeb988e9b493b5b81051e6a2a461d2ed655874272a802937947537ccba340034",
+  "prepared_full/CAN04061861.csv.gz": "29fbabda8240487ee0d4e74794f8669463a2a6258f8c887264bcb8f9e0176a1d",
+  "prepared_full/CAN04075518.csv.gz": "caf24cd1b561211dfb358c0fcabd6183d6990d287d10348425c939e8d51a569f",
+  "prepared_full/CAN04083321.csv.gz": "e805989578f7434770caf087ac7130b2bcb068ee0598e0dd09f494b1ed14dcc3",
+  "prepared_full/CAN05012320.csv.gz": "4c12a514ec66209e4b8d473211b72db5120f9cff2936c46091e975662e292a8b",
+  "prepared_full/CAN05023222.csv.gz": "8f64deab53dbb7be697b213a2c704e46703867f079c979cac0c3e2beb428a0be",
+  "prepared_full/CAN05031038.csv.gz": "7d1922582cb6404dd3d2c65b4e1be66a3986aa6cb7e26265b5dadbd1be844542",
+  "prepared_full/CAN05040680.csv.gz": "83c6b529200f369bcd571722f95097f7c3c69d848b1db4d36a832ede0fc82485",
+  "prepared_full/CAN05052880.csv.gz": "2eec799810a30914328c6b622a3a10be9a4ad4e3e029f9805e456705ddba3975",
+  "prepared_full/CAN05060600.csv.gz": "c6eb89e92078c7ae93916ec08ca1c2cf7e5a3e4b977d3f3aeaf51614a3924804",
+  "prepared_full/CAN05061001.csv.gz": "4993521182eca6ab2350fc3d8b0418ef51bdf01986e554fdefb620827e3aa139",
+  "prepared_full/CAN05061376.csv.gz": "583da243188de08f9d7c76b9383f4cbff6e0d0e3c18d7a3fa895c7f7ff2ff8b6"
+ }
+}

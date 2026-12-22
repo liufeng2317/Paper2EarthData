@@ -1,0 +1,110 @@
+diff -ruN original/CHANGES.md revised/CHANGES.md
+--- original/CHANGES.md
++++ revised/CHANGES.md
+@@ -0,0 +1,21 @@
++# Changes
++
++## 1.1 (quality-control revision; one revision, made by hand, no agent session)
++
++Three plausibility checks for every station and profile, applied in `workflow/stages/construct.py`
++(`plausibility_checks`) after each profile's own QC; existing parameters, mappings and checks are unchanged.
++
++| Check | Parameter | Removes | QC reason |
++|---|---|---|---|
++| Pressure plausibility | `pressure_tolerance_hpa` = 100 | P with \|P - ISA(z)\| > 100 hPa, ISA(z) = 1013.25 (1 - 2.25577e-5 z)^5.25588 | `pressure_outside_isa_tolerance_100_hpa` |
++| Relative humidity bound | `rh_max_percent` = 105 | RH1 > 105 % | `rh_above_105_percent` |
++| Stuck anemometer | `sustained_hours` = 24 (existing) | VW2 and DW2 where VW2 = 0 over >= 24 exact-hour-contiguous source records | `wind_speed_zero_ge_24h` |
++
++Station elevations (`station_elevation_m`): DYE2 2165 m and SWISS_CAMP 1138 m from the NEAD headers
++(`# geometry = POINTZ (...)`) of `DYE2/transmission_v1.2.csv` and `SWISS_CAMP/transmission_v1.0.csv`; EGRIP 2653 m and
++GITS 1887 m from Table 1 of the case article (the TOA5 inputs carry no location). A window whose station is not in
++the table is an error.
++
++The DYE2 2016 profile has no VW2 channel (unsupported), so the stuck-anemometer check cannot act there.
++Changed files: `workflow/stages/construct.py`, `workflow/params.json`, `workflow/decisions.json`, `CHANGES.md` (new).
++`manifest.json` and `product/` are those of 1.0 (not regenerated here).
+diff -ruN original/workflow/decisions.json revised/workflow/decisions.json
+--- original/workflow/decisions.json
++++ revised/workflow/decisions.json
+@@ -5,6 +5,7 @@
+     {"id":"utc_no_shift","stage":"construct","choice":"Interpret NEAD timezone-0 and the selected TOA5 timestamps as UTC without shifting.","alternatives":["Apply a local-time offset"],"justification":"Matches the supplied metadata and declared convention.","sensitivity":"high","source":"human"},
+     {"id":"fixed_hourly_support","stage":"construct","choice":"Generate every declared hourly key and left-map available source observations.","alternatives":["Emit observation rows only","Interpolate absent hours"],"justification":"Preserves missing source hours without deleting or inventing measurements.","sensitivity":"high","source":"human"},
+     {"id":"gits_key_join","stage":"construct","choice":"Require exact ordered TIMESTAMP and RECORD identity before pairing GITS tables.","alternatives":["Merge by row number","Append tables"],"justification":"Enforces the one-to-one logger record relationship.","sensitivity":"high","source":"human"},
+-    {"id":"daily_support","stage":"construct","choice":"Require ceil(0.75 times expected hours in each fixed-window day portion).","alternatives":["Use a fixed 18-hour threshold on boundary days","Interpolate missing days"],"justification":"Correctly handles partial first and last UTC days.","sensitivity":"medium","parameter":"daily_support_fraction","source":"human"}
++    {"id":"daily_support","stage":"construct","choice":"Require ceil(0.75 times expected hours in each fixed-window day portion).","alternatives":["Use a fixed 18-hour threshold on boundary days","Interpolate missing days"],"justification":"Correctly handles partial first and last UTC days.","sensitivity":"medium","parameter":"daily_support_fraction","source":"human"},
++    {"id":"plausibility_checks_all_stations","stage":"construct","choice":"v1.1: after each profile's own QC, apply three checks to every station and profile: P missing when |P - ISA(z_station)| > pressure_tolerance_hpa (100 hPa); RH1 missing above rh_max_percent (105 %); VW2 and DW2 missing where VW2 equals 0 over >= sustained_hours (24) exact-hour-contiguous source records. Station elevations: DYE2 2165 m and Swiss Camp 1138 m from the NEAD headers, EGRIP 2653 m and GITS 1887 m from Table 1 of the case article.","alternatives":["Keep the range and stuck-sensor checks in the EGRIP profile only (v1.0)","Station-specific thresholds tuned on data"],"justification":"Instrument failures outside the original windows (DYE2 pressure far below plausible values, GITS anemometer stuck at 0, Swiss Camp RH above 120 %) passed through v1.0; the thresholds follow from physics and instrument behaviour, not from any reference product.","sensitivity":"medium","parameter":"pressure_tolerance_hpa","source":"human"}
+   ]
+ }
+diff -ruN original/workflow/params.json revised/workflow/params.json
+--- original/workflow/params.json
++++ revised/workflow/params.json
+@@ -40,6 +40,9 @@
+     "pressure_min_hpa": {"value":600.0,"type":"number","description":"Minimum accepted corrected EGRIP pressure.","stage":"construct","source":"human"},
+     "daily_support_fraction": {"value":0.75,"type":"number","minimum":0,"maximum":1,"description":"Required finite fraction for daily figure statistics.","stage":"construct","source":"human"},
+     "gits_temperature_factor": {"value":1.00018,"type":"number","description":"GITS TA2 multiplicative calibration.","stage":"construct","source":"human"},
+-    "gits_wind_factor": {"value":1.0302,"type":"number","description":"GITS VW2 multiplicative calibration.","stage":"construct","source":"human"}
++    "gits_wind_factor": {"value":1.0302,"type":"number","description":"GITS VW2 multiplicative calibration.","stage":"construct","source":"human"},
++    "pressure_tolerance_hpa": {"value":100.0,"type":"number","minimum":0,"description":"v1.1, every station: P is set missing when it differs by more than this from the International Standard Atmosphere pressure at the station elevation, 1013.25*(1-2.25577e-5*z)^5.25588 hPa.","stage":"construct","source":"human"},
++    "rh_max_percent": {"value":105.0,"type":"number","description":"v1.1, every station: RH1 above this value is set missing.","stage":"construct","source":"human"},
++    "station_elevation_m": {"value":{"EGRIP":2653.0,"SWISS_CAMP":1138.0,"DYE2":2165.0,"GITS":1887.0},"type":"object","description":"v1.1: station elevation (m a.s.l.) per station_id, for the ISA pressure of the pressure plausibility check; every station in scope_windows must be listed.","sources":{"EGRIP":"Table 1 of the case article (EastGRIP, 2653 m); the TOA5 input carries no location","SWISS_CAMP":"NEAD header of SWISS_CAMP/transmission_v1.0.csv: # geometry = POINTZ (-49.36472 69.55556 1138)","DYE2":"NEAD header of DYE2/transmission_v1.2.csv: # geometry = POINTZ (-46.29078 66.48197 2165)","GITS":"Table 1 of the case article (GITS, 1887 m); the TOA5 input carries no location"},"stage":"construct","source":"human"}
+   }
+ }
+diff -ruN original/workflow/stages/construct.py revised/workflow/stages/construct.py
+--- original/workflow/stages/construct.py
++++ revised/workflow/stages/construct.py
+@@ -47,6 +47,9 @@
+     "daily_support_fraction": 0.75,
+     "gits_temperature_factor": 1.00018,
+     "gits_wind_factor": 1.0302,
++    "pressure_tolerance_hpa": 100.0,
++    "rh_max_percent": 105.0,
++    "station_elevation_m": {"EGRIP": 2653.0, "SWISS_CAMP": 1138.0, "DYE2": 2165.0, "GITS": 1887.0},
+ })
+ 
+ VARS = ["TA2", "P", "RH1", "VW2", "DW2"]
+@@ -173,6 +176,36 @@
+     return count >= 2
+ 
+ 
++def isa_pressure_hpa(elevation_m):
++    """International Standard Atmosphere pressure (hPa) at a geometric elevation (m)."""
++    return 1013.25 * (1.0 - 2.25577e-5 * elevation_m) ** 5.25588
++
++
++def plausibility_checks(mapping, station):
++    """v1.1: station-independent plausibility checks on mapped values, applied after every profile's own QC.
++
++    P outside the ISA pressure at the station elevation +/- pressure_tolerance_hpa; RH1 above rh_max_percent;
++    VW2 exactly 0 over >= sustained_hours exact-hour-contiguous records (VW2 and DW2 set missing)."""
++    elevations = P["station_elevation_m"]
++    if station not in elevations:
++        raise ValueError(f"No station elevation for {station!r} in station_elevation_m")
++    p_ref = isa_pressure_hpa(float(elevations[station]))
++    times = sorted(mapping)
++    stuck = sustained_mask(times, lambda t: t, lambda t: mapping[t][0]["VW2"] == 0.0, P["sustained_hours"])
++    stuck_times = {times[i] for i in stuck}
++    for when in times:
++        vals, reasons = mapping[when]
++        reasons = defaultdict(list, {k: list(v) for k, v in reasons.items()})
++        if math.isfinite(vals["P"]) and abs(vals["P"] - p_ref) > P["pressure_tolerance_hpa"]:
++            vals["P"] = math.nan; reasons["P"].append("pressure_outside_isa_tolerance_100_hpa")
++        if math.isfinite(vals["RH1"]) and vals["RH1"] > P["rh_max_percent"]:
++            vals["RH1"] = math.nan; reasons["RH1"].append("rh_above_105_percent")
++        if when in stuck_times:
++            for var in ("VW2", "DW2"):
++                if math.isfinite(vals[var]): vals[var] = math.nan; reasons[var].append("wind_speed_zero_ge_24h")
++        mapping[when] = (vals, reasons)
++
++
+ def add_reason(qc, window, variable, reason, n=1):
+     qc[(window, variable, reason)] += n
+ 
+@@ -339,6 +372,8 @@
+                 if math.isfinite(vals["DW2"]): vals["DW2"] %= 360.0
+                 return vals, {"VW2":["unsupported_channel"]}
+             maps[label] = source_map(rows, toa_time, mapper, label)
++    for w in windows:  # v1.1: the same plausibility checks for every window and profile
++        plausibility_checks(maps[w["label"]], w["station_id"])
+     if len(gits_diagnostics) == 1:
+         diagnostics["gits_alignment"] = next(iter(gits_diagnostics.values()))
+     elif gits_diagnostics:

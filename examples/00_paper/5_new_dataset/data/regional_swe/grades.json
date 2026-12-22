@@ -1,0 +1,1726 @@
+{
+ "nd_nh_swe_2": {
+  "label": "nd_nh_swe_2",
+  "m1": {
+   "level": "L3",
+   "blocking": "L4: independent_environment",
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0",
+     "reason": "34 data files"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1",
+     "reason": "10 valid records"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v6"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2",
+     "reason": "defaults satisfy their constraints"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3",
+     "reason": "data outputs: {'CAN03011880.csv': 'exact', 'CAN03012205.csv': 'exact', 'CAN03012210.csv': 'exact', 'CAN0301222F.csv': 'exact', 'CAN03023720.csv': 'exact', 'CAN03033890.csv': 'exact', 'CAN03050520.csv': 'exact', 'CAN03053520.csv': 'exact', 'CAN03053760.csv': 'exact', 'CAN03062244.csv': 'exact', 'CAN0"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info",
+     "reason": "10 records re-run, none failed"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "independent_environment": {
+     "ok": false,
+     "level": "L4",
+     "reason": "create failed: Channels:\n - conda-forge\nPlatform: linux-aarch64\nCollecting package metadata (repodata.json): ...working... done\nSolving environment: ...working... failed\n\nPackagesNotFoundError: The following packages are not available from current channels:\n\n  - python=3.9.25\n\nCurrent channels:\n\n  -"
+    }
+   },
+   "reproduction": "ok_exact",
+   "regeneration": "run_failed",
+   "regeneration_detail": {
+    "status": "run_failed",
+    "edits": {
+     "config": 0,
+     "code_with_pin": []
+    },
+    "sandbox": "/tmp/regen_ycc3izi5",
+    "output": "/tmp/regen_ycc3izi5/work/edp_out/data",
+    "cause": "other",
+    "perturbation": {
+     "description": "9 stations removed (every fourth by GHCN id from the 2nd); output periods of the others end five snow years earlier, not before the last calibration snow year",
+     "removed": [
+      "CAN03012205",
+      "CAN03033890",
+      "CAN03062244",
+      "CAN03072920",
+      "CAN04015320",
+      "CAN04056240",
+      "CAN04083321",
+      "CAN05040680",
+      "CAN05061376"
+     ],
+     "ends": {
+      "CAN03011880": "1989-08-31",
+      "CAN03012210": "1990-08-31",
+      "CAN0301222F": "2020-08-31",
+      "CAN03023720": "1991-08-31",
+      "CAN03050520": "1990-08-31",
+      "CAN03053520": "1990-08-31",
+      "CAN03053760": "2003-08-31",
+      "CAN03062693": "1991-08-31",
+      "CAN03072658": "1989-08-31",
+      "CAN03072720": "1981-08-31",
+      "CAN03075040": "1980-08-31",
+      "CAN03081680": "1995-08-31",
+      "CAN04010879": "1989-08-31",
+      "CAN04016560": "1989-08-31",
+      "CAN04019035": "1986-08-31",
+      "CAN04028060": "1999-08-31",
+      "CAN04061590": "1999-08-31",
+      "CAN04061861": "1992-08-31",
+      "CAN04075518": "1995-08-31",
+      "CAN05012320": "1987-08-31",
+      "CAN05023222": "1992-08-31",
+      "CAN05031038": "1989-08-31",
+      "CAN05052880": "2013-08-31",
+      "CAN05060600": "2003-08-31",
+      "CAN05061001": "2006-08-31"
+     },
+     "perturbed_dir": "/tmp/perturbed_input_khfrzd_n",
+     "manifests_refreshed": [],
+     "pins": {
+      "c803c0be337d03e3690a8d2ba50f2d67652a02ee7f90020c70f6ca1d473a6e84": "3d727738ae961e87f29c7ad3f7b2d5eb1d5bcae408061f86b269f5cc6a1c745e",
+      "5a563187df0c7a04881e6c3e153415a1e227ee57d32dc3e4d8d5943af6dc633d": "a8e7ca7ded9878e0c75884a13eb159696092dd50f19ece9f1dac2f53f7975296",
+      "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f": "4f25b8043f392ce64b97030bf2f36cef3250cd3acd5edb7587f6d7397a771c7b",
+      "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59": "6ae42e4f1ee788a21eaf7029e45532490a0dd6f55bac3a12421c0a59cac77235",
+      "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242": "fb914e73892a86c89d644a2d92a083e5d0df6565c1a4fb77c79d2db60de44ec4",
+      "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377": "90626a9a262e3aa44d59a63d6bf7fc2a9efa5789cde8757b4011bd5423b6cd2d",
+      "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2": "077440275f176f10d35f95cf34cb6bbbc1c43aa154a0ec39fff1ffbfb6fbbb54",
+      "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df": "00eac5c16db7da0531107292a2285d5309a2d5065e4d723242efdb7a5f318947",
+      "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65": "73ec8e6a27782ead8d01331d0cc7e29fff37a0d39991d0fa8d6cd61c6c039690",
+      "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f": "98cd7f03e855b45cdf2f2d286ab221cce3c9f1354a95540bcdc2f097cfeb5830",
+      "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1": "6ff2b4e703083e3a460b00b802722f555f37b237cb03ef7b3b3311d054b2c276",
+      "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8": "afb74faa03f774788f097c1672553513beb9fed168ff77b963f417c3bc094870",
+      "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e": "4f42a29ac96db7eb62dd6f5de895322f11ba51d81fab59ab7fab7d64a5087df7",
+      "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6": "607be1cca1477b6b3655f9f09cb3cc711f2687f95868aff10c112d3875658411",
+      "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09": "c9dc0fe7e3fb200514cfc3bfbc6f47c01905997c15f4d7e5a7010f0c944442ce",
+      "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b": "421eb84064ae95f94e51403376fef08ef45eebe4a16d240ab76455e9767af938",
+      "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6": "368309105bf310a3627f54ef7d00fbca0dc8a91a4ad5a10d3b1b7a96ef0f035d",
+      "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2": "c3808c879ad8acc4089119c0ca729d7e10a797b83d8a5ac726e2da6da886559b",
+      "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e": "6cd0d09d57153124ef9f050347791540f86f4cbf7ded9ec204aa10fe47c315fd",
+      "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09": "a3628bbf05b5506e12b254bd55c769bc71d8978a3c133540d24a46f6aac65816",
+      "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74": "5f73f2df5f5b0f0c4702e51366d871493d8951a0909589c34b445ceb1c4c7b0b",
+      "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1": "955d4370959aa9995c6a27a83aacc5dfd5317c57ce2a01e005fcf250df18c664",
+      "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae": "5efc81aa12b71ef2e79ed50c00f46057ad73a7f06ef40b27a6d43b07b66446e7",
+      "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8": "730c14db7f0800f6ab235720f6ed9311a1f7e0b073f4fb2c9bd2534ddb518b7d",
+      "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8": "99c5c5ad49046cb9786d8ef3ae940c7c6238c51116087868e1cdcd7ef9d3bb6f",
+      "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e": "82af0d60db8156fce7a7b78d11b20242c1142c18d1e37a84d3aa619cf2bf81e5"
+     }
+    }
+   }
+  },
+  "m2": {
+   "stations_equal": 34,
+   "stations": 34,
+   "all_equal": true,
+   "per_station": {
+    "CAN03011880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012205": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012210": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN0301222F": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03023720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03033890": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03050520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053760": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062244": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062693": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072658": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072920": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03075040": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03081680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04010879": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04015320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04016560": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04019035": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04028060": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04056240": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061590": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061861": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04075518": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04083321": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05012320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05023222": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05031038": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05040680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05052880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05060600": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061001": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061376": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    }
+   }
+  },
+  "m3": {
+   "stations": 34,
+   "obs": 8671,
+   "mae_median": 13.9,
+   "mae_range": [
+    3.18,
+    50.58
+   ],
+   "bias_median": -2.9,
+   "bias_range": [
+    -32.08,
+    13.07
+   ],
+   "per_station": {
+    "CAN03011880": {
+     "n": 237,
+     "mae": 12.4,
+     "bias": 1.41
+    },
+    "CAN03012205": {
+     "n": 142,
+     "mae": 9.68,
+     "bias": 4.93
+    },
+    "CAN03012210": {
+     "n": 216,
+     "mae": 12.56,
+     "bias": 0.8
+    },
+    "CAN0301222F": {
+     "n": 244,
+     "mae": 10.49,
+     "bias": -3.13
+    },
+    "CAN03023720": {
+     "n": 82,
+     "mae": 7.74,
+     "bias": -3.99
+    },
+    "CAN03033890": {
+     "n": 107,
+     "mae": 3.18,
+     "bias": 0.15
+    },
+    "CAN03050520": {
+     "n": 263,
+     "mae": 18.69,
+     "bias": 13.07
+    },
+    "CAN03053520": {
+     "n": 271,
+     "mae": 14.44,
+     "bias": -7.94
+    },
+    "CAN03053760": {
+     "n": 49,
+     "mae": 36.47,
+     "bias": -10.01
+    },
+    "CAN03062244": {
+     "n": 207,
+     "mae": 19.84,
+     "bias": -18.42
+    },
+    "CAN03062693": {
+     "n": 334,
+     "mae": 12.99,
+     "bias": -8.73
+    },
+    "CAN03072658": {
+     "n": 29,
+     "mae": 32.68,
+     "bias": -32.08
+    },
+    "CAN03072720": {
+     "n": 205,
+     "mae": 13.7,
+     "bias": -7.98
+    },
+    "CAN03072920": {
+     "n": 325,
+     "mae": 16.27,
+     "bias": 2.91
+    },
+    "CAN03075040": {
+     "n": 234,
+     "mae": 15.35,
+     "bias": 3.46
+    },
+    "CAN03081680": {
+     "n": 317,
+     "mae": 15.38,
+     "bias": 4.29
+    },
+    "CAN04010879": {
+     "n": 309,
+     "mae": 11.54,
+     "bias": -1.17
+    },
+    "CAN04015320": {
+     "n": 285,
+     "mae": 9.92,
+     "bias": -6.34
+    },
+    "CAN04016560": {
+     "n": 123,
+     "mae": 9.66,
+     "bias": 3.49
+    },
+    "CAN04019035": {
+     "n": 326,
+     "mae": 11.71,
+     "bias": 7.87
+    },
+    "CAN04028060": {
+     "n": 199,
+     "mae": 15.67,
+     "bias": -13.92
+    },
+    "CAN04056240": {
+     "n": 454,
+     "mae": 12.29,
+     "bias": 8.49
+    },
+    "CAN04061590": {
+     "n": 90,
+     "mae": 32.12,
+     "bias": -32.07
+    },
+    "CAN04061861": {
+     "n": 256,
+     "mae": 10.04,
+     "bias": -4.88
+    },
+    "CAN04075518": {
+     "n": 379,
+     "mae": 17.19,
+     "bias": -8.4
+    },
+    "CAN04083321": {
+     "n": 145,
+     "mae": 12.12,
+     "bias": -2.02
+    },
+    "CAN05012320": {
+     "n": 278,
+     "mae": 10.84,
+     "bias": -2.6
+    },
+    "CAN05023222": {
+     "n": 380,
+     "mae": 14.11,
+     "bias": 3.65
+    },
+    "CAN05031038": {
+     "n": 182,
+     "mae": 18.94,
+     "bias": -16.38
+    },
+    "CAN05040680": {
+     "n": 322,
+     "mae": 10.24,
+     "bias": 4.37
+    },
+    "CAN05052880": {
+     "n": 438,
+     "mae": 19.68,
+     "bias": -14.97
+    },
+    "CAN05060600": {
+     "n": 287,
+     "mae": 50.58,
+     "bias": 11.57
+    },
+    "CAN05061001": {
+     "n": 550,
+     "mae": 26.43,
+     "bias": -7.68
+    },
+    "CAN05061376": {
+     "n": 406,
+     "mae": 28.41,
+     "bias": -18.22
+    }
+   }
+  },
+  "supported_run": false
+ },
+ "nd_nh_swe_1": {
+  "label": "nd_nh_swe_1",
+  "m1": {
+   "level": "L3",
+   "blocking": "L4: independent_environment",
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0",
+     "reason": "34 data files"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1",
+     "reason": "9 valid records"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v6"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2",
+     "reason": "defaults satisfy their constraints"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3",
+     "reason": "data outputs: {'stations': 'exact'}"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info",
+     "reason": "9 records re-run, none failed"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "independent_environment": {
+     "ok": false,
+     "level": "L4",
+     "reason": "create failed: Channels:\n - conda-forge\nPlatform: linux-aarch64\nCollecting package metadata (repodata.json): ...working... done\nSolving environment: ...working... failed\n\nPackagesNotFoundError: The following packages are not available from current channels:\n\n  - python=3.9.25\n\nCurrent channels:\n\n  -"
+    }
+   },
+   "reproduction": "ok_exact",
+   "regeneration": "ok_exact",
+   "regeneration_detail": {
+    "status": "ok_exact",
+    "edits": {
+     "config": 0,
+     "code_with_pin": []
+    },
+    "sandbox": "/tmp/regen_fkz0p4t9",
+    "output": "/tmp/regen_fkz0p4t9/work/edp_out/data",
+    "perturbation": {
+     "description": "9 stations removed (every fourth by GHCN id from the 2nd); output periods of the others end five snow years earlier, not before the last calibration snow year",
+     "removed": [
+      "CAN03012205",
+      "CAN03033890",
+      "CAN03062244",
+      "CAN03072920",
+      "CAN04015320",
+      "CAN04056240",
+      "CAN04083321",
+      "CAN05040680",
+      "CAN05061376"
+     ],
+     "ends": {
+      "CAN03011880": "1989-08-31",
+      "CAN03012210": "1990-08-31",
+      "CAN0301222F": "2020-08-31",
+      "CAN03023720": "1991-08-31",
+      "CAN03050520": "1990-08-31",
+      "CAN03053520": "1990-08-31",
+      "CAN03053760": "2003-08-31",
+      "CAN03062693": "1991-08-31",
+      "CAN03072658": "1989-08-31",
+      "CAN03072720": "1981-08-31",
+      "CAN03075040": "1980-08-31",
+      "CAN03081680": "1995-08-31",
+      "CAN04010879": "1989-08-31",
+      "CAN04016560": "1989-08-31",
+      "CAN04019035": "1986-08-31",
+      "CAN04028060": "1999-08-31",
+      "CAN04061590": "1999-08-31",
+      "CAN04061861": "1992-08-31",
+      "CAN04075518": "1995-08-31",
+      "CAN05012320": "1987-08-31",
+      "CAN05023222": "1992-08-31",
+      "CAN05031038": "1989-08-31",
+      "CAN05052880": "2013-08-31",
+      "CAN05060600": "2003-08-31",
+      "CAN05061001": "2006-08-31"
+     },
+     "perturbed_dir": "/tmp/perturbed_input_xcm1ni9l",
+     "manifests_refreshed": [],
+     "pins": {
+      "c803c0be337d03e3690a8d2ba50f2d67652a02ee7f90020c70f6ca1d473a6e84": "3d727738ae961e87f29c7ad3f7b2d5eb1d5bcae408061f86b269f5cc6a1c745e",
+      "5a563187df0c7a04881e6c3e153415a1e227ee57d32dc3e4d8d5943af6dc633d": "a8e7ca7ded9878e0c75884a13eb159696092dd50f19ece9f1dac2f53f7975296",
+      "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f": "4f25b8043f392ce64b97030bf2f36cef3250cd3acd5edb7587f6d7397a771c7b",
+      "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59": "6ae42e4f1ee788a21eaf7029e45532490a0dd6f55bac3a12421c0a59cac77235",
+      "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242": "fb914e73892a86c89d644a2d92a083e5d0df6565c1a4fb77c79d2db60de44ec4",
+      "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377": "90626a9a262e3aa44d59a63d6bf7fc2a9efa5789cde8757b4011bd5423b6cd2d",
+      "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2": "077440275f176f10d35f95cf34cb6bbbc1c43aa154a0ec39fff1ffbfb6fbbb54",
+      "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df": "00eac5c16db7da0531107292a2285d5309a2d5065e4d723242efdb7a5f318947",
+      "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65": "73ec8e6a27782ead8d01331d0cc7e29fff37a0d39991d0fa8d6cd61c6c039690",
+      "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f": "98cd7f03e855b45cdf2f2d286ab221cce3c9f1354a95540bcdc2f097cfeb5830",
+      "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1": "6ff2b4e703083e3a460b00b802722f555f37b237cb03ef7b3b3311d054b2c276",
+      "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8": "afb74faa03f774788f097c1672553513beb9fed168ff77b963f417c3bc094870",
+      "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e": "4f42a29ac96db7eb62dd6f5de895322f11ba51d81fab59ab7fab7d64a5087df7",
+      "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6": "607be1cca1477b6b3655f9f09cb3cc711f2687f95868aff10c112d3875658411",
+      "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09": "c9dc0fe7e3fb200514cfc3bfbc6f47c01905997c15f4d7e5a7010f0c944442ce",
+      "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b": "421eb84064ae95f94e51403376fef08ef45eebe4a16d240ab76455e9767af938",
+      "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6": "368309105bf310a3627f54ef7d00fbca0dc8a91a4ad5a10d3b1b7a96ef0f035d",
+      "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2": "c3808c879ad8acc4089119c0ca729d7e10a797b83d8a5ac726e2da6da886559b",
+      "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e": "6cd0d09d57153124ef9f050347791540f86f4cbf7ded9ec204aa10fe47c315fd",
+      "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09": "a3628bbf05b5506e12b254bd55c769bc71d8978a3c133540d24a46f6aac65816",
+      "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74": "5f73f2df5f5b0f0c4702e51366d871493d8951a0909589c34b445ceb1c4c7b0b",
+      "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1": "955d4370959aa9995c6a27a83aacc5dfd5317c57ce2a01e005fcf250df18c664",
+      "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae": "5efc81aa12b71ef2e79ed50c00f46057ad73a7f06ef40b27a6d43b07b66446e7",
+      "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8": "730c14db7f0800f6ab235720f6ed9311a1f7e0b073f4fb2c9bd2534ddb518b7d",
+      "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8": "99c5c5ad49046cb9786d8ef3ae940c7c6238c51116087868e1cdcd7ef9d3bb6f",
+      "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e": "82af0d60db8156fce7a7b78d11b20242c1142c18d1e37a84d3aa619cf2bf81e5"
+     }
+    },
+    "comparison": {
+     "stations_expected": 25,
+     "stations_regenerated": 25,
+     "removed_still_present": [],
+     "max_abs_diff_mm": 0.0,
+     "differing": {}
+    }
+   }
+  },
+  "m2": {
+   "stations_equal": 34,
+   "stations": 34,
+   "all_equal": true,
+   "per_station": {
+    "CAN03011880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012205": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012210": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN0301222F": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03023720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03033890": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03050520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053760": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062244": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062693": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072658": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072920": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03075040": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03081680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04010879": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04015320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04016560": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04019035": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04028060": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04056240": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061590": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061861": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04075518": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04083321": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05012320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05023222": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05031038": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05040680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05052880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05060600": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061001": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061376": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    }
+   }
+  },
+  "m3": {
+   "stations": 34,
+   "obs": 8671,
+   "mae_median": 13.9,
+   "mae_range": [
+    3.18,
+    50.58
+   ],
+   "bias_median": -2.9,
+   "bias_range": [
+    -32.08,
+    13.07
+   ],
+   "per_station": {
+    "CAN03011880": {
+     "n": 237,
+     "mae": 12.4,
+     "bias": 1.41
+    },
+    "CAN03012205": {
+     "n": 142,
+     "mae": 9.68,
+     "bias": 4.93
+    },
+    "CAN03012210": {
+     "n": 216,
+     "mae": 12.56,
+     "bias": 0.8
+    },
+    "CAN0301222F": {
+     "n": 244,
+     "mae": 10.49,
+     "bias": -3.13
+    },
+    "CAN03023720": {
+     "n": 82,
+     "mae": 7.74,
+     "bias": -3.99
+    },
+    "CAN03033890": {
+     "n": 107,
+     "mae": 3.18,
+     "bias": 0.15
+    },
+    "CAN03050520": {
+     "n": 263,
+     "mae": 18.69,
+     "bias": 13.07
+    },
+    "CAN03053520": {
+     "n": 271,
+     "mae": 14.44,
+     "bias": -7.94
+    },
+    "CAN03053760": {
+     "n": 49,
+     "mae": 36.47,
+     "bias": -10.01
+    },
+    "CAN03062244": {
+     "n": 207,
+     "mae": 19.84,
+     "bias": -18.42
+    },
+    "CAN03062693": {
+     "n": 334,
+     "mae": 12.99,
+     "bias": -8.73
+    },
+    "CAN03072658": {
+     "n": 29,
+     "mae": 32.68,
+     "bias": -32.08
+    },
+    "CAN03072720": {
+     "n": 205,
+     "mae": 13.7,
+     "bias": -7.98
+    },
+    "CAN03072920": {
+     "n": 325,
+     "mae": 16.27,
+     "bias": 2.91
+    },
+    "CAN03075040": {
+     "n": 234,
+     "mae": 15.35,
+     "bias": 3.46
+    },
+    "CAN03081680": {
+     "n": 317,
+     "mae": 15.38,
+     "bias": 4.29
+    },
+    "CAN04010879": {
+     "n": 309,
+     "mae": 11.54,
+     "bias": -1.17
+    },
+    "CAN04015320": {
+     "n": 285,
+     "mae": 9.92,
+     "bias": -6.34
+    },
+    "CAN04016560": {
+     "n": 123,
+     "mae": 9.66,
+     "bias": 3.49
+    },
+    "CAN04019035": {
+     "n": 326,
+     "mae": 11.71,
+     "bias": 7.87
+    },
+    "CAN04028060": {
+     "n": 199,
+     "mae": 15.67,
+     "bias": -13.92
+    },
+    "CAN04056240": {
+     "n": 454,
+     "mae": 12.29,
+     "bias": 8.49
+    },
+    "CAN04061590": {
+     "n": 90,
+     "mae": 32.12,
+     "bias": -32.07
+    },
+    "CAN04061861": {
+     "n": 256,
+     "mae": 10.04,
+     "bias": -4.88
+    },
+    "CAN04075518": {
+     "n": 379,
+     "mae": 17.19,
+     "bias": -8.4
+    },
+    "CAN04083321": {
+     "n": 145,
+     "mae": 12.12,
+     "bias": -2.02
+    },
+    "CAN05012320": {
+     "n": 278,
+     "mae": 10.84,
+     "bias": -2.6
+    },
+    "CAN05023222": {
+     "n": 380,
+     "mae": 14.11,
+     "bias": 3.65
+    },
+    "CAN05031038": {
+     "n": 182,
+     "mae": 18.94,
+     "bias": -16.38
+    },
+    "CAN05040680": {
+     "n": 322,
+     "mae": 10.24,
+     "bias": 4.37
+    },
+    "CAN05052880": {
+     "n": 438,
+     "mae": 19.68,
+     "bias": -14.97
+    },
+    "CAN05060600": {
+     "n": 287,
+     "mae": 50.58,
+     "bias": 11.57
+    },
+    "CAN05061001": {
+     "n": 550,
+     "mae": 26.43,
+     "bias": -7.68
+    },
+    "CAN05061376": {
+     "n": 406,
+     "mae": 28.41,
+     "bias": -18.22
+    }
+   }
+  },
+  "supported_run": true
+ },
+ "nd_nh_swe_3": {
+  "label": "nd_nh_swe_3",
+  "m1": {
+   "level": "L4",
+   "blocking": null,
+   "checks": {
+    "data": {
+     "ok": true,
+     "level": "L0",
+     "reason": "34 data files"
+    },
+    "product_readme": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "quality_report": {
+     "ok": true,
+     "level": "L1",
+     "reason": "ok"
+    },
+    "evidence_records": {
+     "ok": true,
+     "level": "L1",
+     "reason": "9 valid records"
+    },
+    "io_spec_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "pipeline_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "decisions_schema": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "template_run.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v6"
+    },
+    "template_edp_io.py": {
+     "ok": true,
+     "level": "L2",
+     "reason": "identical to released library template v2"
+    },
+    "stages": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "params_defaults": {
+     "ok": true,
+     "level": "L2",
+     "reason": "defaults satisfy their constraints"
+    },
+    "sample_present": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "no_absolute_paths": {
+     "ok": true,
+     "level": "L2",
+     "reason": "ok"
+    },
+    "product_paths": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "full_reproduction": {
+     "ok": true,
+     "level": "L3",
+     "reason": "data outputs: {'CAN03011880.csv': 'exact', 'CAN03012205.csv': 'exact', 'CAN03012210.csv': 'exact', 'CAN0301222F.csv': 'exact', 'CAN03023720.csv': 'exact', 'CAN03033890.csv': 'exact', 'CAN03050520.csv': 'exact', 'CAN03053520.csv': 'exact', 'CAN03053760.csv': 'exact', 'CAN03062244.csv': 'exact', 'CAN0"
+    },
+    "evidence_rerun": {
+     "ok": true,
+     "level": "info",
+     "reason": "9 records re-run, none failed"
+    },
+    "run_warnings": {
+     "ok": true,
+     "level": "info",
+     "reason": "none"
+    },
+    "independent_environment": {
+     "ok": true,
+     "level": "L4",
+     "reason": "built from environment.yml (python=3.11, 2 conda and 0 pip packages)"
+    },
+    "independent_reproduction": {
+     "ok": true,
+     "level": "L4",
+     "reason": "data outputs: {'CAN03011880.csv': 'exact', 'CAN03012205.csv': 'exact', 'CAN03012210.csv': 'exact', 'CAN0301222F.csv': 'exact', 'CAN03023720.csv': 'exact', 'CAN03033890.csv': 'exact', 'CAN03050520.csv': 'exact', 'CAN03053520.csv': 'exact', 'CAN03053760.csv': 'exact', 'CAN03062244.csv': 'exact', 'CAN0"
+    },
+    "input_checksums": {
+     "ok": true,
+     "level": "L4",
+     "reason": "declared input checksums match"
+    },
+    "independent_evidence": {
+     "ok": true,
+     "level": "L4",
+     "reason": "9 evidence records reproduced with the same status, none failed"
+    },
+    "sample_check": {
+     "ok": true,
+     "level": "L4",
+     "reason": "ok"
+    },
+    "changed_support": {
+     "ok": false,
+     "level": "info",
+     "reason": "sample not declared locality-preserving"
+    }
+   },
+   "reproduction": "ok_exact",
+   "regeneration": "run_failed",
+   "regeneration_detail": {
+    "status": "run_failed",
+    "edits": {
+     "config": 0,
+     "code_with_pin": []
+    },
+    "sandbox": "/tmp/regen_9inf1w84",
+    "output": "/tmp/regen_9inf1w84/work/edp_out/data",
+    "cause": "other",
+    "perturbation": {
+     "description": "9 stations removed (every fourth by GHCN id from the 2nd); output periods of the others end five snow years earlier, not before the last calibration snow year",
+     "removed": [
+      "CAN03012205",
+      "CAN03033890",
+      "CAN03062244",
+      "CAN03072920",
+      "CAN04015320",
+      "CAN04056240",
+      "CAN04083321",
+      "CAN05040680",
+      "CAN05061376"
+     ],
+     "ends": {
+      "CAN03011880": "1989-08-31",
+      "CAN03012210": "1990-08-31",
+      "CAN0301222F": "2020-08-31",
+      "CAN03023720": "1991-08-31",
+      "CAN03050520": "1990-08-31",
+      "CAN03053520": "1990-08-31",
+      "CAN03053760": "2003-08-31",
+      "CAN03062693": "1991-08-31",
+      "CAN03072658": "1989-08-31",
+      "CAN03072720": "1981-08-31",
+      "CAN03075040": "1980-08-31",
+      "CAN03081680": "1995-08-31",
+      "CAN04010879": "1989-08-31",
+      "CAN04016560": "1989-08-31",
+      "CAN04019035": "1986-08-31",
+      "CAN04028060": "1999-08-31",
+      "CAN04061590": "1999-08-31",
+      "CAN04061861": "1992-08-31",
+      "CAN04075518": "1995-08-31",
+      "CAN05012320": "1987-08-31",
+      "CAN05023222": "1992-08-31",
+      "CAN05031038": "1989-08-31",
+      "CAN05052880": "2013-08-31",
+      "CAN05060600": "2003-08-31",
+      "CAN05061001": "2006-08-31"
+     },
+     "perturbed_dir": "/tmp/perturbed_input_of7l6iwb",
+     "manifests_refreshed": [],
+     "pins": {
+      "c803c0be337d03e3690a8d2ba50f2d67652a02ee7f90020c70f6ca1d473a6e84": "3d727738ae961e87f29c7ad3f7b2d5eb1d5bcae408061f86b269f5cc6a1c745e",
+      "5a563187df0c7a04881e6c3e153415a1e227ee57d32dc3e4d8d5943af6dc633d": "a8e7ca7ded9878e0c75884a13eb159696092dd50f19ece9f1dac2f53f7975296",
+      "973ad0ae6aaeff63fcd7fe77ffb551dab5add4b18733f4d9dac0d10078af284f": "4f25b8043f392ce64b97030bf2f36cef3250cd3acd5edb7587f6d7397a771c7b",
+      "caf208df182fd201766523b65b57bfeb95c44ed4b35285ae269dc8a44823bd59": "6ae42e4f1ee788a21eaf7029e45532490a0dd6f55bac3a12421c0a59cac77235",
+      "e08124412c77985a0634fb584fc79b20b2a1473f0fd19258ec216caf37f4f242": "fb914e73892a86c89d644a2d92a083e5d0df6565c1a4fb77c79d2db60de44ec4",
+      "751222c425ef257a3932e8b563435259ee32e2a371e4d4c4ec220f872a820377": "90626a9a262e3aa44d59a63d6bf7fc2a9efa5789cde8757b4011bd5423b6cd2d",
+      "793937d51ba9085a0791bc09a2483eb3cfa9c690424a831fea951fce5a1149e2": "077440275f176f10d35f95cf34cb6bbbc1c43aa154a0ec39fff1ffbfb6fbbb54",
+      "fd732288d9747dca2ec7c427aab08504887c6fe8ae9ca711c4b1d9805ae165df": "00eac5c16db7da0531107292a2285d5309a2d5065e4d723242efdb7a5f318947",
+      "fa5753818f6d619cd184f12909526f41b44d2d25b70ba7e7079cf6b06727fb65": "73ec8e6a27782ead8d01331d0cc7e29fff37a0d39991d0fa8d6cd61c6c039690",
+      "46c6bc59a1abe2748a3f11116f81cf41f57cc5960831a836b0374972a9cacc2f": "98cd7f03e855b45cdf2f2d286ab221cce3c9f1354a95540bcdc2f097cfeb5830",
+      "959094b9a232a3b51861c83a0d65eb27249616667385b59d524ea1abf7f3ddc1": "6ff2b4e703083e3a460b00b802722f555f37b237cb03ef7b3b3311d054b2c276",
+      "ed98b4054387727af80be1e19f325cf29b1a193f658066a266e99ad771d2fdd8": "afb74faa03f774788f097c1672553513beb9fed168ff77b963f417c3bc094870",
+      "8d57ce94c90fd90a7024623277f11bb244c52172eff7b110b25ed8b3c902cc3e": "4f42a29ac96db7eb62dd6f5de895322f11ba51d81fab59ab7fab7d64a5087df7",
+      "d027feebfceef5244716fab8aa23479ae8fe32a2c1cf7c88fc5fad9c1d297da6": "607be1cca1477b6b3655f9f09cb3cc711f2687f95868aff10c112d3875658411",
+      "21d210ab2882a97b285693ad4d918d3f6bb9a1af0cb4dd45fd06ef313179ab09": "c9dc0fe7e3fb200514cfc3bfbc6f47c01905997c15f4d7e5a7010f0c944442ce",
+      "7fc5ca15d232d7ffb43dfe5aa227ae3d8cca54021076e42f484299d774b3956b": "421eb84064ae95f94e51403376fef08ef45eebe4a16d240ab76455e9767af938",
+      "03025bd084b200cd4e2b3a6503389a80f2a6518eff5e712e51351ca70673b9a6": "368309105bf310a3627f54ef7d00fbca0dc8a91a4ad5a10d3b1b7a96ef0f035d",
+      "416e24077c805af6952af461177cf68b733bbb0e1ab47f9ded234804e79baad2": "c3808c879ad8acc4089119c0ca729d7e10a797b83d8a5ac726e2da6da886559b",
+      "bdc269fb6a075af36cd628cd4c092ca820f2925ebc7b0024f3512cbbbd51257e": "6cd0d09d57153124ef9f050347791540f86f4cbf7ded9ec204aa10fe47c315fd",
+      "e03f55ca0545fe33440cd1a70d077758873ec7348e8efcbb73f625d3f6d60c09": "a3628bbf05b5506e12b254bd55c769bc71d8978a3c133540d24a46f6aac65816",
+      "6c0865db8c0e37ac485b3c11ea19cfcb306e0b7b1f02ffdbcf270467f7e80f74": "5f73f2df5f5b0f0c4702e51366d871493d8951a0909589c34b445ceb1c4c7b0b",
+      "993942472404137b77c94e0c47865699a4e1e992f31ae135822eda92feacb7d1": "955d4370959aa9995c6a27a83aacc5dfd5317c57ce2a01e005fcf250df18c664",
+      "3ee8b8fe06855711990b98f7756427d10f40f0b8a35406b308d9969ff7e9a3ae": "5efc81aa12b71ef2e79ed50c00f46057ad73a7f06ef40b27a6d43b07b66446e7",
+      "91ec9cf2f9784ceb13a4f45bf4bebeafd494272fa35b8da47ebf4aead275a0b8": "730c14db7f0800f6ab235720f6ed9311a1f7e0b073f4fb2c9bd2534ddb518b7d",
+      "ed30c7da23ee9c5ed05b17f526baa538b93be022a141283b55d2864bde50acb8": "99c5c5ad49046cb9786d8ef3ae940c7c6238c51116087868e1cdcd7ef9d3bb6f",
+      "e5012f97d73332ea268d3f4c93c5055bebec0b86cc2ae5246f6364f2e6b97d3e": "82af0d60db8156fce7a7b78d11b20242c1142c18d1e37a84d3aa619cf2bf81e5"
+     }
+    }
+   }
+  },
+  "m2": {
+   "stations_equal": 34,
+   "stations": 34,
+   "all_equal": true,
+   "per_station": {
+    "CAN03011880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012205": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03012210": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN0301222F": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03023720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03033890": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03050520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053520": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03053760": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062244": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03062693": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072658": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072720": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03072920": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03075040": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN03081680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04010879": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04015320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04016560": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04019035": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04028060": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04056240": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061590": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04061861": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04075518": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN04083321": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05012320": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05023222": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05031038": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05040680": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05052880": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05060600": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061001": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    },
+    "CAN05061376": {
+     "status": "equal",
+     "max_abs_diff_mm": 0.0,
+     "prepared": "same"
+    }
+   }
+  },
+  "m3": {
+   "stations": 34,
+   "obs": 8671,
+   "mae_median": 13.9,
+   "mae_range": [
+    3.18,
+    50.58
+   ],
+   "bias_median": -2.9,
+   "bias_range": [
+    -32.08,
+    13.07
+   ],
+   "per_station": {
+    "CAN03011880": {
+     "n": 237,
+     "mae": 12.4,
+     "bias": 1.41
+    },
+    "CAN03012205": {
+     "n": 142,
+     "mae": 9.68,
+     "bias": 4.93
+    },
+    "CAN03012210": {
+     "n": 216,
+     "mae": 12.56,
+     "bias": 0.8
+    },
+    "CAN0301222F": {
+     "n": 244,
+     "mae": 10.49,
+     "bias": -3.13
+    },
+    "CAN03023720": {
+     "n": 82,
+     "mae": 7.74,
+     "bias": -3.99
+    },
+    "CAN03033890": {
+     "n": 107,
+     "mae": 3.18,
+     "bias": 0.15
+    },
+    "CAN03050520": {
+     "n": 263,
+     "mae": 18.69,
+     "bias": 13.07
+    },
+    "CAN03053520": {
+     "n": 271,
+     "mae": 14.44,
+     "bias": -7.94
+    },
+    "CAN03053760": {
+     "n": 49,
+     "mae": 36.47,
+     "bias": -10.01
+    },
+    "CAN03062244": {
+     "n": 207,
+     "mae": 19.84,
+     "bias": -18.42
+    },
+    "CAN03062693": {
+     "n": 334,
+     "mae": 12.99,
+     "bias": -8.73
+    },
+    "CAN03072658": {
+     "n": 29,
+     "mae": 32.68,
+     "bias": -32.08
+    },
+    "CAN03072720": {
+     "n": 205,
+     "mae": 13.7,
+     "bias": -7.98
+    },
+    "CAN03072920": {
+     "n": 325,
+     "mae": 16.27,
+     "bias": 2.91
+    },
+    "CAN03075040": {
+     "n": 234,
+     "mae": 15.35,
+     "bias": 3.46
+    },
+    "CAN03081680": {
+     "n": 317,
+     "mae": 15.38,
+     "bias": 4.29
+    },
+    "CAN04010879": {
+     "n": 309,
+     "mae": 11.54,
+     "bias": -1.17
+    },
+    "CAN04015320": {
+     "n": 285,
+     "mae": 9.92,
+     "bias": -6.34
+    },
+    "CAN04016560": {
+     "n": 123,
+     "mae": 9.66,
+     "bias": 3.49
+    },
+    "CAN04019035": {
+     "n": 326,
+     "mae": 11.71,
+     "bias": 7.87
+    },
+    "CAN04028060": {
+     "n": 199,
+     "mae": 15.67,
+     "bias": -13.92
+    },
+    "CAN04056240": {
+     "n": 454,
+     "mae": 12.29,
+     "bias": 8.49
+    },
+    "CAN04061590": {
+     "n": 90,
+     "mae": 32.12,
+     "bias": -32.07
+    },
+    "CAN04061861": {
+     "n": 256,
+     "mae": 10.04,
+     "bias": -4.88
+    },
+    "CAN04075518": {
+     "n": 379,
+     "mae": 17.19,
+     "bias": -8.4
+    },
+    "CAN04083321": {
+     "n": 145,
+     "mae": 12.12,
+     "bias": -2.02
+    },
+    "CAN05012320": {
+     "n": 278,
+     "mae": 10.84,
+     "bias": -2.6
+    },
+    "CAN05023222": {
+     "n": 380,
+     "mae": 14.11,
+     "bias": 3.65
+    },
+    "CAN05031038": {
+     "n": 182,
+     "mae": 18.94,
+     "bias": -16.38
+    },
+    "CAN05040680": {
+     "n": 322,
+     "mae": 10.24,
+     "bias": 4.37
+    },
+    "CAN05052880": {
+     "n": 438,
+     "mae": 19.68,
+     "bias": -14.97
+    },
+    "CAN05060600": {
+     "n": 287,
+     "mae": 50.58,
+     "bias": 11.57
+    },
+    "CAN05061001": {
+     "n": 550,
+     "mae": 26.43,
+     "bias": -7.68
+    },
+    "CAN05061376": {
+     "n": 406,
+     "mae": 28.41,
+     "bias": -18.22
+    }
+   }
+  },
+  "supported_run": false
+ },
+ "m4": {
+  "stations_identical": 34,
+  "stations": 34,
+  "per_station": {
+   "CAN03011880": "identical",
+   "CAN03012205": "identical",
+   "CAN03012210": "identical",
+   "CAN0301222F": "identical",
+   "CAN03023720": "identical",
+   "CAN03033890": "identical",
+   "CAN03050520": "identical",
+   "CAN03053520": "identical",
+   "CAN03053760": "identical",
+   "CAN03062244": "identical",
+   "CAN03062693": "identical",
+   "CAN03072658": "identical",
+   "CAN03072720": "identical",
+   "CAN03072920": "identical",
+   "CAN03075040": "identical",
+   "CAN03081680": "identical",
+   "CAN04010879": "identical",
+   "CAN04015320": "identical",
+   "CAN04016560": "identical",
+   "CAN04019035": "identical",
+   "CAN04028060": "identical",
+   "CAN04056240": "identical",
+   "CAN04061590": "identical",
+   "CAN04061861": "identical",
+   "CAN04075518": "identical",
+   "CAN04083321": "identical",
+   "CAN05012320": "identical",
+   "CAN05023222": "identical",
+   "CAN05031038": "identical",
+   "CAN05040680": "identical",
+   "CAN05052880": "identical",
+   "CAN05060600": "identical",
+   "CAN05061001": "identical",
+   "CAN05061376": "identical"
+  }
+ }
+}

@@ -1,0 +1,402 @@
+{
+ "common_pairs": 1689,
+ "heldout_pairs": 1817,
+ "scores": {
+  "sd_nh_swe_1": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 117,
+   "false_alarms": 94,
+   "spearman_median": 0.76,
+   "spearman_q25_q75": [
+    0.64,
+    0.84
+   ],
+   "rmse_median": 0.71,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.78,
+    "mar1": 0.79
+   },
+   "sign_agreement": 0.751,
+   "spearman_median_exact": 0.756055003878079
+  },
+  "sd_nh_swe_2": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 111,
+   "false_alarms": 99,
+   "spearman_median": 0.76,
+   "spearman_q25_q75": [
+    0.64,
+    0.84
+   ],
+   "rmse_median": 0.73,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.78,
+    "mar1": 0.79
+   },
+   "sign_agreement": 0.777,
+   "spearman_median_exact": 0.7593495795798323
+  },
+  "sd_nh_swe_3": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 121,
+   "false_alarms": 98,
+   "spearman_median": 0.76,
+   "spearman_q25_q75": [
+    0.63,
+    0.84
+   ],
+   "rmse_median": 0.71,
+   "by_target": {
+    "apr1": 0.7,
+    "feb1": 0.78,
+    "mar1": 0.81
+   },
+   "sign_agreement": 0.75,
+   "spearman_median_exact": 0.7592094536057933
+  },
+  "ns_nh_swe_1": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 126,
+   "false_alarms": 97,
+   "spearman_median": 0.71,
+   "spearman_q25_q75": [
+    0.61,
+    0.83
+   ],
+   "rmse_median": 0.74,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.76,
+    "mar1": 0.72
+   },
+   "sign_agreement": 0.744,
+   "spearman_median_exact": 0.7083806151583425
+  },
+  "ns_nh_swe_2": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 111,
+   "false_alarms": 73,
+   "spearman_median": 0.71,
+   "spearman_q25_q75": [
+    0.61,
+    0.83
+   ],
+   "rmse_median": 0.78,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.75,
+    "mar1": 0.72
+   },
+   "sign_agreement": 0.759,
+   "spearman_median_exact": 0.7083806151583425
+  },
+  "ns_nh_swe_3": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 124,
+   "false_alarms": 94,
+   "spearman_median": 0.71,
+   "spearman_q25_q75": [
+    0.61,
+    0.83
+   ],
+   "rmse_median": 0.75,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.75,
+    "mar1": 0.72
+   },
+   "sign_agreement": 0.755,
+   "spearman_median_exact": 0.7083806151583425
+  },
+  "nh_swe_unchanged": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 113,
+   "false_alarms": 98,
+   "spearman_median": 0.73,
+   "spearman_q25_q75": [
+    0.6,
+    0.83
+   ],
+   "rmse_median": 0.71,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.79,
+    "mar1": 0.75
+   },
+   "sign_agreement": 0.739,
+   "spearman_median_exact": 0.7281162015824785
+  },
+  "snow_depth_only": {
+   "pairs": 1689,
+   "pairs_possible": 1689,
+   "station_targets": 98,
+   "drought_years_observed": 282,
+   "detected": 130,
+   "false_alarms": 98,
+   "spearman_median": 0.71,
+   "spearman_q25_q75": [
+    0.61,
+    0.83
+   ],
+   "rmse_median": 0.73,
+   "by_target": {
+    "apr1": 0.69,
+    "feb1": 0.75,
+    "mar1": 0.72
+   },
+   "sign_agreement": 0.739,
+   "spearman_median_exact": 0.7083806151583425
+  }
+ },
+ "permutation": {
+  "diff": 0.0498240638628924,
+  "p": 0.05
+ },
+ "merra2_common": {
+  "triples": 914,
+  "merra2": {
+   "pairs": 914,
+   "pairs_possible": 914,
+   "station_targets": 75,
+   "drought_years_observed": 184,
+   "detected": 52,
+   "false_alarms": 43,
+   "spearman_median": 0.6,
+   "spearman_q25_q75": [
+    0.4,
+    0.74
+   ],
+   "rmse_median": 0.94,
+   "by_target": {
+    "apr1": 0.54,
+    "feb1": 0.49,
+    "mar1": 0.67
+   }
+  },
+  "runs": {
+   "sd_nh_swe_1": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 78,
+     "false_alarms": 69,
+     "spearman_median": 0.68,
+     "spearman_q25_q75": [
+      0.48,
+      0.83
+     ],
+     "rmse_median": 0.77,
+     "by_target": {
+      "apr1": 0.55,
+      "feb1": 0.68,
+      "mar1": 0.75
+     }
+    },
+    "better": 46,
+    "worse": 24,
+    "station_dates": 75,
+    "wilcoxon_p": 0.0032
+   },
+   "sd_nh_swe_2": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 80,
+     "false_alarms": 71,
+     "spearman_median": 0.69,
+     "spearman_q25_q75": [
+      0.48,
+      0.83
+     ],
+     "rmse_median": 0.77,
+     "by_target": {
+      "apr1": 0.61,
+      "feb1": 0.69,
+      "mar1": 0.75
+     }
+    },
+    "better": 46,
+    "worse": 24,
+    "station_dates": 75,
+    "wilcoxon_p": 0.0029
+   },
+   "sd_nh_swe_3": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 83,
+     "false_alarms": 74,
+     "spearman_median": 0.7,
+     "spearman_q25_q75": [
+      0.45,
+      0.83
+     ],
+     "rmse_median": 0.76,
+     "by_target": {
+      "apr1": 0.61,
+      "feb1": 0.68,
+      "mar1": 0.81
+     }
+    },
+    "better": 46,
+    "worse": 24,
+    "station_dates": 75,
+    "wilcoxon_p": 0.001
+   },
+   "ns_nh_swe_1": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 88,
+     "false_alarms": 70,
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.42,
+      0.77
+     ],
+     "rmse_median": 0.84,
+     "by_target": {
+      "apr1": 0.51,
+      "feb1": 0.58,
+      "mar1": 0.65
+     }
+    },
+    "better": 42,
+    "worse": 31,
+    "station_dates": 75,
+    "wilcoxon_p": 0.4464
+   },
+   "ns_nh_swe_2": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 82,
+     "false_alarms": 51,
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.42,
+      0.77
+     ],
+     "rmse_median": 0.76,
+     "by_target": {
+      "apr1": 0.51,
+      "feb1": 0.58,
+      "mar1": 0.65
+     }
+    },
+    "better": 42,
+    "worse": 31,
+    "station_dates": 75,
+    "wilcoxon_p": 0.4464
+   },
+   "ns_nh_swe_3": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 86,
+     "false_alarms": 67,
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.42,
+      0.77
+     ],
+     "rmse_median": 0.81,
+     "by_target": {
+      "apr1": 0.51,
+      "feb1": 0.58,
+      "mar1": 0.65
+     }
+    },
+    "better": 42,
+    "worse": 31,
+    "station_dates": 75,
+    "wilcoxon_p": 0.4464
+   },
+   "nh_swe_unchanged": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 77,
+     "false_alarms": 73,
+     "spearman_median": 0.66,
+     "spearman_q25_q75": [
+      0.45,
+      0.77
+     ],
+     "rmse_median": 0.79,
+     "by_target": {
+      "apr1": 0.52,
+      "feb1": 0.68,
+      "mar1": 0.71
+     }
+    },
+    "better": 40,
+    "worse": 29,
+    "station_dates": 75,
+    "wilcoxon_p": 0.0778
+   },
+   "snow_depth_only": {
+    "score": {
+     "pairs": 914,
+     "pairs_possible": 914,
+     "station_targets": 75,
+     "drought_years_observed": 184,
+     "detected": 90,
+     "false_alarms": 72,
+     "spearman_median": 0.6,
+     "spearman_q25_q75": [
+      0.42,
+      0.77
+     ],
+     "rmse_median": 0.84,
+     "by_target": {
+      "apr1": 0.51,
+      "feb1": 0.58,
+      "mar1": 0.65
+     }
+    },
+    "better": 42,
+    "worse": 31,
+    "station_dates": 75,
+    "wilcoxon_p": 0.4431
+   }
+  }
+ }
+}

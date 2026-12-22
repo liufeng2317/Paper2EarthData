@@ -1,0 +1,15 @@
+{
+  "schema_version": "geofon.v03.event_subset.v1",
+  "case_id": "solid_earth/geofon_energy_magnitude_catalog_v07",
+  "case_version": "v0.7",
+  "target": "13-event bounded reconstruction of the GEOFON energy-magnitude workflow on unconsumed 2021-2023 events",
+  "author_replay_0_6": ["gfz2021ykge", "gfz2022atdz", "gfz2022jsxr", "gfz2022oogo"],
+  "b08_0_8": ["gfz2021ykge", "gfz2022atdz", "gfz2022jsxr", "gfz2022oogo", "gfz2022shod", "gfz2022skgc"],
+  "b10_1_0": ["gfz2022sovf", "gfz2022uoko", "gfz2022wcnj", "gfz2022wpnl", "gfz2023antj", "gfz2023bfnq", "gfz2023cnwr"],
+  "working_set": [
+    "gfz2021ykge", "gfz2022atdz", "gfz2022jsxr", "gfz2022oogo", "gfz2022shod", "gfz2022skgc", "gfz2022sovf", "gfz2022uoko", "gfz2022wcnj", "gfz2022wpnl", "gfz2023antj", "gfz2023bfnq", "gfz2023cnwr"
+  ],
+  "reserve": ["gfz2023coos", "gfz2023dswx", "gfz2023ffhb"],
+  "anti_join": {"consumed_v01_v02_count": 8, "overlap_count": 0},
+  "source_boundary": "GEOFON/FDSN event, station and MiniSEED response bytes are public A; author GEOFON Me archive is private C; IRIS EQEnergy HF/BB products are private B. B partitions may use the same event IDs as C because independence is by source/processing branch, not a spatial or event anti-join claim."
+}

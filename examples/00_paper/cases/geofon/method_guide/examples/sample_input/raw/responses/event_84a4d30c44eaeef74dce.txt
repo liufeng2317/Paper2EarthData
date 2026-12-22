@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2023bfnq|2023-01-18T06:06:14.38|2.719|127.048|41.1|||GFZ|gfz2023bfnq|Mw|6.98||Northern Molucca Sea|

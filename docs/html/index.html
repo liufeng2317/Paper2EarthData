@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Paper2EarthData | Paper2EarthData</title>
+<style>
+:root {
+  --bg: #ffffff; --fg: #1f2328; --muted: #59636e; --border: #d1d9e0; --nav-bg: #f6f8fa;
+  --code-bg: #f3f4f6; --link: #0b5c66; --accent: #1b6f78; --row: #fafbfc;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1419; --fg: #e6e8eb; --muted: #9aa4af; --border: #30363d; --nav-bg: #151b23;
+    --code-bg: #1c2229; --link: #6cc4cc; --accent: #6cc4cc; --row: #131920;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 16px; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; line-height: 1.6;
+  display: flex; min-height: 100vh;
+}
+nav {
+  width: 15rem; flex: 0 0 15rem; background: var(--nav-bg); border-right: 1px solid var(--border);
+  padding: 1.5rem 1rem; position: sticky; top: 0; height: 100vh; overflow-y: auto;
+}
+nav .brand { font-weight: 700; font-size: 1.05rem; margin: 0 0 1rem 0.5rem; color: var(--fg); }
+nav ul { list-style: none; margin: 0; padding: 0; }
+nav li a {
+  display: block; padding: 0.35rem 0.5rem; border-radius: 6px; color: var(--fg); text-decoration: none;
+  font-size: 0.95rem;
+}
+nav li a:hover { background: var(--code-bg); }
+nav li a.current { background: var(--accent); color: var(--bg); font-weight: 600; }
+main { flex: 1 1 auto; min-width: 0; padding: 2rem 3rem 4rem; }
+article { max-width: 60rem; }
+h1, h2, h3, h4 { line-height: 1.25; margin: 1.8em 0 0.6em; }
+h1 { font-size: 2rem; margin-top: 0; padding-bottom: 0.3em; border-bottom: 1px solid var(--border); }
+h2 { font-size: 1.45rem; padding-bottom: 0.25em; border-bottom: 1px solid var(--border); }
+h3 { font-size: 1.15rem; }
+p, ul, ol { margin: 0 0 1em; }
+li { margin: 0.2em 0; }
+a { color: var(--link); }
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; font-size: 0.88em;
+  background: var(--code-bg); padding: 0.1em 0.35em; border-radius: 4px;
+}
+pre {
+  background: var(--code-bg); border: 1px solid var(--border); border-radius: 6px; padding: 0.9rem 1rem;
+  overflow-x: auto; line-height: 1.45;
+}
+pre code { background: none; padding: 0; font-size: 0.85em; }
+.table-wrap { overflow-x: auto; margin: 0 0 1.2em; }
+table { border-collapse: collapse; font-size: 0.9rem; min-width: 50%; }
+th, td { border: 1px solid var(--border); padding: 0.4rem 0.65rem; text-align: left; vertical-align: top; }
+th { background: var(--nav-bg); font-weight: 600; }
+tbody tr:nth-child(even) { background: var(--row); }
+footer { margin-top: 3rem; color: var(--muted); font-size: 0.85rem; }
+@media (max-width: 52rem) {
+  body { display: block; }
+  nav { width: auto; height: auto; position: static; border-right: none; border-bottom: 1px solid var(--border); }
+  nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+  main { padding: 1.25rem 1rem 3rem; }
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="brand">Paper2EarthData</div>
+<ul>
+<li><a href="index.html" class="current" aria-current="page">Paper2EarthData</a></li>
+<li><a href="cases.html">Datasets</a></li>
+<li><a href="reproduce.html">Reproducing the paper</a></li>
+</ul>
+</nav>
+<main>
+<article>
+<h1 id="paper2earthdata">Paper2EarthData</h1>
+<p>Code and data accompanying the paper <em>AI agents turn Earth science dataset papers into executable data products</em>.</p>
+<p>Paper2EarthData turns a published Earth-science dataset into an executable data product: the data together with the workflow that produces them, its software environment and its validation records, under a set of reproducibility rules (the product contract). A general coding agent builds the product from the dataset article and its input data and revises it until the checks pass. Verified products can be called through the Model Context Protocol (MCP) to extend a dataset, or compiled into method guides to build a new one.</p>
+<h2 id="quick-start">Quick start</h2>
+<pre><code class="language-bash">pip install -e &quot;.[data]&quot;
+paper2earthdata check examples/01_paper2earthdata_case/product --input examples/01_paper2earthdata_case/input/data
+</code></pre>
+<p>The check reruns the example product (daily snow water equivalent at Kühtai) from its input and reports its level (L3) in about a minute. <a href="../../examples/01_paper2earthdata_case/README.md"><code>examples/01_paper2earthdata_case/</code></a> walks through every step, from the dataset paper and its data to the product.</p>
+<h2 id="commands">Commands</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>paper2earthdata init DIR --article FILE --input DIR</code></td>
+<td>Prepares a working folder for a coding agent: the article, the inputs, the contract and the task (<code>AGENTS.md</code>); <code>--evaluate</code> adds the evaluation loop (<code>./evaluate</code>)</td>
+</tr>
+<tr>
+<td><code>paper2earthdata check PRODUCT --input DIR</code></td>
+<td>Assigns the product its level (L0–L4) without writing anything; <code>--fresh</code> adds the rebuild in a fresh conda environment (L4)</td>
+</tr>
+<tr>
+<td><code>paper2earthdata release PRODUCT --input DIR --name NAME</code></td>
+<td>Runs the same checks and writes <code>manifest.json</code></td>
+</tr>
+<tr>
+<td><code>paper2earthdata evaluate PRODUCT --evaluator DIR</code></td>
+<td>Scores the product's data with an evaluator of the dataset (author level: 0.6) and reruns the workflow on its changed inputs</td>
+</tr>
+<tr>
+<td><code>paper2earthdata evaluation-service DIR --evaluator DIR</code></td>
+<td>Answers the <code>./evaluate</code> requests of an agent's folder prepared with <code>init --evaluate</code>: checks, scores and reports, up to <code>evaluation.max_calls</code> times</td>
+</tr>
+<tr>
+<td><code>paper2earthdata evaluator init DIR --article FILE --task FILE --input DIR --reference DIR</code></td>
+<td>Prepares a working folder for an agent that writes an evaluator; <code>evaluator review</code> prepares one for a second agent that reviews it; <code>evaluator test EVALUATOR --base PRODUCT</code> runs the tests C1–C5</td>
+</tr>
+<tr>
+<td><code>paper2earthdata run PRODUCT --input DIR --output DIR</code></td>
+<td>Reruns the workflow on new input of the same kind</td>
+</tr>
+<tr>
+<td><code>paper2earthdata serve DIR</code></td>
+<td>Serves the products in <code>DIR</code> over MCP (<code>pip install -e ".[server]"</code>)</td>
+</tr>
+<tr>
+<td><code>paper2earthdata guide PRODUCT --out DIR</code></td>
+<td>Compiles the product into a method guide</td>
+</tr>
+</tbody>
+</table></div>
+<p>The contract is described in <a href="../../paper2earthdata/contract/README.md"><code>paper2earthdata/contract/README.md</code></a>.</p>
+<h2 id="repository">Repository</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Path</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>paper2earthdata/</code></td>
+<td>The library and the command: the product contract given to an agent (<code>contract/</code>), the checks and release gate (<code>check/</code>), the evaluation and the evaluation loop (<code>evaluation/</code>), the use of products (<code>products/</code>), the MCP server (<code>server/</code>) and the method-guide generator (<code>guides/</code>)</td>
+</tr>
+<tr>
+<td><code>examples/00_paper/</code></td>
+<td>Experiment code and the recomputed numbers of the paper (<a href="reproduce.html">Reproducing the paper</a>)</td>
+</tr>
+<tr>
+<td><code>examples/00_paper/cases/</code></td>
+<td>The 18 datasets of the paper: settings, task text, hand-written and generated evaluators, method guide (<a href="cases.html">Datasets</a>)</td>
+</tr>
+<tr>
+<td><code>examples/01_paper2earthdata_case/</code></td>
+<td>One dataset step by step: the paper and data given to the agent (<code>input/</code>), the evaluator kept from it (<code>evaluation/</code>), the commands (<code>run.sh</code>) and a product built from them (<code>product/</code>)</td>
+</tr>
+<tr>
+<td><code>examples/02_evaluator_generation/</code></td>
+<td>An evaluator for the same dataset step by step: what the writing agent is given (<code>input/</code>: the paper, the task, the data and the reference data), the evaluator written, reviewed and checked with the review's findings and the checklist (<code>output/</code>) and the commands (<code>run.sh</code>)</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="pages">Pages</h2>
+<ul>
+<li><a href="cases.html">Datasets</a></li>
+<li><a href="reproduce.html">Reproducing the paper</a></li>
+</ul>
+</article>
+<footer>Generated from docs/index.md by docs/build_html.py.</footer>
+</main>
+</body>
+</html>

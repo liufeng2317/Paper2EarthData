@@ -1,0 +1,16 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "independent_formula_recalculation",
+ "anchor_type": "formula",
+ "metric": "maximum absolute error (mm)",
+ "value": 0.0,
+ "threshold": 0.0005,
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": "Validation independently recalculates the documented recurrence from source depth and selected parameters."
+}

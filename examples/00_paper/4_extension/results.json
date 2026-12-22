@@ -1,0 +1,207 @@
+{
+ "scope": {
+  "scope_gcnet": {
+   "level": "L3",
+   "regeneration": "ok_exact",
+   "score": 0.6
+  },
+  "scope_nh_swe": {
+   "level": "L3",
+   "regeneration": "ok_exact",
+   "score": 0.8
+  },
+  "scope_lucas": {
+   "level": "L3",
+   "regeneration": "ok_exact",
+   "score": 0.6
+  }
+ },
+ "mcp_coverage": {
+  "products": 45,
+  "callable": 45,
+  "by_step": {
+   "list": 45,
+   "describe": 45,
+   "read": 45,
+   "query": 45,
+   "verify_sample": 45,
+   "regenerate": 45
+  },
+  "data_outputs": 88,
+  "data_outputs_exact": 88,
+  "max_seconds": 478
+ },
+ "extensions": {
+  "gcnet": {
+   "through_product": {
+    "runs": 3,
+    "identical_pairs": "3/3",
+    "vs_reference_identical": {
+     "a2_gcnet_1": true,
+     "a2_gcnet_2": true,
+     "a2_gcnet_3": true
+    },
+    "method_identical": {},
+    "rerun_exact": 3
+   },
+   "from_scratch": {
+    "runs": 3,
+    "identical_pairs": "0/3",
+    "vs_reference_identical": {
+     "c2_gcnet_1": false,
+     "c2_gcnet_2": false,
+     "c2_gcnet_3": false
+    },
+    "method_identical": {},
+    "rerun_exact": 3
+   },
+   "failed": []
+  },
+  "oxygen_qc": {
+   "through_product": {
+    "runs": 3,
+    "identical_pairs": "3/3",
+    "vs_reference_identical": {
+     "a2_oxygen_qc_1": false,
+     "a2_oxygen_qc_2": false,
+     "a2_oxygen_qc_3": false
+    },
+    "method_identical": {
+     "a2_oxygen_qc_1": true,
+     "a2_oxygen_qc_2": true,
+     "a2_oxygen_qc_3": true
+    },
+    "rerun_exact": 3
+   },
+   "from_scratch": {
+    "runs": 3,
+    "identical_pairs": "0/3",
+    "vs_reference_identical": {
+     "c2_oxygen_qc_1": false,
+     "c2_oxygen_qc_2": false,
+     "c2_oxygen_qc_3": false
+    },
+    "method_identical": {
+     "c2_oxygen_qc_1": false,
+     "c2_oxygen_qc_2": false,
+     "c2_oxygen_qc_3": false
+    },
+    "rerun_exact": 3
+   },
+   "failed": []
+  },
+  "lucas": {
+   "through_product": {
+    "runs": 3,
+    "identical_pairs": "3/3",
+    "vs_reference_identical": {
+     "a3_lucas_1": true,
+     "a3_lucas_2": true,
+     "a3_lucas_3": true
+    },
+    "method_identical": {},
+    "rerun_exact": 3
+   },
+   "from_scratch": {
+    "runs": 3,
+    "identical_pairs": "1/3",
+    "vs_reference_identical": {
+     "c3_lucas_1": false,
+     "c3_lucas_2": false,
+     "c3_lucas_3": false
+    },
+    "method_identical": {},
+    "rerun_exact": 3
+   },
+   "failed": []
+  },
+  "nh_swe": {
+   "through_product": {
+    "runs": 3,
+    "identical_pairs": "3/3",
+    "vs_reference_identical": {
+     "a3_nh_swe_1": true,
+     "a3_nh_swe_2": true,
+     "a3_nh_swe_3": true
+    },
+    "method_identical": {
+     "a3_nh_swe_1": true,
+     "a3_nh_swe_2": true,
+     "a3_nh_swe_3": true
+    },
+    "rerun_exact": 3
+   },
+   "from_scratch": {
+    "runs": 2,
+    "identical_pairs": "0/1",
+    "vs_reference_identical": {
+     "c3_nh_swe_1": false,
+     "c3_nh_swe_2": false
+    },
+    "method_identical": {
+     "c3_nh_swe_1": false,
+     "c3_nh_swe_2": false
+    },
+    "rerun_exact": 2
+   },
+   "failed": [
+    "c3_nh_swe_3"
+   ]
+  }
+ },
+ "extension_coverage": {
+  "gcnet_station_hours_original": 55657,
+  "gcnet_network_stations": 17,
+  "gcnet_network_stations_original": 4,
+  "gcnet_network_stations_added": 13,
+  "gcnet_network_rows": 3199721,
+  "gcnet_network_first_year": 1995,
+  "gcnet_network_last_year": 2022,
+  "oxygen_profiles": 72
+ },
+ "extension_differences": {
+  "through_product_runs": 12,
+  "through_product_identical": 12,
+  "from_scratch_pct": {
+   "oxygen_qc": {
+    "min": 0.02,
+    "max": 58.1
+   },
+   "gcnet": {
+    "min": 2.98,
+    "max": 25.5
+   },
+   "nh_swe": {
+    "min": 37.38,
+    "max": 42.3
+   },
+   "lucas": {
+    "min": 0.54,
+    "max": 0.6
+   }
+  }
+ },
+ "extension_analyses": {
+  "difference_occurrences": 29,
+  "quality_control_revision": {
+   "values_updated": 28637,
+   "other_values_changed": 0
+  },
+  "nh_swe_accuracy_mm": {
+   "through_product": 17.19,
+   "from_scratch_min": 16.42,
+   "from_scratch_max": 18.49
+  },
+  "nh_swe_new_snow_threshold": {
+   "extension_dates": 11442,
+   "extension_dates_changed": 4226,
+   "score_before": 0.8,
+   "score_after": 0.4,
+   "heldout": 379,
+   "mae_before_mm": 17.19,
+   "mae_after_mm": 16.81,
+   "bias_before_mm": -8.4,
+   "bias_after_mm": 1.82
+  }
+ }
+}

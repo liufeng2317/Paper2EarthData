@@ -1,0 +1,57 @@
+{
+ "analysis": "descriptive",
+ "expert_product": "examples/00_paper/cases/gcnet/evaluation/reference/expert_reference_product/gcnet_hourly.csv",
+ "stations": {
+  "DYE2": {
+   "variable": "P",
+   "removed": 636,
+   "removed_value_range": [
+    880.0,
+    984.2
+   ],
+   "expert_has_value_at_removed_hours": 0,
+   "span": [
+    "2022-06-16 01:00:00+00:00",
+    "2022-10-07 05:00:00+00:00"
+   ],
+   "expert_finite_in_span": 0,
+   "expert_rows_in_span": 2717,
+   "expert_range_in_span": null
+  },
+  "EGRIP": {
+   "variable": "P",
+   "removed": 49,
+   "removed_value_range": [
+    600.1,
+    987.3
+   ],
+   "expert_has_value_at_removed_hours": 0,
+   "span": [
+    "2015-07-15 13:00:00+00:00",
+    "2018-08-09 23:00:00+00:00"
+   ],
+   "expert_finite_in_span": 15681,
+   "expert_rows_in_span": 26915,
+   "expert_range_in_span": [
+    678.5,
+    744.4
+   ]
+  },
+  "SWISS_CAMP": {
+   "variable": "P",
+   "removed": 477,
+   "removed_value_range": [
+    688.3,
+    783.7
+   ],
+   "expert_has_value_at_removed_hours": 0,
+   "span": [
+    "2021-05-27 00:00:00+00:00",
+    "2021-07-27 14:00:00+00:00"
+   ],
+   "expert_finite_in_span": 0,
+   "expert_rows_in_span": 1479,
+   "expert_range_in_span": null
+  }
+ }
+}

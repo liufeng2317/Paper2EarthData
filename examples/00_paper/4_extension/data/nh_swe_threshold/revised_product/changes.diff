@@ -1,0 +1,90 @@
+diff -ru original/workflow/decisions.json revised/workflow/decisions.json
+--- original/workflow/decisions.json
++++ revised/workflow/decisions.json
+@@ -3,6 +3,7 @@
+   "decisions": [
+     {"id": "method", "stage": "construct", "choice": "Mass-conserving depth-increment bucket with density capacity", "alternatives": ["Independent daily bulk-density regression", "Full published ΔSNOW implementation"], "justification": "Preserves temporal evolution and explicitly represents fresh snow, settlement, and melt with variables and information supplied; original code/site climate parameters are outside the permitted production bundle.", "sensitivity": "high", "source": "agent"},
+     {"id": "parameter_selection", "stage": "construct", "choice": "Fixed 7x7 density grid, RMSE selection, leave-one-snow-year-out check", "alternatives": ["Use article Alpine defaults without local checking", "Continuous numerical optimisation"], "justification": "Finite predeclared candidates make every searched configuration auditable and held-out behaviour explicit while remaining within published physical ranges.", "sensitivity": "high", "source": "agent"},
+-    {"id": "state_boundary", "stage": "construct", "choice": "Carry state on adjacent days and reset at discontinuous blocks only", "alternatives": ["Reset each snow year", "Carry across the two-year gap"], "justification": "Matches the supplied continuous blocks and prevents prohibited leakage across the gap without imposing artificial annual discontinuities.", "sensitivity": "high", "source": "agent"}
++    {"id": "state_boundary", "stage": "construct", "choice": "Carry state on adjacent days and reset at discontinuous blocks only", "alternatives": ["Reset each snow year", "Carry across the two-year gap"], "justification": "Matches the supplied continuous blocks and prevents prohibited leakage across the gap without imposing artificial annual discontinuities.", "sensitivity": "high", "source": "agent"},
++    {"id": "new_snow_threshold_v1_1", "stage": "construct", "choice": "Add new snow only when the daily depth gain exceeds tau = 2.4 cm (version 1.1)", "alternatives": ["Add new snow for every positive depth gain (version 1.0)"], "justification": "The article activates the new-snow module only if dHS > tau (l.116), tau = 2.4 cm (Table 2), and notes that a small depth increase can occur without an SWE increase (l.267). Version 1.0 omitted tau (found by analysis C1, source D23). Calibration grid and rule unchanged; calibration re-runs with tau.", "sensitivity": "high", "source": "article"}
+   ]
+ }
+diff -ru original/workflow/params.json revised/workflow/params.json
+--- original/workflow/params.json
++++ revised/workflow/params.json
+@@ -8,6 +8,7 @@
+     "maximum_density_candidates_kg_m3": {"value": [300, 350, 400, 450, 500, 550, 600], "type": "array", "description": "Predeclared maximum bulk-density candidate grid (kg m^-3).", "stage": "construct", "source": "agent"},
+     "date_gap_days": {"value": 1, "type": "integer", "minimum": 1, "maximum": 1, "description": "Expected interval for continuous daily state.", "stage": "construct", "source": "literal"},
+     "zero_depth_tolerance_m": {"value": 0.0, "type": "number", "minimum": 0, "maximum": 0, "description": "Exact supplied zero-depth threshold (m).", "stage": "construct", "source": "literal"},
++    "new_snow_threshold_m": {"value": 0.024, "type": "number", "minimum": 0, "maximum": 0.1, "description": "New-snow threshold tau (m): new snow is added only when the daily depth gain exceeds it; a smaller gain adds no mass.", "stage": "construct", "source": "article Table 2, tau = 2.4 cm; new-snow module activated if dHS > tau (l.116)"},
+     "output_decimals": {"value": 3, "type": "integer", "minimum": 3, "maximum": 6, "description": "Decimal places for output SWE in mm.", "stage": "construct", "source": "agent"},
+     "figure_dpi": {"value": 150, "type": "integer", "minimum": 72, "maximum": 600, "description": "Representative PNG resolution.", "stage": "construct", "source": "agent"}
+   }
+diff -ru original/workflow/stages/construct_swe.py revised/workflow/stages/construct_swe.py
+--- original/workflow/stages/construct_swe.py
++++ revised/workflow/stages/construct_swe.py
+@@ -27,6 +27,7 @@
+     "maximum_density_candidates_kg_m3": [300, 350, 400, 450, 500, 550, 600],
+     "date_gap_days": 1,
+     "zero_depth_tolerance_m": 0.0,
++    "new_snow_threshold_m": 0.024,
+     "output_decimals": 3,
+     "figure_dpi": 150,
+ })
+@@ -88,7 +89,10 @@
+         depth = r["_depth"]
+         if depth <= P["zero_depth_tolerance_m"]:
+             swe = 0.0
+-        elif depth > previous_depth:
++        elif round(depth - previous_depth, 9) > P["new_snow_threshold_m"]:
++            # v1.1: new snow only when the depth gain exceeds tau (article l.116, Table 2: tau = 2.4 cm);
++            # a gain of at most tau adds no mass (article l.267). Rounded so that a gain of exactly tau in the
++            # supplied depths is not counted as larger through floating-point error.
+             swe += (depth - previous_depth) * fresh_density
+         else:
+             # At fixed/lower depth, settlement raises density without changing mass.
+@@ -209,12 +213,12 @@
+         "justification": "A self-contained analogue of the article's temporal ΔSNOW concept. It uses preceding depth, represents new snow, observed settlement/densification and melt, and requires no forbidden meteorological or model inputs.",
+         "equations": [
+             "For H_t=0: SWE_t=0.",
+-            "For H_t>H_(t-1): SWE_t=SWE_(t-1)+rho_fresh*(H_t-H_(t-1)).",
+-            "For 0<H_t<=H_(t-1): SWE_t=min(SWE_(t-1),rho_max*H_t).",
++            "For H_t-H_(t-1)>tau: SWE_t=SWE_(t-1)+rho_fresh*(H_t-H_(t-1)) (tau = new_snow_threshold_m, article Table 2).",
++            "For 0<H_t and H_t-H_(t-1)<=tau: SWE_t=min(SWE_(t-1),rho_max*H_t).",
+             "With H in m and density in kg m^-3, H*rho is numerically SWE in mm."
+         ],
+         "process_interpretation": {
+-            "fresh_snow": "Every positive measured depth increment is a new layer represented by rho_fresh.",
++            "fresh_snow": "A measured depth increment larger than tau is a new layer represented by rho_fresh; a smaller increment adds no mass (version 1.1, article l.116 and l.267).",
+             "densification": "A depth decline retains SWE while implied bulk density remains at or below rho_max; thus observed settlement supplies the densification trajectory.",
+             "melt": "When retaining prior SWE would exceed rho_max, SWE is reduced to rho_max times observed depth; zero depth empties the pack.",
+             "state": "Previous depth and SWE carry across every adjacent day, including snow-year boundaries. Both reset before the first row of each discontinuous date block; zero depth empties SWE but does not otherwise create an artificial annual reset."
+@@ -225,6 +229,7 @@
+         "submitted_maximum_density_kg_m3": selected["maximum_density_kg_m3"],
+         "date_continuity_days": P["date_gap_days"],
+         "zero_depth_tolerance_m": P["zero_depth_tolerance_m"],
++        "new_snow_threshold_m": P["new_snow_threshold_m"],
+         "output_decimals_mm": decimals,
+         "physical_justification": "Candidate bounds are within the article's published calibration ranges (fresh 50–200 and maximum 300–600 kg m^-3). Maximum density is a capacity/phase-transition parameter, not post-hoc clipping."
+     },
+diff -ru original/workflow/stages/validate_product.py revised/workflow/stages/validate_product.py
+--- original/workflow/stages/validate_product.py
++++ revised/workflow/stages/validate_product.py
+@@ -44,6 +44,7 @@
+ record = json.loads(upstream_path("construct", "construction_record.json").read_text())
+ fresh = record["parameters_and_constants"]["submitted_fresh_density_kg_m3"]
+ maximum = record["parameters_and_constants"]["submitted_maximum_density_kg_m3"]
++tau = record["parameters_and_constants"]["new_snow_threshold_m"]  # v1.1: new-snow threshold (article Table 2)
+ 
+ expected = []
+ swe = 0.0
+@@ -56,7 +57,7 @@
+     depth = float(r["snow_depth_m"])
+     if depth <= P["zero_depth_tolerance_m"]:
+         swe = 0.0
+-    elif depth > previous:
++    elif round(depth - previous, 9) > tau:
+         swe += (depth - previous) * fresh
+     else:
+         swe = min(swe, depth * maximum)

@@ -1,0 +1,30 @@
+[
+ {
+  "run": "rt2_engps_2",
+  "cause": "not_stated_in_article"
+ },
+ {
+  "run": "rt2_engps_3",
+  "cause": "not_stated_in_article"
+ },
+ {
+  "run": "rt2_gcnet_2",
+  "cause": "not_stated_in_article"
+ },
+ {
+  "run": "rt2_gcnet_1",
+  "cause": "stated_not_followed"
+ },
+ {
+  "run": "rt2_gcnet_3",
+  "cause": "stated_not_followed"
+ },
+ {
+  "run": "rt2_nh_swe_3",
+  "cause": "stated_not_followed"
+ },
+ {
+  "run": "rt2_visea_1",
+  "cause": "stated_not_followed"
+ }
+]

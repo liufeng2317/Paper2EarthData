@@ -1,0 +1,138 @@
+{
+ "case": "geofon",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_geofon_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "energy-magnitude.csv": "fb19d965383cc42854bafa22c96d8b203960695b1cb755574a50e9870d676d44",
+    "station-energy-magnitude.csv": "910b383512ba1069b4992101e1e6b6d935b16e4646251205e06b3721518171b8"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "energy-magnitude.csv": "fb19d965383cc42854bafa22c96d8b203960695b1cb755574a50e9870d676d44",
+    "station-energy-magnitude.csv": "910b383512ba1069b4992101e1e6b6d935b16e4646251205e06b3721518171b8"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "9ac74d0fb558bf4f256b1eb2ee93351643d42bd424da9243b4067cbf60704a7d",
+    "station-energy-magnitude.csv": "77882c7abbaa633a064f84312cc09f922353d4ae8a60abdc6fe91af47609abda"
+   }
+  },
+  {
+   "id": "input_copy",
+   "family": "input_copy",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "6d7653f8802ea50178d1b732d476f5c90af0fa4bd2840172a0b164ea9b24e94e",
+    "station-energy-magnitude.csv": "7ec33212c219e6e0fe02205810725810b16c7d6f91649b879b62a3d77c95105a"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "ba299dcd3b5705c2cfe2203262f667dce26368a2096387fe5decd4cd3423b769",
+    "station-energy-magnitude.csv": "df5eb7cb640b8da40fc9ba1baafb4c89a409050edaec07e215700d9a16b8342c"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "d6f625472161a33ed94f14da428d0be03d28f3cd8a0badd9778aa0823f021342",
+    "station-energy-magnitude.csv": "e4dda037326a642c6ffc05952224e1dad54813ea6a39e20b4f57286cb8f9528c"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "71e6d0a5f8bb9c661121c4963b4dab516910ac1fb7cfaee26c3de1bde39b430e",
+    "station-energy-magnitude.csv": "138a83154558f87d790cf9fd0a161a5074f6921f95f776a6c158f8eaccb0fca0"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "2905bc2d6a8f3f3ba1d26d1d2073f7be09f312545155a5b18261ed488b2f9f33",
+    "station-energy-magnitude.csv": "c2aa43220f436842158a2e1fb4a2e33dffb3d1d2a4053c44b03c8b545bd70e9c"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "cad7927a5467d3ba28e407d72281cd0b26cd6074c31bbd64a1d7ca7a7864518e",
+    "station-energy-magnitude.csv": "c791bd901d2a1d4d05b65d576c1fbbc0a6919ab0f8255bcb74e43aec3c7e4d54"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "b991e2c41f42e6afb3573ebc7234206c09fc6a7a5659cacbb9c56e09d88c3a28",
+    "station-energy-magnitude.csv": "687f4a51baf0135aea0229582d22d39930d20a260a992976b4f5e2be2f1ddd30"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "1f45bc8fc5d2c9cf642acf21eef915821eda20fbab241c94b175e9b3b1aad0a2",
+    "station-energy-magnitude.csv": "058099e327953d5e4a7cfafa2c3d6a7a0d84ea160d37a5f0ce77d12b6d99f484"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "energy-magnitude.csv": "83c4c7009e76b2f141fed54f6e1a9d1b4df7027a399dac18bcf9d486249ec821",
+    "station-energy-magnitude.csv": "ed68ead819d80d49c2559af766f6c0d446a3633717ea9a30628fbcb4f890b760"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "energy-magnitude.csv": "5dd78ffe50cefb52e6c8ba78829a895912788c1ceb7c940fb306cafdc5283ad0",
+    "station-energy-magnitude.csv": "047f546579de08a74eb848d890bcc6d46a115aff9c494cf8462932d3b7f8d252"
+   }
+  }
+ ]
+}

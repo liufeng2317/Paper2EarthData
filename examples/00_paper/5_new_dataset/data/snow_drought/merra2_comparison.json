@@ -1,0 +1,242 @@
+{
+ "sd_nh_swe_1": {
+  "primary": {
+   "triples": 950,
+   "station_index": {
+    "pairs": 950,
+    "station_targets": 79,
+    "drought_years_observed": 190,
+    "detected": 83,
+    "false_alarms": 74,
+    "spearman_median": 0.7,
+    "spearman_q25_q75": [
+     0.5,
+     0.83
+    ],
+    "rmse_median": 0.79,
+    "by_target": {
+     "apr1": 0.55,
+     "feb1": 0.71,
+     "mar1": 0.75
+    }
+   },
+   "merra2_swei": {
+    "pairs": 950,
+    "station_targets": 79,
+    "drought_years_observed": 190,
+    "detected": 58,
+    "false_alarms": 47,
+    "spearman_median": 0.6,
+    "spearman_q25_q75": [
+     0.43,
+     0.78
+    ],
+    "rmse_median": 0.93,
+    "by_target": {
+     "apr1": 0.54,
+     "feb1": 0.54,
+     "mar1": 0.68
+    }
+   }
+  },
+  "sensitivity": {
+   "triples": 950,
+   "station_index": {
+    "pairs": 950,
+    "station_targets": 79,
+    "drought_years_observed": 190,
+    "detected": 83,
+    "false_alarms": 74,
+    "spearman_median": 0.7,
+    "spearman_q25_q75": [
+     0.5,
+     0.83
+    ],
+    "rmse_median": 0.79,
+    "by_target": {
+     "apr1": 0.55,
+     "feb1": 0.71,
+     "mar1": 0.75
+    }
+   },
+   "merra2_swei": {
+    "pairs": 950,
+    "station_targets": 79,
+    "drought_years_observed": 190,
+    "detected": 59,
+    "false_alarms": 51,
+    "spearman_median": 0.55,
+    "spearman_q25_q75": [
+     0.44,
+     0.73
+    ],
+    "rmse_median": 0.94,
+    "by_target": {
+     "apr1": 0.53,
+     "feb1": 0.6,
+     "mar1": 0.55
+    }
+   }
+  }
+ },
+ "sd_nh_swe_2": {
+  "primary": {
+   "triples": 934,
+   "station_index": {
+    "pairs": 934,
+    "station_targets": 77,
+    "drought_years_observed": 187,
+    "detected": 83,
+    "false_alarms": 78,
+    "spearman_median": 0.7,
+    "spearman_q25_q75": [
+     0.49,
+     0.83
+    ],
+    "rmse_median": 0.8,
+    "by_target": {
+     "apr1": 0.55,
+     "feb1": 0.71,
+     "mar1": 0.75
+    }
+   },
+   "merra2_swei": {
+    "pairs": 934,
+    "station_targets": 77,
+    "drought_years_observed": 187,
+    "detected": 55,
+    "false_alarms": 47,
+    "spearman_median": 0.6,
+    "spearman_q25_q75": [
+     0.42,
+     0.74
+    ],
+    "rmse_median": 0.94,
+    "by_target": {
+     "apr1": 0.54,
+     "feb1": 0.52,
+     "mar1": 0.67
+    }
+   }
+  },
+  "sensitivity": {
+   "triples": 934,
+   "station_index": {
+    "pairs": 934,
+    "station_targets": 77,
+    "drought_years_observed": 187,
+    "detected": 83,
+    "false_alarms": 78,
+    "spearman_median": 0.7,
+    "spearman_q25_q75": [
+     0.49,
+     0.83
+    ],
+    "rmse_median": 0.8,
+    "by_target": {
+     "apr1": 0.55,
+     "feb1": 0.71,
+     "mar1": 0.75
+    }
+   },
+   "merra2_swei": {
+    "pairs": 934,
+    "station_targets": 77,
+    "drought_years_observed": 187,
+    "detected": 56,
+    "false_alarms": 50,
+    "spearman_median": 0.54,
+    "spearman_q25_q75": [
+     0.44,
+     0.71
+    ],
+    "rmse_median": 0.94,
+    "by_target": {
+     "apr1": 0.52,
+     "feb1": 0.6,
+     "mar1": 0.52
+    }
+   }
+  }
+ },
+ "sd_nh_swe_3": {
+  "primary": {
+   "triples": 918,
+   "station_index": {
+    "pairs": 918,
+    "station_targets": 75,
+    "drought_years_observed": 185,
+    "detected": 84,
+    "false_alarms": 75,
+    "spearman_median": 0.71,
+    "spearman_q25_q75": [
+     0.44,
+     0.83
+    ],
+    "rmse_median": 0.76,
+    "by_target": {
+     "apr1": 0.63,
+     "feb1": 0.68,
+     "mar1": 0.81
+    }
+   },
+   "merra2_swei": {
+    "pairs": 918,
+    "station_targets": 75,
+    "drought_years_observed": 185,
+    "detected": 53,
+    "false_alarms": 45,
+    "spearman_median": 0.58,
+    "spearman_q25_q75": [
+     0.41,
+     0.74
+    ],
+    "rmse_median": 0.94,
+    "by_target": {
+     "apr1": 0.54,
+     "feb1": 0.49,
+     "mar1": 0.67
+    }
+   }
+  },
+  "sensitivity": {
+   "triples": 918,
+   "station_index": {
+    "pairs": 918,
+    "station_targets": 75,
+    "drought_years_observed": 185,
+    "detected": 84,
+    "false_alarms": 75,
+    "spearman_median": 0.71,
+    "spearman_q25_q75": [
+     0.44,
+     0.83
+    ],
+    "rmse_median": 0.76,
+    "by_target": {
+     "apr1": 0.63,
+     "feb1": 0.68,
+     "mar1": 0.81
+    }
+   },
+   "merra2_swei": {
+    "pairs": 918,
+    "station_targets": 75,
+    "drought_years_observed": 185,
+    "detected": 54,
+    "false_alarms": 48,
+    "spearman_median": 0.53,
+    "spearman_q25_q75": [
+     0.42,
+     0.71
+    ],
+    "rmse_median": 0.95,
+    "by_target": {
+     "apr1": 0.5,
+     "feb1": 0.6,
+     "mar1": 0.52
+    }
+   }
+  }
+ }
+}

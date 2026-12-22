@@ -1,0 +1,580 @@
+{
+ "sanity": {
+  "R0o_equals_served_product_bytes": true,
+  "R0e_equals_round3_reference_values": true,
+  "R0e_equals_group_A_values": {
+   "a3_nh_swe_1": true,
+   "a3_nh_swe_2": true,
+   "a3_nh_swe_3": true
+  }
+ },
+ "measure1_follows_article": {
+  "original": {
+   "days_gain_at_most_tau": 417,
+   "of_which_swe_increased": 0,
+   "days_gain_above_tau": 774,
+   "of_which_increase_not_rho_fresh_times_gain": 0,
+   "passed": true
+  },
+  "extension": {
+   "days_gain_at_most_tau": 543,
+   "of_which_swe_increased": 0,
+   "days_gain_above_tau": 361,
+   "of_which_increase_not_rho_fresh_times_gain": 0,
+   "passed": true
+  },
+  "v1_0_for_comparison": {
+   "original": {
+    "days_gain_at_most_tau": 417,
+    "of_which_swe_increased": 417,
+    "days_gain_above_tau": 774,
+    "of_which_increase_not_rho_fresh_times_gain": 0,
+    "passed": false
+   },
+   "extension": {
+    "days_gain_at_most_tau": 543,
+    "of_which_swe_increased": 543,
+    "days_gain_above_tau": 361,
+    "of_which_increase_not_rho_fresh_times_gain": 0,
+    "passed": false
+   }
+  }
+ },
+ "measure2_extension_replaced": {
+  "group_A_runs_replaced": [
+   "a3_nh_swe_1",
+   "a3_nh_swe_2",
+   "a3_nh_swe_3"
+  ],
+  "dates": 11442,
+  "dates_changed": 4226,
+  "median_abs_change_mm": 0.0,
+  "max_abs_change_mm": 51.0,
+  "annual_peak_mm": {
+   "1973": {
+    "before": 96.0,
+    "after": 147.0
+   },
+   "1974": {
+    "before": 56.0,
+    "after": 62.4
+   },
+   "1975": {
+    "before": 33.0,
+    "after": 35.4
+   },
+   "1976": {
+    "before": 35.0,
+    "after": 44.4
+   },
+   "1977": {
+    "before": 48.0,
+    "after": 60.0
+   },
+   "1978": {
+    "before": 122.0,
+    "after": 145.2
+   },
+   "1979": {
+    "before": 68.0,
+    "after": 75.6
+   },
+   "1980": {
+    "before": 29.0,
+    "after": 30.6
+   },
+   "1981": {
+    "before": 26.0,
+    "after": 18.0
+   },
+   "1982": {
+    "before": 38.0,
+    "after": 46.8
+   },
+   "1983": {
+    "before": 52.0,
+    "after": 54.0
+   },
+   "1984": {
+    "before": 86.0,
+    "after": 108.0
+   },
+   "1985": {
+    "before": 30.0,
+    "after": 30.0
+   },
+   "1986": {
+    "before": 84.0,
+    "after": 99.6
+   },
+   "1987": {
+    "before": 54.0,
+    "after": 76.2
+   },
+   "1988": {
+    "before": 44.0,
+    "after": 52.2
+   },
+   "1989": {
+    "before": 60.0,
+    "after": 75.6
+   },
+   "1990": {
+    "before": 98.0,
+    "after": 123.6
+   },
+   "1991": {
+    "before": 98.0,
+    "after": 108.0
+   },
+   "1992": {
+    "before": 47.0,
+    "after": 84.6
+   },
+   "1993": {
+    "before": 37.0,
+    "after": 43.2
+   },
+   "1994": {
+    "before": 83.0,
+    "after": 91.8
+   },
+   "1995": {
+    "before": 80.0,
+    "after": 86.4
+   },
+   "1996": {
+    "before": 106.0,
+    "after": 124.2
+   },
+   "1997": {
+    "before": 35.0,
+    "after": 49.8
+   },
+   "1998": {
+    "before": 43.0,
+    "after": 50.4
+   },
+   "1999": {
+    "before": 70.0,
+    "after": 90.0
+   },
+   "2000": {
+    "before": 46.0,
+    "after": 48.6
+   },
+   "2001": {
+    "before": 45.0,
+    "after": 46.8
+   },
+   "2002": {
+    "before": 53.0,
+    "after": 70.2
+   },
+   "2003": {
+    "before": 71.0,
+    "after": 86.4
+   },
+   "2004": {
+    "before": 55.0,
+    "after": 62.4
+   }
+  },
+  "mean_swe_mm": {
+   "before": 14.81,
+   "after": 17.53
+  }
+ },
+ "measure2_original_changed": {
+  "dates": 7305,
+  "dates_changed": 2905,
+  "median_abs_change_mm": 0.0,
+  "max_abs_change_mm": 48.0,
+  "annual_peak_mm": {
+   "1992": {
+    "before": 390.0,
+    "after": 386.4
+   },
+   "1993": {
+    "before": 318.6,
+    "after": 294.6
+   },
+   "1994": {
+    "before": 468.0,
+    "after": 445.2
+   },
+   "1995": {
+    "before": 272.4,
+    "after": 255.6
+   },
+   "1996": {
+    "before": 340.2,
+    "after": 340.2
+   },
+   "1997": {
+    "before": 307.2,
+    "after": 304.8
+   },
+   "1998": {
+    "before": 423.0,
+    "after": 414.0
+   },
+   "1999": {
+    "before": 489.0,
+    "after": 482.4
+   },
+   "2002": {
+    "before": 276.0,
+    "after": 274.8
+   },
+   "2003": {
+    "before": 410.4,
+    "after": 401.4
+   },
+   "2004": {
+    "before": 286.8,
+    "after": 267.6
+   },
+   "2005": {
+    "before": 379.2,
+    "after": 366.0
+   },
+   "2006": {
+    "before": 282.6,
+    "after": 269.4
+   },
+   "2007": {
+    "before": 418.8,
+    "after": 418.8
+   },
+   "2008": {
+    "before": 398.4,
+    "after": 378.0
+   },
+   "2009": {
+    "before": 285.6,
+    "after": 273.6
+   },
+   "2010": {
+    "before": 245.4,
+    "after": 227.4
+   },
+   "2011": {
+    "before": 377.4,
+    "after": 377.4
+   },
+   "2012": {
+    "before": 382.8,
+    "after": 355.2
+   },
+   "2013": {
+    "before": 280.8,
+    "after": 258.0
+   }
+  },
+  "mean_swe_mm": {
+   "before": 102.01,
+   "after": 96.71
+  }
+ },
+ "measure3_author_product": {
+  "v1_0": {
+   "score": 0.8,
+   "score_level": "S4",
+   "stages": [
+    {
+     "stage": "S1",
+     "passed": true,
+     "metrics": {
+      "date_sha256": "a0bbd6bf9ce348127bc8e51e3f4cb806f265d1be66c6fe67d971790fb56bf8b8",
+      "rows": 7305
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S2",
+     "passed": true,
+     "metrics": {
+      "maximum_implied_density_kg_m3": 300.0,
+      "new_snow_events": 774,
+      "new_snow_nondecrease_fraction": 1.0,
+      "positive_swe_fraction_on_positive_depth": 1.0,
+      "standard_deviation_mm": 125.29273744112045
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S3",
+     "passed": true,
+     "metrics": {
+      "author": {
+       "complete_swe_years": [
+        2003,
+        2004,
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": 9.62050554202541,
+       "daily_rmse_mm": 26.757313421266673,
+       "daily_support": 5065,
+       "median_snow_year_nse": 0.9631576808001165,
+       "peak_bias_mm": 45.18549553534285,
+       "peak_relative_bias_percent": 12.451108998592648,
+       "peak_rmse_mm": 48.29676991025967,
+       "snowmelt_onset_bias_days": 3.1666666666666665,
+       "years": 14
+      },
+      "candidate": {
+       "complete_swe_years": [
+        2003,
+        2004,
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": -7.056386969397827,
+       "daily_rmse_mm": 22.992443412929003,
+       "daily_support": 5065,
+       "median_snow_year_nse": 0.9702657277525104,
+       "peak_bias_mm": -21.814285714285717,
+       "peak_relative_bias_percent": -4.9317857345701155,
+       "peak_rmse_mm": 35.1689392179276,
+       "snowmelt_onset_bias_days": -4.0,
+       "years": 14
+      }
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S4",
+     "passed": true,
+     "metrics": {
+      "author": {
+       "complete_swe_years": [
+        2003,
+        2004
+       ],
+       "daily_bias_mm": 14.078581451301615,
+       "daily_rmse_mm": 31.79151387167119,
+       "daily_support": 2545,
+       "median_snow_year_nse": 0.9471480067426288,
+       "peak_bias_mm": 52.28228160437143,
+       "peak_relative_bias_percent": 14.054951784193452,
+       "peak_rmse_mm": 54.582274810773725,
+       "snowmelt_onset_bias_days": 2.0,
+       "years": 7
+      },
+      "block_bootstrap_mse_gain_lower_mm2": 113.93056808714502,
+      "candidate": {
+       "complete_swe_years": [
+        2003,
+        2004
+       ],
+       "daily_bias_mm": -4.707190569744598,
+       "daily_rmse_mm": 25.16252460308357,
+       "daily_support": 2545,
+       "median_snow_year_nse": 0.9668808229660543,
+       "peak_bias_mm": -22.771428571428576,
+       "peak_relative_bias_percent": -4.65722693796719,
+       "peak_rmse_mm": 39.76696403513133,
+       "snowmelt_onset_bias_days": -6.0,
+       "years": 7
+      },
+      "improved_snow_years": 5,
+      "median_nse_gain": 0.019732816223425487,
+      "relative_daily_rmse_gain": 0.20851442606181098,
+      "relative_peak_rmse_gain": 0.2714308047256043,
+      "year_balanced_mse_gain_mm2": 377.954167859555
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S5",
+     "passed": false,
+     "metrics": {
+      "all_block_bootstrap_mse_gain_lower_mm2": 25.73139132000886,
+      "all_median_nse_gain": 0.007108046952393865,
+      "all_relative_daily_rmse_gain": 0.14070433563578014,
+      "all_relative_peak_rmse_gain": 0.27181591474388284,
+      "improved_all_snow_years": 8,
+      "improved_transfer_snow_years": 3,
+      "transfer_author": {
+       "complete_swe_years": [
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": 5.118202689204803,
+       "daily_rmse_mm": 20.45197340233476,
+       "daily_support": 2520,
+       "median_snow_year_nse": 0.9763480134467328,
+       "peak_bias_mm": 38.088709466314285,
+       "peak_relative_bias_percent": 10.847266212991846,
+       "peak_rmse_mm": 41.060093083312715,
+       "snowmelt_onset_bias_days": 3.75,
+       "years": 7
+      },
+      "transfer_block_bootstrap_mse_gain_lower_mm2": -121.2241240110687,
+      "transfer_candidate": {
+       "complete_swe_years": [
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": -9.428888888888888,
+       "daily_rmse_mm": 20.569772861058908,
+       "daily_support": 2520,
+       "median_snow_year_nse": 0.9736506325389666,
+       "peak_bias_mm": -20.857142857142854,
+       "peak_relative_bias_percent": -5.206344531173043,
+       "peak_rmse_mm": 29.871343171292832,
+       "snowmelt_onset_bias_days": -3.0,
+       "years": 7
+      }
+     },
+     "reasons": [
+      "ALL_YEAR_CONSISTENCY_FAILED",
+      "ALL_YEAR_DAILY_RMSE_GAIN_FAILED",
+      "ALL_YEAR_NSE_GAIN_FAILED",
+      "TRANSFER_BLOCK_BOOTSTRAP_GAIN_FAILED",
+      "TRANSFER_YEAR_STABILITY_FAILED"
+     ]
+    }
+   ]
+  },
+  "v1_1": {
+   "score": 0.4,
+   "score_level": "S2",
+   "stages": [
+    {
+     "stage": "S1",
+     "passed": true,
+     "metrics": {
+      "date_sha256": "a0bbd6bf9ce348127bc8e51e3f4cb806f265d1be66c6fe67d971790fb56bf8b8",
+      "rows": 7305
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S2",
+     "passed": true,
+     "metrics": {
+      "maximum_implied_density_kg_m3": 300.0,
+      "new_snow_events": 774,
+      "new_snow_nondecrease_fraction": 1.0,
+      "positive_swe_fraction_on_positive_depth": 0.9827067669172932,
+      "standard_deviation_mm": 119.89548643862551
+     },
+     "reasons": []
+    },
+    {
+     "stage": "S3",
+     "passed": false,
+     "metrics": {
+      "author": {
+       "complete_swe_years": [
+        2003,
+        2004,
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": 9.62050554202541,
+       "daily_rmse_mm": 26.757313421266673,
+       "daily_support": 5065,
+       "median_snow_year_nse": 0.9631576808001165,
+       "peak_bias_mm": 45.18549553534285,
+       "peak_relative_bias_percent": 12.451108998592648,
+       "peak_rmse_mm": 48.29676991025967,
+       "snowmelt_onset_bias_days": 3.1666666666666665,
+       "years": 14
+      },
+      "candidate": {
+       "complete_swe_years": [
+        2003,
+        2004,
+        2007,
+        2008,
+        2009,
+        2010
+       ],
+       "daily_bias_mm": -11.977690029615005,
+       "daily_rmse_mm": 25.28628344193788,
+       "daily_support": 5065,
+       "median_snow_year_nse": 0.9628175487677213,
+       "peak_bias_mm": -32.31428571428571,
+       "peak_relative_bias_percent": -8.211166642961027,
+       "peak_rmse_mm": 40.06230861331598,
+       "snowmelt_onset_bias_days": 1.1666666666666667,
+       "years": 14
+      }
+     },
+     "reasons": [
+      "AUTHOR_LEVEL_DAILY_BIAS_FAILED",
+      "AUTHOR_LEVEL_NSE_FAILED"
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "rule": "score of v1.1 not below that of v1.0",
+   "passed": false
+  }
+ },
+ "measure4_heldout": {
+  "v1_0": {
+   "matched": 379,
+   "mae_mm": 17.19,
+   "bias_mm": -8.4
+  },
+  "v1_1": {
+   "matched": 379,
+   "mae_mm": 16.81,
+   "bias_mm": 1.82
+  },
+  "group_C_valid_range_mm_from_C3": [
+   16.31,
+   18.49
+  ]
+ },
+ "measure5_calibration": {
+  "R0o": {
+   "fresh_density_kg_m3": 120,
+   "maximum_density_kg_m3": 300,
+   "calibration_rmse_mm": 19.647,
+   "calibration_bias_mm": 2.767,
+   "fresh_at_grid_edge": false,
+   "maximum_at_grid_edge": true
+  },
+  "R1o": {
+   "fresh_density_kg_m3": 120,
+   "maximum_density_kg_m3": 300,
+   "calibration_rmse_mm": 18.317,
+   "calibration_bias_mm": -2.997,
+   "fresh_at_grid_edge": false,
+   "maximum_at_grid_edge": true
+  },
+  "R0e": {
+   "fresh_density_kg_m3": 100,
+   "maximum_density_kg_m3": 300,
+   "calibration_rmse_mm": 10.771,
+   "calibration_bias_mm": -0.902,
+   "fresh_at_grid_edge": false,
+   "maximum_at_grid_edge": true
+  },
+  "R1e": {
+   "fresh_density_kg_m3": 180,
+   "maximum_density_kg_m3": 300,
+   "calibration_rmse_mm": 13.49,
+   "calibration_bias_mm": -2.694,
+   "fresh_at_grid_edge": true,
+   "maximum_at_grid_edge": true
+  }
+ }
+}

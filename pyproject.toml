@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper2earthdata"
+version = "0.1.0"
+description = "Executable data products: Earth-science datasets as rerunnable, regenerable, callable products"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["jsonschema", "PyYAML"]
+
+[project.scripts]
+paper2earthdata = "paper2earthdata.cli:main"
+
+[project.optional-dependencies]
+server = ["mcp>=2"]
+data = ["numpy", "pandas", "matplotlib", "pyarrow", "netCDF4", "geopandas", "rasterio"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["paper2earthdata", "paper2earthdata.*"]  # examples/00_paper/common is the paper's experiment code, not distributed
+
+[tool.setuptools.package-data]
+"paper2earthdata.guides" = ["SKILL.md"]
+"paper2earthdata.evaluation" = ["templates/*.md"]
+"paper2earthdata.contract" = ["*.md", "schemas/*.json", "templates/*.py", "templates/*.json"]

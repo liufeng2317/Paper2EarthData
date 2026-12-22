@@ -1,0 +1,32 @@
+{
+ "case": "nh_swe",
+ "form": "station_series",
+ "unit": "the station (one)",
+ "time": "date",
+ "primary": {
+  "file": "nh_swe_kuhtai.csv.gz",
+  "variables": {
+   "swe_mm": "mm"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift"
+ ],
+ "smooth": "31 days",
+ "climatology": "day-of-year mean",
+ "drop_units": "days set to missing",
+ "clip_min": 0.0,
+ "held_out_method": "each station takes the series of another station (cyclic order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

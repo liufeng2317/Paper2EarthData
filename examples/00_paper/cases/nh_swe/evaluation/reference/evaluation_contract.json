@@ -1,0 +1,564 @@
+{
+  "bootstrap": {
+    "lower_quantile": 0.05,
+    "resamples": 20000,
+    "seeds": {
+      "all": 41029,
+      "primary": 41027,
+      "transfer": 41028
+    },
+    "unit": "snow_year_start"
+  },
+  "calibration": {
+    "author_metrics": {
+      "aggregate": {
+        "complete_swe_years": [
+          2003,
+          2004,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "daily_bias_mm": 9.62050554202541,
+        "daily_rmse_mm": 26.757313421266673,
+        "daily_support": 5065,
+        "median_snow_year_nse": 0.9631576808001165,
+        "peak_bias_mm": 45.18549553534285,
+        "peak_relative_bias_percent": 12.451108998592648,
+        "peak_rmse_mm": 48.29676991025967,
+        "snowmelt_onset_bias_days": 3.1666666666666665,
+        "years": 14
+      },
+      "year_mse_mm2": {
+        "1997": 1093.9603221324041,
+        "1998": 961.1853163333782,
+        "1999": 1547.2564935259647,
+        "2002": 484.9257112334365,
+        "2003": 1054.0360064368977,
+        "2004": 523.7624655062818,
+        "2005": 1414.0080196959123,
+        "2006": 128.21868856024955,
+        "2007": 592.2523417970259,
+        "2008": 736.84613283502,
+        "2009": 253.14462557722956,
+        "2010": 171.66913399861124,
+        "2011": 861.2586342206131,
+        "2013": 216.4825383843269
+      },
+      "years": {
+        "1997": {
+          "daily_bias_mm": 20.010086611994737,
+          "daily_mse_mm2": 1093.9603221324041,
+          "daily_rmse_mm": 33.07507100721636,
+          "nse": 0.9031984644512905,
+          "peak_bias_mm": 50.802378780799984,
+          "peak_candidate_mm": 364.8023787808,
+          "peak_observed_mm": 314.0,
+          "peak_relative_bias_percent": 16.179101522547764,
+          "snowmelt_onset_bias_days": null,
+          "support": 361
+        },
+        "1998": {
+          "daily_bias_mm": 15.289813450153442,
+          "daily_mse_mm2": 961.1853163333782,
+          "daily_rmse_mm": 31.00298882903676,
+          "nse": 0.9686829402368468,
+          "peak_bias_mm": 34.462407007300044,
+          "peak_candidate_mm": 546.4624070073,
+          "peak_observed_mm": 512.0,
+          "peak_relative_bias_percent": 6.73093886861329,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "1999": {
+          "daily_bias_mm": 23.656070823673552,
+          "daily_mse_mm2": 1547.2564935259647,
+          "daily_rmse_mm": 39.33518137146395,
+          "nse": 0.9471480067426288,
+          "peak_bias_mm": 72.2668500428,
+          "peak_candidate_mm": 590.2668500428,
+          "peak_observed_mm": 518.0,
+          "peak_relative_bias_percent": 13.951129351891892,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "2002": {
+          "daily_bias_mm": 2.0190438300717046,
+          "daily_mse_mm2": 484.9257112334365,
+          "daily_rmse_mm": 22.021028841392415,
+          "nse": 0.9568992328353091,
+          "peak_bias_mm": 24.794394914500003,
+          "peak_candidate_mm": 330.7943949145,
+          "peak_observed_mm": 306.0,
+          "peak_relative_bias_percent": 8.102743436111112,
+          "snowmelt_onset_bias_days": null,
+          "support": 364
+        },
+        "2003": {
+          "daily_bias_mm": 17.985919681160105,
+          "daily_mse_mm2": 1054.0360064368977,
+          "daily_rmse_mm": 32.46592069288807,
+          "nse": 0.9576324213633864,
+          "peak_bias_mm": 59.253810141299994,
+          "peak_candidate_mm": 499.2538101413,
+          "peak_observed_mm": 440.0,
+          "peak_relative_bias_percent": 13.466775032113635,
+          "snowmelt_onset_bias_days": 2,
+          "support": 366
+        },
+        "2004": {
+          "daily_bias_mm": 4.942872639139452,
+          "daily_mse_mm2": 523.7624655062818,
+          "daily_rmse_mm": 22.885857325131646,
+          "nse": 0.9442319910763564,
+          "peak_bias_mm": 61.668157022900004,
+          "peak_candidate_mm": 326.6681570229,
+          "peak_observed_mm": 265.0,
+          "peak_relative_bias_percent": 23.271002650150944,
+          "snowmelt_onset_bias_days": 2,
+          "support": 365
+        },
+        "2005": {
+          "daily_bias_mm": 14.730207891175478,
+          "daily_mse_mm2": 1414.0080196959123,
+          "daily_rmse_mm": 37.60329798961671,
+          "nse": 0.9195078594687474,
+          "peak_bias_mm": 62.72797332099998,
+          "peak_candidate_mm": 438.727973321,
+          "peak_observed_mm": 376.0,
+          "peak_relative_bias_percent": 16.68297162792553,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "2006": {
+          "daily_bias_mm": -2.3645880543403317,
+          "daily_mse_mm2": 128.21868856024955,
+          "daily_rmse_mm": 11.323369134681142,
+          "nse": 0.9854791067765757,
+          "peak_bias_mm": 14.32874643880001,
+          "peak_candidate_mm": 314.3287464388,
+          "peak_observed_mm": 300.0,
+          "peak_relative_bias_percent": 4.7762488129333365,
+          "snowmelt_onset_bias_days": null,
+          "support": 362
+        },
+        "2007": {
+          "daily_bias_mm": 12.140337420229509,
+          "daily_mse_mm2": 592.2523417970259,
+          "daily_rmse_mm": 24.336235160702774,
+          "nse": 0.9730375795512088,
+          "peak_bias_mm": 48.72823891539997,
+          "peak_candidate_mm": 515.7282389154,
+          "peak_observed_mm": 467.0,
+          "peak_relative_bias_percent": 10.434312401584576,
+          "snowmelt_onset_bias_days": 0,
+          "support": 366
+        },
+        "2008": {
+          "daily_bias_mm": 10.305516008445753,
+          "daily_mse_mm2": 736.84613283502,
+          "daily_rmse_mm": 27.14490988813593,
+          "nse": 0.9572030115532287,
+          "peak_bias_mm": 64.0159072944,
+          "peak_candidate_mm": 470.0159072944,
+          "peak_observed_mm": 406.0,
+          "peak_relative_bias_percent": 15.767464850837436,
+          "snowmelt_onset_bias_days": 4,
+          "support": 365
+        },
+        "2009": {
+          "daily_bias_mm": -0.44961122582137114,
+          "daily_mse_mm2": 253.14462557722956,
+          "daily_rmse_mm": 15.910519337131317,
+          "nse": 0.980378186306282,
+          "peak_bias_mm": 25.13446748519999,
+          "peak_candidate_mm": 341.1344674852,
+          "peak_observed_mm": 316.0,
+          "peak_relative_bias_percent": 7.953945406708859,
+          "snowmelt_onset_bias_days": 0,
+          "support": 365
+        },
+        "2010": {
+          "daily_bias_mm": 5.194901442516439,
+          "daily_mse_mm2": 171.66913399861124,
+          "daily_rmse_mm": 13.102256828447961,
+          "nse": 0.9763480134467328,
+          "peak_bias_mm": 33.03422269150002,
+          "peak_candidate_mm": 279.0342226915,
+          "peak_observed_mm": 246.0,
+          "peak_relative_bias_percent": 13.428545809552853,
+          "snowmelt_onset_bias_days": 11,
+          "support": 365
+        },
+        "2011": {
+          "daily_bias_mm": 12.16041807974627,
+          "daily_mse_mm2": 861.2586342206131,
+          "daily_rmse_mm": 29.34720828666013,
+          "nse": 0.9699841556037915,
+          "peak_bias_mm": 47.37642223590001,
+          "peak_candidate_mm": 475.3764222359,
+          "peak_observed_mm": 428.0,
+          "peak_relative_bias_percent": 11.069257531752339,
+          "snowmelt_onset_bias_days": null,
+          "support": 335
+        },
+        "2013": {
+          "daily_bias_mm": -0.7093816912378457,
+          "daily_mse_mm2": 216.4825383843269,
+          "daily_rmse_mm": 14.713345587741998,
+          "nse": 0.9772308363268531,
+          "peak_bias_mm": 34.002961202999984,
+          "peak_candidate_mm": 306.002961203,
+          "peak_observed_mm": 272.0,
+          "peak_relative_bias_percent": 12.501088677573524,
+          "snowmelt_onset_bias_days": null,
+          "support": 362
+        }
+      }
+    },
+    "expected_author_score": 0.6,
+    "expected_original_minimum_score": 0.8,
+    "expected_original_score": 1.0,
+    "formal_t2_observed": false,
+    "original_metrics": {
+      "aggregate": {
+        "complete_swe_years": [
+          2003,
+          2004,
+          2007,
+          2008,
+          2009,
+          2010
+        ],
+        "daily_bias_mm": 0.8639075113822974,
+        "daily_rmse_mm": 17.656440581110445,
+        "daily_support": 5065,
+        "median_snow_year_nse": 0.9801278638073321,
+        "peak_bias_mm": 20.61708499553269,
+        "peak_relative_bias_percent": 5.545745948715142,
+        "peak_rmse_mm": 26.68048424818079,
+        "snowmelt_onset_bias_days": 3.6666666666666665,
+        "years": 14
+      },
+      "year_mse_mm2": {
+        "1997": 353.50623752376174,
+        "1998": 390.1980179854205,
+        "1999": 262.82979660076523,
+        "2002": 340.1071954864383,
+        "2003": 824.5337838717621,
+        "2004": 181.31509419142765,
+        "2005": 534.1101802337887,
+        "2006": 306.80268067169544,
+        "2007": 159.00636782473376,
+        "2008": 274.01303417383764,
+        "2009": 263.6822535056916,
+        "2010": 68.13595450666615,
+        "2011": 190.82918408076134,
+        "2013": 205.50523394833215
+      },
+      "years": {
+        "1997": {
+          "daily_bias_mm": 9.62901363310016,
+          "daily_mse_mm2": 353.50623752376174,
+          "daily_rmse_mm": 18.80176155374176,
+          "nse": 0.9687192067883745,
+          "peak_bias_mm": 41.109419166069074,
+          "peak_candidate_mm": 355.1094191660691,
+          "peak_observed_mm": 314.0,
+          "peak_relative_bias_percent": 13.092171708939196,
+          "snowmelt_onset_bias_days": null,
+          "support": 361
+        },
+        "1998": {
+          "daily_bias_mm": 8.133180037272043,
+          "daily_mse_mm2": 390.1980179854205,
+          "daily_rmse_mm": 19.753430537135074,
+          "nse": 0.9872866819321291,
+          "peak_bias_mm": 26.934303396831524,
+          "peak_candidate_mm": 538.9343033968315,
+          "peak_observed_mm": 512.0,
+          "peak_relative_bias_percent": 5.260606132193657,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "1999": {
+          "daily_bias_mm": 8.264109038963294,
+          "daily_mse_mm2": 262.82979660076523,
+          "daily_rmse_mm": 16.212026295339065,
+          "nse": 0.9910221229021154,
+          "peak_bias_mm": 22.227924892855867,
+          "peak_candidate_mm": 540.2279248928559,
+          "peak_observed_mm": 518.0,
+          "peak_relative_bias_percent": 4.291105191671017,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "2002": {
+          "daily_bias_mm": -5.55992746211997,
+          "daily_mse_mm2": 340.1071954864383,
+          "daily_rmse_mm": 18.441995431255215,
+          "nse": 0.969770872725203,
+          "peak_bias_mm": 21.15910286229405,
+          "peak_candidate_mm": 327.15910286229405,
+          "peak_observed_mm": 306.0,
+          "peak_relative_bias_percent": 6.914739497481715,
+          "snowmelt_onset_bias_days": null,
+          "support": 364
+        },
+        "2003": {
+          "daily_bias_mm": 10.219315941400865,
+          "daily_mse_mm2": 824.5337838717621,
+          "daily_rmse_mm": 28.71469630471063,
+          "nse": 0.9668573941370163,
+          "peak_bias_mm": 49.84169197899962,
+          "peak_candidate_mm": 489.8416919789996,
+          "peak_observed_mm": 440.0,
+          "peak_relative_bias_percent": 11.32765726795446,
+          "snowmelt_onset_bias_days": 1,
+          "support": 366
+        },
+        "2004": {
+          "daily_bias_mm": -1.6204909345330345,
+          "daily_mse_mm2": 181.31509419142765,
+          "daily_rmse_mm": 13.465329338394499,
+          "nse": 0.9806943367331893,
+          "peak_bias_mm": 30.07020724583822,
+          "peak_candidate_mm": 295.0702072458382,
+          "peak_observed_mm": 265.0,
+          "peak_relative_bias_percent": 11.34724801729744,
+          "snowmelt_onset_bias_days": 5,
+          "support": 365
+        },
+        "2005": {
+          "daily_bias_mm": 6.51781488187823,
+          "daily_mse_mm2": 534.1101802337887,
+          "daily_rmse_mm": 23.110823876136237,
+          "nse": 0.9695958784619932,
+          "peak_bias_mm": 30.31641942626618,
+          "peak_candidate_mm": 406.3164194262662,
+          "peak_observed_mm": 376.0,
+          "peak_relative_bias_percent": 8.062877506985686,
+          "snowmelt_onset_bias_days": null,
+          "support": 363
+        },
+        "2006": {
+          "daily_bias_mm": -10.707148649041766,
+          "daily_mse_mm2": 306.80268067169544,
+          "daily_rmse_mm": 17.51578375841902,
+          "nse": 0.9652542931399534,
+          "peak_bias_mm": -22.263474255431504,
+          "peak_candidate_mm": 277.7365257445685,
+          "peak_observed_mm": 300.0,
+          "peak_relative_bias_percent": -7.4211580851438335,
+          "snowmelt_onset_bias_days": null,
+          "support": 362
+        },
+        "2007": {
+          "daily_bias_mm": -0.7384286640623511,
+          "daily_mse_mm2": 159.00636782473376,
+          "daily_rmse_mm": 12.609772711065563,
+          "nse": 0.9927611995077684,
+          "peak_bias_mm": 8.161625259590892,
+          "peak_candidate_mm": 475.1616252595909,
+          "peak_observed_mm": 467.0,
+          "peak_relative_bias_percent": 1.7476713617967647,
+          "snowmelt_onset_bias_days": 7,
+          "support": 366
+        },
+        "2008": {
+          "daily_bias_mm": 0.7254767233146118,
+          "daily_mse_mm2": 274.01303417383764,
+          "daily_rmse_mm": 16.553339064183927,
+          "nse": 0.9840849640987013,
+          "peak_bias_mm": 23.46665078456158,
+          "peak_candidate_mm": 429.4666507845616,
+          "peak_observed_mm": 406.0,
+          "peak_relative_bias_percent": 5.77996324742896,
+          "snowmelt_onset_bias_days": -1,
+          "support": 365
+        },
+        "2009": {
+          "daily_bias_mm": -5.091448092651078,
+          "daily_mse_mm2": 263.6822535056916,
+          "daily_rmse_mm": 16.23829589290981,
+          "nse": 0.9795613908814749,
+          "peak_bias_mm": 26.68724452584985,
+          "peak_candidate_mm": 342.68724452584985,
+          "peak_observed_mm": 316.0,
+          "peak_relative_bias_percent": 8.445330546155015,
+          "snowmelt_onset_bias_days": 1,
+          "support": 365
+        },
+        "2010": {
+          "daily_bias_mm": -1.6672517833303961,
+          "daily_mse_mm2": 68.13595450666615,
+          "daily_rmse_mm": 8.254450587814198,
+          "nse": 0.9906124610624603,
+          "peak_bias_mm": 4.30564557549863,
+          "peak_candidate_mm": 250.30564557549863,
+          "peak_observed_mm": 246.0,
+          "peak_relative_bias_percent": 1.750262429064484,
+          "snowmelt_onset_bias_days": 9,
+          "support": 365
+        },
+        "2011": {
+          "daily_bias_mm": 1.8255986683218433,
+          "daily_mse_mm2": 190.82918408076134,
+          "daily_rmse_mm": 13.814093675690827,
+          "nse": 0.9933493855759055,
+          "peak_bias_mm": 20.489882326104066,
+          "peak_candidate_mm": 448.48988232610407,
+          "peak_observed_mm": 428.0,
+          "peak_relative_bias_percent": 4.787355683669174,
+          "snowmelt_onset_bias_days": null,
+          "support": 335
+        },
+        "2013": {
+          "daily_bias_mm": -7.75342088838124,
+          "daily_mse_mm2": 205.50523394833215,
+          "daily_rmse_mm": 14.335453740580803,
+          "nse": 0.9783854053893676,
+          "peak_bias_mm": 6.132546752129656,
+          "peak_candidate_mm": 278.13254675212966,
+          "peak_observed_mm": 272.0,
+          "peak_relative_bias_percent": 2.2546127765182558,
+          "snowmelt_onset_bias_days": null,
+          "support": 362
+        }
+      }
+    },
+    "threshold_rule": "half of the pre-T2 Orig-vs-Regio improvement for continuous aggregate metrics; positive 5% snow-year bootstrap lower bound; fixed majority/count guards"
+  },
+  "case_id": "cryosphere/nh_swe_kuhtai_v04",
+  "case_version": "v0.4",
+  "evaluator_core_sha256": "c3bb56d8f894f20058e949c51fc35ba3edc74c1ace28617c461cf5b403cb5bf1",
+  "excluded_metrics": [
+    "snowmelt total",
+    "snowmelt duration"
+  ],
+  "fixed_support": {
+    "A": {
+      "count": 7305,
+      "date_sha256": "a0bbd6bf9ce348127bc8e51e3f4cb806f265d1be66c6fe67d971790fb56bf8b8"
+    },
+    "B": {
+      "primary": {
+        "count": 2545,
+        "date_sha256": "a17b9dd46a2a6a0eb10138a1f0c11b4a6ef6ac399ca9a3488d14223167d26d70",
+        "snow_years": [
+          1997,
+          1998,
+          1999,
+          2002,
+          2003,
+          2004,
+          2005
+        ]
+      },
+      "transfer": {
+        "count": 2520,
+        "date_sha256": "17b4582254278591366420882ee7b97592a8b2abc7e5b6e299a49cc09ca4cc96",
+        "snow_years": [
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2013
+        ]
+      }
+    },
+    "C": {
+      "count": 7305,
+      "date_sha256": "a0bbd6bf9ce348127bc8e51e3f4cb806f265d1be66c6fe67d971790fb56bf8b8"
+    },
+    "complete_swe_years_for_onset": [
+      2003,
+      2004,
+      2007,
+      2008,
+      2009,
+      2010
+    ]
+  },
+  "independence": "snow-year-disjoint temporal samples within one Kuhtai station and archive; B snow-pillow SWE is distinct from ultrasonic SND input, but held-out B uses the same target instrument as public calibration SWE",
+  "method_limits": {
+    "author_C": "portable Python reconstruction from nixmass 1.0.2 control flow; no cross-language R parity",
+    "paper_comparison": "bounded Case metrics are not claimed to equal Table C1",
+    "regional_parameters": "rounded paper Eqs. 2-3; opaque MATLAB LinearModel not executed"
+  },
+  "paper_metrics": [
+    "daily SWE RMSE and bias",
+    "snow-year peak SWE RMSE, bias and relative bias",
+    "snow-year NSE",
+    "last-peak snowmelt-onset bias on complete-SWE snow years only"
+  ],
+  "paths": {
+    "original_calibration": "data/original_alpine_parameters.csv.gz",
+    "private_b": "data/private_b.csv.gz",
+    "private_c": "data/private_c.csv.gz",
+    "public_a": "data/public_a.csv.gz"
+  },
+  "reference_sha256": {
+    "original_calibration": "bd425b5675814db9490dde8a0e84d0c21cac26bcfd6edcba8a5ede28a1a89ba6",
+    "private_b": "9a48e8e717ec2decdb924e0419cdf042e82df6d2754715cd1418e6eeb48ab436",
+    "private_c": "b882797c3f4d078aefd27638a7286d1bac0767e64454edcc27bfa426de64ba5a",
+    "public_a": "0c8222eae368adfbd514071ddc47c8853d2704539c3f1ead77939f3c1f2cb3b2"
+  },
+  "s1": {
+    "physical_swe_range_mm": [
+      0.0,
+      1223.8
+    ]
+  },
+  "s2": {
+    "maximum_density_kg_m3": 580.0,
+    "minimum_new_snow_nondecrease_fraction": 1.0,
+    "minimum_positive_swe_fraction_on_positive_depth": 0.95,
+    "minimum_swe_standard_deviation_mm": 7.130008584939645,
+    "new_snow_depth_increase_threshold_m": 0.02362476,
+    "new_snow_swe_decrease_tolerance_mm": 1e-08,
+    "zero_depth_swe_tolerance_mm": 1e-08
+  },
+  "s3": {
+    "absolute_snowmelt_onset_bias_max_days": 7.3,
+    "minimum_year_balanced_mse_gain_mm2": -1e-06,
+    "onset_threshold_basis": "paper Table C1 absolute Kuhtai DeltaSNOWRegio snowmelt-onset bias",
+    "peak_rmse_max_mm": 48.29677091025967,
+    "reference_c": "builder's DeltaSNOW_Regio rebuild (anchor of the author-method level)",
+    "reported_not_judged": [
+      "daily_bias_mm",
+      "peak_bias_mm",
+      "peak_relative_bias_percent",
+      "daily_rmse_mm",
+      "median_snow_year_nse"
+    ],
+    "revision": "nh_swe_science_v3",
+    "rule": "S3 (0.6): the error magnitude against the held-out snow-pillow SWE is no worse than C's: (a) the snow-year-balanced daily MSE gain over C, averaged over the 14 held-out snow years, is >= 0; (b) the peak RMSE is <= C's; (c) the absolute snowmelt-onset bias is <= 7.3 days. Comparisons (a) and (b) carry a 1e-6 float tolerance."
+  },
+  "s4": {
+    "absolute_snowmelt_onset_bias_max_days": 7.3,
+    "minimum_bootstrap_mse_gain_lower_mm2": 0.0,
+    "minimum_improved_snow_years": 5,
+    "minimum_median_nse_gain": 0.011311432991287118,
+    "minimum_relative_daily_rmse_gain": 0.18049867204022543,
+    "minimum_relative_peak_rmse_gain": 0.19687784742805287,
+    "orig_primary_bootstrap_lower_mm2": 372.1453953470653
+  },
+  "s5": {
+    "absolute_transfer_snowmelt_onset_bias_max_days": 7.3,
+    "minimum_all_bootstrap_mse_gain_lower_mm2": 0.0,
+    "minimum_all_median_nse_gain": 0.008485091503607767,
+    "minimum_all_relative_daily_rmse_gain": 0.17006327759577813,
+    "minimum_all_relative_peak_rmse_gain": 0.22378603892397098,
+    "minimum_improved_all_snow_years": 10,
+    "minimum_improved_transfer_snow_years": 5,
+    "minimum_transfer_bootstrap_mse_gain_lower_mm2": 0.0,
+    "orig_all_bootstrap_lower_mm2": 241.23894160253417,
+    "orig_transfer_bootstrap_lower_mm2": 37.16646602420693
+  },
+  "schema_version": "1.0",
+  "validation_fidelity": "reconstructed"
+}

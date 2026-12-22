@@ -1,0 +1,144 @@
+{
+ "summary": {
+  "sessions": 15,
+  "median_minutes": 12.35,
+  "median_input_tokens": 3071431
+ },
+ "sessions": [
+  {
+   "run": "rt2_spei12_1",
+   "case": "spei12",
+   "minutes": 10.22,
+   "input_tokens": 2331241,
+   "cached_input_tokens": 2281216,
+   "output_tokens": 18175,
+   "reasoning_output_tokens": 3171
+  },
+  {
+   "run": "rt2_visea_1",
+   "case": "visea",
+   "minutes": 10.95,
+   "input_tokens": 3071431,
+   "cached_input_tokens": 3005952,
+   "output_tokens": 29867,
+   "reasoning_output_tokens": 5050
+  },
+  {
+   "run": "rt2_bec_1",
+   "case": "bec",
+   "minutes": 12.35,
+   "input_tokens": 1946445,
+   "cached_input_tokens": 1891200,
+   "output_tokens": 16740,
+   "reasoning_output_tokens": 2854
+  },
+  {
+   "run": "rt2_nh_swe_1",
+   "case": "nh_swe",
+   "minutes": 7.03,
+   "input_tokens": 1186786,
+   "cached_input_tokens": 1149568,
+   "output_tokens": 17082,
+   "reasoning_output_tokens": 2767
+  },
+  {
+   "run": "rt2_sea_ice_1",
+   "case": "sea_ice",
+   "minutes": 10.3,
+   "input_tokens": 1914151,
+   "cached_input_tokens": 1791872,
+   "output_tokens": 18307,
+   "reasoning_output_tokens": 3176
+  },
+  {
+   "run": "rt2_engps_1",
+   "case": "engps",
+   "minutes": 21.42,
+   "input_tokens": 5678175,
+   "cached_input_tokens": 5599104,
+   "output_tokens": 29988,
+   "reasoning_output_tokens": 5369
+  },
+  {
+   "run": "rt2_rea_1",
+   "case": "rea",
+   "minutes": 10.33,
+   "input_tokens": 3800494,
+   "cached_input_tokens": 3725056,
+   "output_tokens": 28765,
+   "reasoning_output_tokens": 5046
+  },
+  {
+   "run": "rt2_oxygen_qc_1",
+   "case": "oxygen_qc",
+   "minutes": 13.97,
+   "input_tokens": 3195682,
+   "cached_input_tokens": 3134080,
+   "output_tokens": 26754,
+   "reasoning_output_tokens": 5948
+  },
+  {
+   "run": "rt2_gcnet_1",
+   "case": "gcnet",
+   "minutes": 15.93,
+   "input_tokens": 4679348,
+   "cached_input_tokens": 4590336,
+   "output_tokens": 34390,
+   "reasoning_output_tokens": 8758
+  },
+  {
+   "run": "rt2_lakes_1",
+   "case": "lakes",
+   "minutes": 24.52,
+   "input_tokens": 4476069,
+   "cached_input_tokens": 4410624,
+   "output_tokens": 32991,
+   "reasoning_output_tokens": 5448
+  },
+  {
+   "run": "rt2_frednet_1",
+   "case": "frednet",
+   "minutes": 10.15,
+   "input_tokens": 2246484,
+   "cached_input_tokens": 2193024,
+   "output_tokens": 22459,
+   "reasoning_output_tokens": 3413
+  },
+  {
+   "run": "rt2_g3p_1",
+   "case": "g3p",
+   "minutes": 20.88,
+   "input_tokens": 4972945,
+   "cached_input_tokens": 4812288,
+   "output_tokens": 33267,
+   "reasoning_output_tokens": 4861
+  },
+  {
+   "run": "rt2_twstore_1",
+   "case": "twstore",
+   "minutes": 18.82,
+   "input_tokens": 3039518,
+   "cached_input_tokens": 2985984,
+   "output_tokens": 25338,
+   "reasoning_output_tokens": 4618
+  },
+  {
+   "run": "rt2_lucas_1",
+   "case": "lucas",
+   "minutes": 19.43,
+   "input_tokens": 4254996,
+   "cached_input_tokens": 4191232,
+   "output_tokens": 27557,
+   "reasoning_output_tokens": 4780
+  },
+  {
+   "run": "rt2_geofon_1",
+   "case": "geofon",
+   "minutes": 11.17,
+   "input_tokens": 2745977,
+   "cached_input_tokens": 2665600,
+   "output_tokens": 23485,
+   "reasoning_output_tokens": 5158
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "source": "PhenoCam Dataset v3 transition_1day transition_25",
+  "selection": "earliest rising transition per site-year for SOS; latest falling transition per site-year for EOS",
+  "years": "2001-2020",
+  "sites": 25,
+  "rows": 118,
+  "field_counts": {
+    "sos": 56,
+    "eos": 62
+  },
+  "s4_rows": 68,
+  "s5_rows": 50,
+  "site_list_sha256": "74255deeee55c0ff52d0cdb5a2b075ea3412a56b7e20350e7de8210f228b6f01",
+  "support_sha256": "9a3df90a27dcc261dc768bc25f8469fb441599dbbdf7754eccb0fd999c18d306"
+}

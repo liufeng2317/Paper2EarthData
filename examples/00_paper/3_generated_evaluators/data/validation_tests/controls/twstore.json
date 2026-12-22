@@ -1,0 +1,47 @@
+{
+ "case": "twstore",
+ "form": "grid",
+ "unit": "cell",
+ "time": "time",
+ "space": [
+  "lat",
+  "lon"
+ ],
+ "primary": {
+  "file": "twstore_monthly_1984_2020.nc",
+  "variables": {
+   "twsa": "mm"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift",
+  "space_shift"
+ ],
+ "smooth": "5 x 5 cells",
+ "fixed": [
+  "valid_land",
+  "region_id",
+  "superregion_id",
+  "cell_id",
+  "cell_area",
+  "twsa_variance"
+ ],
+ "held_out_method": "inverse-distance interpolation from a regular 1-in-4 subsample of the cells",
+ "exemptions": {
+  "families": [
+   "bias",
+   "noise"
+  ],
+  "controls": [
+   "smooth"
+  ],
+  "reason": "an anomaly product whose effective resolution is a few hundred kilometres (article): a constant bias is removed by definition, and cell-scale noise and a 5 x 5 cell (about 250 km) smoothing lie below the resolution the product resolves"
+ }
+}

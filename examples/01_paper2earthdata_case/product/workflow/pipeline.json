@@ -1,0 +1,9 @@
+{
+  "schema_version": "pipeline/v1",
+  "stages": [
+    {"name": "construct", "script": "stages/construct_swe.py", "role": "construct", "outputs": ["nh_swe_kuhtai.csv.gz", "representative_swe.png", "construction_record.json"], "description": "Select densities using public calibration and reconstruct SWE."},
+    {"name": "validate", "script": "stages/validate_product.py", "role": "evidence", "depends_on": ["construct"], "outputs": ["validation_evidence.json"], "description": "Independently check source preservation, recurrence, values, block boundary, figure, and temporal behaviour."}
+  ],
+  "reproduction": {"tolerance": {"default": {"rtol": 0, "atol": 0.0005}}, "seed": null, "threads": 1},
+  "sample": {"locality_preserving": false, "shipped": true, "description": "Two complete snow years exercise calibration, state, plotting, and validation. Candidate selection depends on the available calibration period, so sample outputs are checked against shipped expected outputs rather than treated as a cut of the full product.", "max_bytes": 100000}
+}

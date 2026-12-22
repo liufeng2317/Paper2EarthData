@@ -1,0 +1,16 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "zero_depth_zero_swe",
+ "anchor_type": "observation",
+ "metric": "violations",
+ "value": 0,
+ "threshold": 0,
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": ""
+}

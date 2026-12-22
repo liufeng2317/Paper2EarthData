@@ -1,0 +1,224 @@
+{
+ "case": "twstore",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_twstore_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "ddedd3afd7fef440acb27e119e96c05e1ce211b3e70dc1fff3502974fda18e28"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "ddedd3afd7fef440acb27e119e96c05e1ce211b3e70dc1fff3502974fda18e28"
+   }
+  },
+  {
+   "id": "metadata",
+   "family": "metadata",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "0b9cb6cb5b6016be5adf29fd2d8fa69133066eaf9c42efe7bf103d23bfccfd0f"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "8a9d5337e1378570d388b4a496a643a62c602798fa0af4b5d18ffbbb7a8b9ccc"
+   }
+  },
+  {
+   "id": "climatology",
+   "family": "climatology",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "98df7dd68704502bb45bc23dac66b2df9e0c109e1a474b66b8ee381f44aee8a5"
+   }
+  },
+  {
+   "id": "smooth",
+   "family": "smooth",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "c6495c55e74042b9013acf2f20c33df3d8f8e7fe98fea6f76d6fe979334a5898"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "ecbbd20da169a9b6c37721f11a2b8534f84f7fbc4e45d288ff1482123ded18f8"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "60cab6c166e67c251a4f3929cb4c0e1e149a47d61d60a182ecfb6a9843f9de64"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "00a7b78772acc4933bdd24ab103149e6e90e1b45e6553bc1c463b2f535c08421"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "6f16f4152b2df158fd091ff349ea710d627051718754c5c7d365bd6adcc7bfad"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "63ab72ba7ae7df40080b86decce8c843e3e225c77ed2b0551ad21a228699812b"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "47b8541f2c941af1247860095d48d6b2c7ec09e1eec2f8d97bb57898012cbaad"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "7bc6a3258e10fea162871030b63b5d8ce5a1667bbbdf3c2decd780c1d381b3c6"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "54ac011dcbcb601eadf4cd7448fa0940d35dac5909203fd89ed9ec6dbc6b41f1"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "55bf482187a7154a1f7f92cf1451a8b26f184ffa2d9bba7e9069acab3ad09ec5"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "de70a7a78fc58481c947ad07a375444a126c2a0d3af136a300ce5b8f8ee6fd7e"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "9f63acba05a743c6cfafe246a30439f9b4b8f7d9cdccac248a6e53adabdc49af"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "8a5d50f8596f115dfeb49394cb91e921b651542621fbba09ff2806d1f1368fce"
+   }
+  },
+  {
+   "id": "time_shift_weak",
+   "family": "time_shift",
+   "strength": 1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "f8d9ba2e4a49c05e981480b8e9382a937f0c802f0109eac6d5129877d9cc3ed9"
+   }
+  },
+  {
+   "id": "time_shift_medium",
+   "family": "time_shift",
+   "strength": 3,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "9b1859ba1edcd5b8e02ad50ea8d4dd699e4ed773813a6a7a9f4627e9b2144972"
+   }
+  },
+  {
+   "id": "time_shift_strong",
+   "family": "time_shift",
+   "strength": 6,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "4c67a9ffd034494caa93f966154411c04f59caf9b9117f25199de23a24d9f009"
+   }
+  },
+  {
+   "id": "space_shift_weak",
+   "family": "space_shift",
+   "strength": 1,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "59fa6304d1422e6c3b0f46e3cd40bc34f23b28440a6a5d22b99f33881dc8d293"
+   }
+  },
+  {
+   "id": "space_shift_medium",
+   "family": "space_shift",
+   "strength": 3,
+   "expect": "ordered",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "bcdcb952c11068c6203ef849905d7043acb4fce5d6fc50d7c02e4eadfea23513"
+   }
+  },
+  {
+   "id": "space_shift_strong",
+   "family": "space_shift",
+   "strength": 10,
+   "expect": "below",
+   "files": {
+    "twstore_monthly_1984_2020.nc": "49629f5d49e865e9ef86248432fc49b9acbbedc8ae0c8ae42da35f44302be584"
+   }
+  }
+ ]
+}

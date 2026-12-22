@@ -1,0 +1,79 @@
+{
+ "regional_extension": {
+  "stations": 34,
+  "heldout_obs": 8978,
+  "heldout_snow_years": 693,
+  "runs": 3,
+  "stations_equal_to_construction": {
+   "nd_nh_swe_1": 34,
+   "nd_nh_swe_2": 34,
+   "nd_nh_swe_3": 34
+  }
+ },
+ "new_dataset": {
+  "stations": 217,
+  "validation_stations": 34,
+  "skills_offered": 15,
+  "snow_years": 9281,
+  "period_start_median": 1977,
+  "period_end_median": 2015,
+  "stations_to_2020": 91,
+  "dates_specified": 27843,
+  "heldout_index_points": 1817,
+  "runs": {
+   "sd_nh_swe_1": {
+    "values": 21319,
+    "skills_read": [
+     "nh-swe"
+    ]
+   },
+   "sd_nh_swe_2": {
+    "values": 19845,
+    "skills_read": [
+     "nh-swe"
+    ]
+   },
+   "sd_nh_swe_3": {
+    "values": 17760,
+    "skills_read": [
+     "nh-swe",
+     "spei12"
+    ]
+   }
+  },
+  "before_droughts": {
+   "series_first_year": 1961,
+   "series_last_year": 2026,
+   "series_years": 66,
+   "widest_year": 1988,
+   "widest_share": 0.496,
+   "documented": {
+    "1961": {
+     "snow_year": 1960,
+     "share": 0.017,
+     "percentile": 13.6
+    },
+    "1977": {
+     "snow_year": 1976,
+     "share": 0.229,
+     "percentile": 81.8
+    },
+    "1988": {
+     "snow_year": 1987,
+     "share": 0.496,
+     "percentile": 100.0
+    },
+    "2001": {
+     "snow_year": 2000,
+     "share": 0.161,
+     "percentile": 69.7
+    },
+    "2002": {
+     "snow_year": 2001,
+     "share": 0.336,
+     "percentile": 93.9
+    }
+   }
+  }
+ }
+}

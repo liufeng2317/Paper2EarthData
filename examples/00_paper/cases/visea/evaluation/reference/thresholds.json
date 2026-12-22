@@ -1,0 +1,72 @@
+{
+  "aggregate_gain": {
+    "mae_min": 0.01,
+    "rmse_min": 0.02
+  },
+  "author_aggregate": {
+    "bias": -0.13594767273426478,
+    "correlation": 0.2605152436509216,
+    "mae": 0.7734608056677942,
+    "rmse": 1.2145993700018844
+  },
+  "author_blocks": {
+    "geographic_transfer_blocks": {
+      "northern_high": {
+        "bias": 0.3933871629109999,
+        "correlation": 0.532028310158643,
+        "count": 30,
+        "mae": 0.6886194353556665,
+        "rmse": 0.8915228562046474
+      },
+      "northern_low_mid": {
+        "bias": -0.7128648916390911,
+        "correlation": -0.10354604862722057,
+        "count": 22,
+        "mae": 1.1234021454518184,
+        "rmse": 1.7641177973653925
+      },
+      "southern_hemisphere": {
+        "bias": -0.33518931357500004,
+        "correlation": 0.7991405140878524,
+        "count": 16,
+        "mae": 0.45136903279999996,
+        "rmse": 0.7073836235453498
+      }
+    },
+    "macro_igbp_blocks": {
+      "forest": {
+        "bias": -0.033316294929411815,
+        "correlation": 0.29406881651585787,
+        "count": 34,
+        "mae": 0.748271251835294,
+        "rmse": 0.9420062578037806
+      },
+      "managed_and_wetland": {
+        "bias": -0.4719436287857145,
+        "correlation": -0.27589043225927784,
+        "count": 14,
+        "mae": 1.3494182247857143,
+        "rmse": 2.120327209443965
+      },
+      "open_vegetation": {
+        "bias": -0.07522384576650007,
+        "correlation": 0.7558809609369834,
+        "count": 20,
+        "mae": 0.4131128538005001,
+        "rmse": 0.6002211805110619
+      }
+    }
+  },
+  "author_product_ceiling": 0.6,
+  "block_gain_min": 0.005,
+  "noninferiority_tolerance": 1e-12,
+  "physical": {
+    "minimum_interdecile_range": 0.25,
+    "minimum_rounded_unique": 10,
+    "minimum_standard_deviation": 0.05
+  },
+  "public_input_sha256": "014d0bfc6ec3dfdb1fafcc13d943e975104d93f99aa772ed0d08eed405062f3f",
+  "schema_version": "1.0",
+  "support_count": 68,
+  "author_mae_tolerance_mm_d": 0.2
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "io_spec/v1",
+  "inputs": [
+    {
+      "name": "kuhtai_daily_input.csv.gz",
+      "optional": true,
+      "format": "gzip-compressed CSV",
+      "description": "Default daily Kühtai snow depth and public calibration SWE. The input_file parameter may select another relative gzip CSV of the same schema; this default declaration is optional so such a file can be used by itself.",
+      "variables": [
+        {"name": "date", "description": "Supplied civil date, preserved without timezone reinterpretation."},
+        {"name": "snow_year_start", "description": "Year in which the 1 September snow year begins."},
+        {"name": "snow_depth_m", "units": "m"},
+        {"name": "f_snd", "description": "Source snow-depth quality flag."},
+        {"name": "calibration_swe_mm", "units": "mm", "description": "Sparse public calibration observation; blank is missing."},
+        {"name": "calibration_f_swe", "description": "Source calibration SWE flag."}
+      ],
+      "source": {"description": "Public Kühtai observations selected at source TIME=07:00.", "doi": "10.5281/zenodo.556110", "license": "CC-BY-4.0", "redistributable": true}
+    }
+  ],
+  "outputs": [
+    {"name": "nh_swe_kuhtai.csv.gz", "format": "gzip-compressed UTF-8 CSV", "role": "data", "description": "Daily reconstructed SWE.", "variables": [{"name": "date"}, {"name": "swe_mm", "units": "mm"}]},
+    {"name": "representative_swe.png", "format": "PNG", "role": "figure", "description": "Complete reconstruction with public calibration observations and date gap."},
+    {"name": "construction_record.json", "format": "JSON", "role": "evidence", "description": "Complete construction, calibration, configuration, and physical-check record."},
+    {"name": "validation_evidence.json", "format": "JSON", "role": "evidence", "description": "Independent workflow validation evidence records."}
+  ]
+}

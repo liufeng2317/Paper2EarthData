@@ -1,0 +1,55 @@
+{
+  "version": "sensitivity_only_v1",
+  "scope": "Sensitivity-calibrated local reconstruction; not full instrument-response paper reproduction",
+  "travel_time_model": "ak135",
+  "phase": "P",
+  "pretrigger_seconds": 10,
+  "duration_rules": [
+    [
+      7.5,
+      90
+    ],
+    [
+      8.5,
+      120
+    ],
+    [
+      null,
+      180
+    ]
+  ],
+  "noise": {
+    "end": "signal_start",
+    "maximum_seconds": "signal_duration",
+    "minimum_seconds": 30,
+    "start": "max(trace_start, signal_start - signal_duration)"
+  },
+  "samples": "half-open windows [start,end), actual samples only; no gap filling or time-domain padding",
+  "preprocessing": {
+    "detrend": "constant separately per window",
+    "taper": "symmetric Tukey alpha=0.1 separately per window",
+    "filter": "none"
+  },
+  "fft": {
+    "length": "max(16384, next_power_of_two(number_of_samples))",
+    "amplitude": "dt * abs(rfft(taper * demean(counts / Scale)))",
+    "interpolation": "not-a-knot cubic spline to lookup frequency grid; reject negative amplitudes"
+  },
+  "snr": {
+    "definition": "mean((V_signal / sqrt(dt * sum(w_signal**2))) / (V_noise / sqrt(dt * sum(w_noise**2)))) on lookup grid",
+    "minimum_exclusive": 3,
+    "noise_amplitudes": "strictly positive; no denominator floor"
+  },
+  "energy": "Use unnormalized V_signal, NOT the SNR density normalization; follow the propagation lookup",
+  "selection": "one trace per event/network/station: highest valid SNR, then ascending location code, manifest relative path, trace start time, trace index",
+  "minimum_stations_before_trim": 8,
+  "trim_quantiles": [
+    0.05,
+    0.95
+  ],
+  "quantile_method": "linear, inclusive bounds",
+  "event_stddev_ddof": 0,
+  "metadata_match": "unique network/station/location/channel epoch covering the trace; metadata and waveform sample rates must agree (relative tolerance 1e-5, absolute 1e-8 Hz)",
+  "distance": "spherical great-circle degrees; reject outside lookup domain [20,97.5]",
+  "sample_endpoint_tolerance_seconds": 1e-06
+}

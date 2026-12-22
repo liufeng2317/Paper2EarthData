@@ -1,0 +1,25 @@
+{
+ "case": "bec",
+ "form": "points",
+ "unit": "query_id",
+ "primary": {
+  "file": "bec_southern_ocean_sss_corrected.parquet",
+  "variables": {
+   "corrected_sss_psu": "psu"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units"
+ ],
+ "note": "no input-copy baseline: the task input's author_sss equals the author product value by value (prior check), so a copy is the author product itself, at author level by definition",
+ "held_out_method": "each unit takes the value of its nearest other unit (by coordinates where given, else by order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

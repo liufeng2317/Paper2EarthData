@@ -1,0 +1,8 @@
+# Settings of this dataset in the paper's experiments. Data paths are relative to data_archive_dir in config.yaml.
+name: geofon_energy_magnitude_catalog   # the dataset's name in the experiment data files
+article_doi: 10.5194/essd-16-1733-2024
+code_env: seismoagent                   # conda environment of the agent's sessions and of the product
+test_env: seismoagent                   # conda environment of the regeneration test
+data:
+  article: case_data/geofon/article.md  # the article as given to the agent
+  inputs: case_data/geofon/inputs       # the inputs of the reproduction task

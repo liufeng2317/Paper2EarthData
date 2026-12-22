@@ -1,0 +1,14 @@
+{
+ "gcnet": {
+  "original_station_hours": 55657,
+  "original_stations": [
+   "DYE2",
+   "EGRIP",
+   "GITS",
+   "SWISS_CAMP"
+  ]
+ },
+ "oxygen_qc": {
+  "new_profiles": 72
+ }
+}

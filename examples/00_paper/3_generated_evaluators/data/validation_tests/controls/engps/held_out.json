@@ -1,0 +1,107 @@
+{
+ "case": "engps",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_engps_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "820ed582f21521fa05ec7796a866ba60be33aec76dd8e93bc2e3a823aed9dea9"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "01d3c14a548add87d2473c938b3e85a70612ac7dff7200db1bf5948f1f609339"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "6e6999516aff3edc0e0e0cc4e180eb70c3a8acb2b7dd6932244f6154491d5ea9"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "228249424c84a45e81deee7b1ba05a8894b0a67ffe87dea1f289060a58fd4ff0"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "ff5b6d9bbcdd6879d7ffa98d2a6dc1818968725c39e646858d1507de527abcf4"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "4fbbafd0d9b231d1c1718e3b1f9d671866355a30f6ee3524b911fecabfd458b6"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "8ed52d8a87ebbfeaf7ce91d8d2bfff96b175919032180b8ac55c30a07b5634c6"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "ed532ee9f040423ad6dc4db58f1b2a468fa2a2f0c379824ba75ff473f48a952c"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "5fecc73b6f4feca3662fec8f7fd240b497a17771f60db4f0228debb7bdd28ef6"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "engps_iwv_product.csv": "e71c01ad707f0059e758f1ce569d72492e6284c03c89db44c5e46fe420eb24aa"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "engps_iwv_product.csv": "9d5c324785e73943adb5e392b6120b7e3f95b7029868d50210d294893ea79110"
+   }
+  }
+ ]
+}

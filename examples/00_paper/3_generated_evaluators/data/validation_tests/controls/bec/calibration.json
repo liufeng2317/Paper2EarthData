@@ -1,0 +1,143 @@
+{
+ "case": "bec",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_bec_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "8a5a51f6e8da46a1a2ba57626a70f81ccf2c5e977bf9e28705637c3044de64b0"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "edaef922f800778d2f658b8b35f5b2af50d73975c27eb19381d0ef16f8480912"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "605959a20bd95012ad15aee455d8ea5b427f3648d4c800f42c3354bc7a5cfe02"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "e0c68b1277b96018fb3b2fae602bfb4c5ac07e4f6af79b5b9aca9546299ec66d"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "2bc1b78ee09e5d18e24c7051d54fd410c3c60fac941899017677ccb8c487e6f7"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "8ecbfb7d0f1bced9c58c583dae5f0d6ba65ada8a2b5250e1e0165fdbfd9803b6"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "798276853dc73f9f744a273828033071ea89cbbe684089fe2d89592978828f7b"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "369695492c4e1a5d1ae2592904cf8afbdf327545bf66d307513af615f6eb396e"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "e33e6c215dee0e57fbcc3e4741cd1a6ed746f533fd9bc1aa05ab637f212a2d50"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "501a72cbe15388be5c2bcee373cd93bda18b46474b39cfae158ab0ee3fd2421c"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "90232090320996873d559b748cc0a44f1a10af969ce9eced0a4da770d9926e9a"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "f24f6565e6e22da200fd52dccc08d6bd01623b09c0f8a79327e6ddb8e100a28c"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "d6e6a89317cd68d5165c188b5c8a27c0fe058860bb135467e6d3e58de29ead13"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "8d39ee57b488a8f68bc76305b6da0779f0c5fce8598bf2db693676e2ddc48aba"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "bec_southern_ocean_sss_corrected.parquet": "e7588a583c2e144d394c03bc95712935a8ce9ef9435e2ec3e4860f66e2491a85"
+   }
+  }
+ ]
+}

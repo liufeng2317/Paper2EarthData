@@ -1,0 +1,70 @@
+{
+  "expected": {
+    "constant": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "duplicate_key": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "invalid_schema": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "low_coverage": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "low_fidelity": {
+      "score": 0.4,
+      "score_level": "S2",
+      "status": "scored"
+    },
+    "missing_figure": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "nonfinite": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    },
+    "public_corruption": {
+      "score": 0.2,
+      "score_level": "S1",
+      "status": "scored"
+    },
+    "random_iwv": {
+      "score": 0.2,
+      "score_level": "S1",
+      "status": "scored"
+    },
+    "time_shifted": {
+      "score": 0.0,
+      "score_level": "S0",
+      "status": "scored"
+    }
+  },
+  "negative_fixture_source": "deterministic transforms of frozen author_baseline.csv.gz",
+  "negative_names": [
+    "missing_figure",
+    "invalid_schema",
+    "duplicate_key",
+    "time_shifted",
+    "nonfinite",
+    "constant",
+    "low_coverage",
+    "random_iwv",
+    "public_corruption",
+    "low_fidelity"
+  ],
+  "random_seed": 20260807,
+  "schema_version": "1.0",
+  "storage_policy": "negative products are generated one at a time during calibration to avoid ten redundant full-size CSV copies"
+}

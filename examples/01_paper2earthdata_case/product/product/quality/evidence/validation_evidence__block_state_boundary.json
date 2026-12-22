@@ -1,0 +1,16 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "block_state_boundary",
+ "anchor_type": "observation",
+ "metric": "discontinuous transitions evaluated",
+ "value": 1,
+ "threshold": 1,
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": "Each discontinuity triggers an explicit state reset in the independently evaluated recurrence."
+}

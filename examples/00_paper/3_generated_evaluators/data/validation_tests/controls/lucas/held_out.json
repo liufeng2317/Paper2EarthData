@@ -1,0 +1,53 @@
+{
+ "case": "lucas",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_lucas_1",
+ "controls": [
+  {
+   "id": "reassign_weak_medium",
+   "family": "reassign",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "f284ef5caa1d6da2276918f41803c874cf77ae36334e0fcb446b70b50828c5ba"
+   }
+  },
+  {
+   "id": "reassign_medium_strong",
+   "family": "reassign",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "b702238874a1844f60613d30359dc54bf0f75c9e4259430f5ff0a2d6aa64333a"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "0062693d1a8072caac77d67a7b7c0be7472acbdd3f1b726aeb092524deb7b734"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "23190516a0c3df0bd905a4e604f0c49240e0cfcee64a277ced26f5afe98b29b2"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "lucas_crop_sequence_2012_2018.csv": "27e942774d60349021befe0da1d9cbb68f903d946e032259f337a974c6c28f0f"
+   }
+  }
+ ]
+}

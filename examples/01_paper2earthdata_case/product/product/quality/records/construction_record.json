@@ -1,0 +1,2406 @@
+{
+  "schema_version": "nh-swe-construction/v1",
+  "product": "K\u00fchtai daily SWE reconstructed from supplied daily snow depth",
+  "approach": {
+    "name": "mass-conserving depth-increment bucket",
+    "justification": "A self-contained analogue of the article's temporal \u0394SNOW concept. It uses preceding depth, represents new snow, observed settlement/densification and melt, and requires no forbidden meteorological or model inputs.",
+    "equations": [
+      "For H_t=0: SWE_t=0.",
+      "For H_t>H_(t-1): SWE_t=SWE_(t-1)+rho_fresh*(H_t-H_(t-1)).",
+      "For 0<H_t<=H_(t-1): SWE_t=min(SWE_(t-1),rho_max*H_t).",
+      "With H in m and density in kg m^-3, H*rho is numerically SWE in mm."
+    ],
+    "process_interpretation": {
+      "fresh_snow": "Every positive measured depth increment is a new layer represented by rho_fresh.",
+      "densification": "A depth decline retains SWE while implied bulk density remains at or below rho_max; thus observed settlement supplies the densification trajectory.",
+      "melt": "When retaining prior SWE would exceed rho_max, SWE is reduced to rho_max times observed depth; zero depth empties the pack.",
+      "state": "Previous depth and SWE carry across every adjacent day, including snow-year boundaries. Both reset before the first row of each discontinuous date block; zero depth empties SWE but does not otherwise create an artificial annual reset."
+    }
+  },
+  "parameters_and_constants": {
+    "submitted_fresh_density_kg_m3": 120,
+    "submitted_maximum_density_kg_m3": 300,
+    "date_continuity_days": 1,
+    "zero_depth_tolerance_m": 0.0,
+    "output_decimals_mm": 3,
+    "physical_justification": "Candidate bounds are within the article's published calibration ranges (fresh 50\u2013200 and maximum 300\u2013600 kg m^-3). Maximum density is a capacity/phase-transition parameter, not post-hoc clipping."
+  },
+  "calibration": {
+    "used": true,
+    "observations": "Only finite calibration_swe_mm values in supplied snow years 1992\u20131996; blanks are excluded, never zero-filled. Source flags are retained in the input but no undocumented flag filtering is imposed.",
+    "predeclared_candidate_grid": {
+      "fresh_density_kg_m3": [
+        60,
+        80,
+        100,
+        120,
+        140,
+        160,
+        180
+      ],
+      "maximum_density_kg_m3": [
+        300,
+        350,
+        400,
+        450,
+        500,
+        550,
+        600
+      ]
+    },
+    "predeclared_selection_rule": "Minimise RMSE over eligible public observations; break exact ties by smaller absolute bias, then lexicographic candidate ID. The submitted configuration applies this rule to all five public years. Generalisation check is leave-one-snow-year-out: choose on four years and score once on the held-out year.",
+    "metric_definitions": {
+      "error": "reconstructed minus observed, mm",
+      "rmse": "sqrt(mean(error^2))",
+      "bias": "mean(error)",
+      "mae": "mean(abs(error))"
+    },
+    "all_candidate_results_full_calibration": [
+      {
+        "candidate_id": "C01",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 69.13074383319332,
+        "bias_mm": -39.339074550128615,
+        "mae_mm": 40.16478149100261
+      },
+      {
+        "candidate_id": "C02",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 68.61918894347009,
+        "bias_mm": -38.059832904884395,
+        "mae_mm": 39.22538560411315
+      },
+      {
+        "candidate_id": "C03",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 68.5387252854415,
+        "bias_mm": -37.304627249357395,
+        "mae_mm": 39.31516709511572
+      },
+      {
+        "candidate_id": "C04",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 68.63669143622134,
+        "bias_mm": -36.73586118251936,
+        "mae_mm": 39.673778920308514
+      },
+      {
+        "candidate_id": "C05",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 68.784293246564,
+        "bias_mm": -36.28239074550137,
+        "mae_mm": 39.97879177377895
+      },
+      {
+        "candidate_id": "C06",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 68.96138463440315,
+        "bias_mm": -35.89562982005149,
+        "mae_mm": 40.23830334190234
+      },
+      {
+        "candidate_id": "C07",
+        "fresh_density_kg_m3": 60,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 69.09887219642218,
+        "bias_mm": -35.60642673521858,
+        "mae_mm": 40.400257069408774
+      },
+      {
+        "candidate_id": "C08",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 43.44927042260977,
+        "bias_mm": -23.161568123393337,
+        "mae_mm": 24.6116966580977
+      },
+      {
+        "candidate_id": "C09",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 42.82050973522592,
+        "bias_mm": -20.944987146529602,
+        "mae_mm": 23.70694087403599
+      },
+      {
+        "candidate_id": "C10",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 43.08853234373709,
+        "bias_mm": -19.323778920308524,
+        "mae_mm": 24.256683804627247
+      },
+      {
+        "candidate_id": "C11",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 43.744151059633374,
+        "bias_mm": -18.009447300771235,
+        "mae_mm": 24.930398457583518
+      },
+      {
+        "candidate_id": "C12",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 44.52571453102934,
+        "bias_mm": -17.034832904884357,
+        "mae_mm": 25.535861182519255
+      },
+      {
+        "candidate_id": "C13",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 45.323467394475685,
+        "bias_mm": -16.408997429305952,
+        "mae_mm": 26.03894601542415
+      },
+      {
+        "candidate_id": "C14",
+        "fresh_density_kg_m3": 80,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 46.18024956484609,
+        "bias_mm": -15.852827763496188,
+        "mae_mm": 26.47287917737788
+      },
+      {
+        "candidate_id": "C15",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 23.471390450201493,
+        "bias_mm": -8.627249357326479,
+        "mae_mm": 12.302056555269923
+      },
+      {
+        "candidate_id": "C16",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 22.670923191496986,
+        "bias_mm": -5.410025706940874,
+        "mae_mm": 11.766709511568124
+      },
+      {
+        "candidate_id": "C17",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 25.080141469775622,
+        "bias_mm": -2.924807197943447,
+        "mae_mm": 13.575192802056556
+      },
+      {
+        "candidate_id": "C18",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 28.724653519134822,
+        "bias_mm": -0.8451156812339349,
+        "mae_mm": 15.440874035989717
+      },
+      {
+        "candidate_id": "C19",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 31.70781613597995,
+        "bias_mm": 0.6915167095115655,
+        "mae_mm": 16.858611825192803
+      },
+      {
+        "candidate_id": "C20",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 34.546871684534054,
+        "bias_mm": 2.0189588688946003,
+        "mae_mm": 18.090938303341904
+      },
+      {
+        "candidate_id": "C21",
+        "fresh_density_kg_m3": 100,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 37.19684661980883,
+        "bias_mm": 3.2017994858611827,
+        "mae_mm": 19.17866323907455
+      },
+      {
+        "candidate_id": "C22",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 19.646810739570522,
+        "bias_mm": 2.7665809768637315,
+        "mae_mm": 12.185861182519258
+      },
+      {
+        "candidate_id": "C23",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 22.444246547497038,
+        "bias_mm": 8.560282776349618,
+        "mae_mm": 13.7939588688946
+      },
+      {
+        "candidate_id": "C24",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 27.866765732512746,
+        "bias_mm": 12.254627249357315,
+        "mae_mm": 16.908097686375342
+      },
+      {
+        "candidate_id": "C25",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 33.22009005155492,
+        "bias_mm": 14.950128534704376,
+        "mae_mm": 19.47442159383036
+      },
+      {
+        "candidate_id": "C26",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 38.623576254323225,
+        "bias_mm": 17.248200514138844,
+        "mae_mm": 21.73971722365042
+      },
+      {
+        "candidate_id": "C27",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 43.67962544096776,
+        "bias_mm": 19.240102827763522,
+        "mae_mm": 23.720051413881766
+      },
+      {
+        "candidate_id": "C28",
+        "fresh_density_kg_m3": 120,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 47.17363349009802,
+        "bias_mm": 20.70681233933165,
+        "mae_mm": 25.1772493573265
+      },
+      {
+        "candidate_id": "C29",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 28.782068289350807,
+        "bias_mm": 11.250385604113093,
+        "mae_mm": 17.780976863753224
+      },
+      {
+        "candidate_id": "C30",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 35.76492758257936,
+        "bias_mm": 19.791838046272506,
+        "mae_mm": 22.137724935732617
+      },
+      {
+        "candidate_id": "C31",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 44.15565014342656,
+        "bias_mm": 25.667866323907468,
+        "mae_mm": 27.453470437017994
+      },
+      {
+        "candidate_id": "C32",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 51.420520945368224,
+        "bias_mm": 29.83341902313629,
+        "mae_mm": 31.49755784061699
+      },
+      {
+        "candidate_id": "C33",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 56.753489638243785,
+        "bias_mm": 32.711439588689,
+        "mae_mm": 34.34922879177379
+      },
+      {
+        "candidate_id": "C34",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 61.91123912152766,
+        "bias_mm": 35.20269922879183,
+        "mae_mm": 36.835347043701816
+      },
+      {
+        "candidate_id": "C35",
+        "fresh_density_kg_m3": 140,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 66.76383693946279,
+        "bias_mm": 37.38457583547563,
+        "mae_mm": 39.012082262210825
+      },
+      {
+        "candidate_id": "C36",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 35.417464429746985,
+        "bias_mm": 15.893958868894583,
+        "mae_mm": 22.21683804627249
+      },
+      {
+        "candidate_id": "C37",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 49.11533806421319,
+        "bias_mm": 28.53502570694085,
+        "mae_mm": 30.723714652956296
+      },
+      {
+        "candidate_id": "C38",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 60.38129168545593,
+        "bias_mm": 36.81709511568123,
+        "mae_mm": 38.45308483290489
+      },
+      {
+        "candidate_id": "C39",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 69.89660170069718,
+        "bias_mm": 42.76446015424162,
+        "mae_mm": 44.27898457583548
+      },
+      {
+        "candidate_id": "C40",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 77.95532007515945,
+        "bias_mm": 47.30514138817479,
+        "mae_mm": 48.79331619537272
+      },
+      {
+        "candidate_id": "C41",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 83.5071314473842,
+        "bias_mm": 50.43097686375318,
+        "mae_mm": 51.914010282776346
+      },
+      {
+        "candidate_id": "C42",
+        "fresh_density_kg_m3": 160,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 88.45930745009329,
+        "bias_mm": 53.06182519280202,
+        "mae_mm": 54.53971722365035
+      },
+      {
+        "candidate_id": "C43",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 300,
+        "n": 1556,
+        "rmse_mm": 38.53167161211215,
+        "bias_mm": 17.901542416452397,
+        "mae_mm": 24.064267352185066
+      },
+      {
+        "candidate_id": "C44",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 350,
+        "n": 1556,
+        "rmse_mm": 57.84040281622739,
+        "bias_mm": 34.15025706940877,
+        "mae_mm": 36.22352185089978
+      },
+      {
+        "candidate_id": "C45",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 400,
+        "n": 1556,
+        "rmse_mm": 74.1145956643388,
+        "bias_mm": 45.729691516709515,
+        "mae_mm": 47.25282776349607
+      },
+      {
+        "candidate_id": "C46",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 450,
+        "n": 1556,
+        "rmse_mm": 86.52345458942,
+        "bias_mm": 53.84235218509,
+        "mae_mm": 55.244023136246796
+      },
+      {
+        "candidate_id": "C47",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 500,
+        "n": 1556,
+        "rmse_mm": 96.48229281978907,
+        "bias_mm": 59.85359897172243,
+        "mae_mm": 61.22892030848334
+      },
+      {
+        "candidate_id": "C48",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 550,
+        "n": 1556,
+        "rmse_mm": 105.20499966126856,
+        "bias_mm": 64.72853470437028,
+        "mae_mm": 66.09871465295635
+      },
+      {
+        "candidate_id": "C49",
+        "fresh_density_kg_m3": 180,
+        "maximum_density_kg_m3": 600,
+        "n": 1556,
+        "rmse_mm": 111.01425520450896,
+        "bias_mm": 68.07442159383044,
+        "mae_mm": 69.43971722365043
+      }
+    ],
+    "all_fold_results": [
+      {
+        "held_out_snow_year_start": 1992,
+        "training_years": [
+          1993,
+          1994,
+          1995,
+          1996
+        ],
+        "selected_candidate_id": "C22",
+        "training_result": {
+          "candidate_id": "C22",
+          "n": 1209,
+          "rmse_mm": 20.73278890984397,
+          "bias_mm": 2.1677419354838534,
+          "mae_mm": 12.95516956162118
+        },
+        "held_out_result": {
+          "n": 347,
+          "rmse_mm": 15.271294953857813,
+          "bias_mm": 4.8530259365994155,
+          "mae_mm": 9.50547550432276
+        },
+        "all_training_candidate_results": [
+          {
+            "candidate_id": "C01",
+            "n": 1209,
+            "rmse_mm": 68.88232710639983,
+            "bias_mm": -36.77816377171219,
+            "mae_mm": 37.82597187758478
+          },
+          {
+            "candidate_id": "C02",
+            "n": 1209,
+            "rmse_mm": 68.36895327348641,
+            "bias_mm": -35.43035566583953,
+            "mae_mm": 36.88246484698098
+          },
+          {
+            "candidate_id": "C03",
+            "n": 1209,
+            "rmse_mm": 68.34627858578743,
+            "bias_mm": -34.68833746898261,
+            "mae_mm": 36.98808933002483
+          },
+          {
+            "candidate_id": "C04",
+            "n": 1209,
+            "rmse_mm": 68.52658139233351,
+            "bias_mm": -34.15483870967742,
+            "mae_mm": 37.41075268817204
+          },
+          {
+            "candidate_id": "C05",
+            "n": 1209,
+            "rmse_mm": 68.76103186923605,
+            "bias_mm": -33.744086021505396,
+            "mae_mm": 37.79007444168735
+          },
+          {
+            "candidate_id": "C06",
+            "n": 1209,
+            "rmse_mm": 69.02299409481655,
+            "bias_mm": -33.407609594706386,
+            "mae_mm": 38.12241521918942
+          },
+          {
+            "candidate_id": "C07",
+            "n": 1209,
+            "rmse_mm": 69.23861499518621,
+            "bias_mm": -33.177667493796555,
+            "mae_mm": 38.348221670802324
+          },
+          {
+            "candidate_id": "C08",
+            "n": 1209,
+            "rmse_mm": 44.52345075905278,
+            "bias_mm": -21.821339950372234,
+            "mae_mm": 23.67278742762616
+          },
+          {
+            "candidate_id": "C09",
+            "n": 1209,
+            "rmse_mm": 43.95267362300525,
+            "bias_mm": -19.42845326716296,
+            "mae_mm": 22.897932175351563
+          },
+          {
+            "candidate_id": "C10",
+            "n": 1209,
+            "rmse_mm": 44.28962166537665,
+            "bias_mm": -17.71166253101736,
+            "mae_mm": 23.464846980976038
+          },
+          {
+            "candidate_id": "C11",
+            "n": 1209,
+            "rmse_mm": 45.00114023001702,
+            "bias_mm": -16.33440860215054,
+            "mae_mm": 24.171794871794894
+          },
+          {
+            "candidate_id": "C12",
+            "n": 1209,
+            "rmse_mm": 45.859999130666,
+            "bias_mm": -15.32737799834575,
+            "mae_mm": 24.857568238213414
+          },
+          {
+            "candidate_id": "C13",
+            "n": 1209,
+            "rmse_mm": 46.74487741913223,
+            "bias_mm": -14.732423490488015,
+            "mae_mm": 25.448387096774205
+          },
+          {
+            "candidate_id": "C14",
+            "n": 1209,
+            "rmse_mm": 47.684873696877766,
+            "bias_mm": -14.213895781637728,
+            "mae_mm": 25.962779156327553
+          },
+          {
+            "candidate_id": "C15",
+            "n": 1209,
+            "rmse_mm": 25.49684941369843,
+            "bias_mm": -8.661703887510338,
+            "mae_mm": 13.124896608767576
+          },
+          {
+            "candidate_id": "C16",
+            "n": 1209,
+            "rmse_mm": 24.88664125894382,
+            "bias_mm": -5.1902398676592245,
+            "mae_mm": 12.87262200165426
+          },
+          {
+            "candidate_id": "C17",
+            "n": 1209,
+            "rmse_mm": 27.424865402569413,
+            "bias_mm": -2.510339123242351,
+            "mae_mm": 14.879239040529363
+          },
+          {
+            "candidate_id": "C18",
+            "n": 1209,
+            "rmse_mm": 31.206653974346676,
+            "bias_mm": -0.2613730355665862,
+            "mae_mm": 16.974358974358974
+          },
+          {
+            "candidate_id": "C19",
+            "n": 1209,
+            "rmse_mm": 34.18874289312311,
+            "bias_mm": 1.3548387096774164,
+            "mae_mm": 18.559139784946236
+          },
+          {
+            "candidate_id": "C20",
+            "n": 1209,
+            "rmse_mm": 37.00915038976677,
+            "bias_mm": 2.7440033085194355,
+            "mae_mm": 19.944168734491313
+          },
+          {
+            "candidate_id": "C21",
+            "n": 1209,
+            "rmse_mm": 39.72743154552407,
+            "bias_mm": 4.0041356492969395,
+            "mae_mm": 21.20016542597188
+          },
+          {
+            "candidate_id": "C22",
+            "n": 1209,
+            "rmse_mm": 20.73278890984397,
+            "bias_mm": 2.1677419354838534,
+            "mae_mm": 12.95516956162118
+          },
+          {
+            "candidate_id": "C23",
+            "n": 1209,
+            "rmse_mm": 22.245796993386595,
+            "bias_mm": 7.508519437551669,
+            "mae_mm": 13.926385442514471
+          },
+          {
+            "candidate_id": "C24",
+            "n": 1209,
+            "rmse_mm": 27.924975110192655,
+            "bias_mm": 11.359636062861862,
+            "mae_mm": 17.118775847808088
+          },
+          {
+            "candidate_id": "C25",
+            "n": 1209,
+            "rmse_mm": 33.75766542855272,
+            "bias_mm": 14.25682382133995,
+            "mae_mm": 19.862117452440035
+          },
+          {
+            "candidate_id": "C26",
+            "n": 1209,
+            "rmse_mm": 39.61609484856445,
+            "bias_mm": 16.738461538461518,
+            "mae_mm": 22.312324234904906
+          },
+          {
+            "candidate_id": "C27",
+            "n": 1209,
+            "rmse_mm": 45.05147464925858,
+            "bias_mm": 18.886848635235733,
+            "mae_mm": 24.45657568238217
+          },
+          {
+            "candidate_id": "C28",
+            "n": 1209,
+            "rmse_mm": 48.648470146991066,
+            "bias_mm": 20.421339950372214,
+            "mae_mm": 25.98693134822171
+          },
+          {
+            "candidate_id": "C29",
+            "n": 1209,
+            "rmse_mm": 29.17092097059935,
+            "bias_mm": 10.400496277915616,
+            "mae_mm": 17.56708023159638
+          },
+          {
+            "candidate_id": "C30",
+            "n": 1209,
+            "rmse_mm": 34.58926273822835,
+            "bias_mm": 18.191976840363946,
+            "mae_mm": 20.977750206782474
+          },
+          {
+            "candidate_id": "C31",
+            "n": 1209,
+            "rmse_mm": 41.871245791738644,
+            "bias_mm": 23.62464846980978,
+            "mae_mm": 25.766253101737018
+          },
+          {
+            "candidate_id": "C32",
+            "n": 1209,
+            "rmse_mm": 49.30446193717972,
+            "bias_mm": 27.81596360628621,
+            "mae_mm": 29.803722084367244
+          },
+          {
+            "candidate_id": "C33",
+            "n": 1209,
+            "rmse_mm": 55.26777255516329,
+            "bias_mm": 30.89677419354841,
+            "mae_mm": 32.853101736972675
+          },
+          {
+            "candidate_id": "C34",
+            "n": 1209,
+            "rmse_mm": 61.03187400313179,
+            "bias_mm": 33.5844499586435,
+            "mae_mm": 35.536641852770884
+          },
+          {
+            "candidate_id": "C35",
+            "n": 1209,
+            "rmse_mm": 66.42617524478541,
+            "bias_mm": 35.942597187758516,
+            "mae_mm": 37.890653432588934
+          },
+          {
+            "candidate_id": "C36",
+            "n": 1209,
+            "rmse_mm": 36.08058300263123,
+            "bias_mm": 15.220347394540948,
+            "mae_mm": 22.12985938792388
+          },
+          {
+            "candidate_id": "C37",
+            "n": 1209,
+            "rmse_mm": 47.937011159177445,
+            "bias_mm": 26.644665012406914,
+            "mae_mm": 29.238378825475596
+          },
+          {
+            "candidate_id": "C38",
+            "n": 1209,
+            "rmse_mm": 57.91195022182054,
+            "bias_mm": 34.21621174524403,
+            "mae_mm": 36.17551695616213
+          },
+          {
+            "candidate_id": "C39",
+            "n": 1209,
+            "rmse_mm": 66.484070058524,
+            "bias_mm": 39.726633581472264,
+            "mae_mm": 41.532092638544235
+          },
+          {
+            "candidate_id": "C40",
+            "n": 1209,
+            "rmse_mm": 74.32965203211887,
+            "bias_mm": 44.1427626137303,
+            "mae_mm": 45.91679073614554
+          },
+          {
+            "candidate_id": "C41",
+            "n": 1209,
+            "rmse_mm": 80.56582469745554,
+            "bias_mm": 47.49495450785766,
+            "mae_mm": 49.26484698097595
+          },
+          {
+            "candidate_id": "C42",
+            "n": 1209,
+            "rmse_mm": 86.13947160892813,
+            "bias_mm": 50.33498759305201,
+            "mae_mm": 52.10074441687339
+          },
+          {
+            "candidate_id": "C43",
+            "n": 1209,
+            "rmse_mm": 39.36426690140262,
+            "bias_mm": 17.29875930521093,
+            "mae_mm": 24.00645161290321
+          },
+          {
+            "candidate_id": "C44",
+            "n": 1209,
+            "rmse_mm": 57.1973053296456,
+            "bias_mm": 32.38751033912325,
+            "mae_mm": 34.8369727047147
+          },
+          {
+            "candidate_id": "C45",
+            "n": 1209,
+            "rmse_mm": 71.72486720574935,
+            "bias_mm": 42.77386269644338,
+            "mae_mm": 44.5922249793218
+          },
+          {
+            "candidate_id": "C46",
+            "n": 1209,
+            "rmse_mm": 83.07815104551516,
+            "bias_mm": 50.24044665012409,
+            "mae_mm": 51.90496277915637
+          },
+          {
+            "candidate_id": "C47",
+            "n": 1209,
+            "rmse_mm": 92.16689773923768,
+            "bias_mm": 55.823821339950435,
+            "mae_mm": 57.45690653432596
+          },
+          {
+            "candidate_id": "C48",
+            "n": 1209,
+            "rmse_mm": 100.25387513162873,
+            "bias_mm": 60.4073614557486,
+            "mae_mm": 62.036311000827176
+          },
+          {
+            "candidate_id": "C49",
+            "n": 1209,
+            "rmse_mm": 106.85815416552242,
+            "bias_mm": 64.02828784119107,
+            "mae_mm": 65.65310173697274
+          }
+        ]
+      },
+      {
+        "held_out_snow_year_start": 1993,
+        "training_years": [
+          1992,
+          1994,
+          1995,
+          1996
+        ],
+        "selected_candidate_id": "C22",
+        "training_result": {
+          "candidate_id": "C22",
+          "n": 1207,
+          "rmse_mm": 17.690543441558358,
+          "bias_mm": -0.5234465617233008,
+          "mae_mm": 10.818724109362064
+        },
+        "held_out_result": {
+          "n": 349,
+          "rmse_mm": 25.27071308507301,
+          "bias_mm": 14.144985673352439,
+          "mae_mm": 16.91404011461318
+        },
+        "all_training_candidate_results": [
+          {
+            "candidate_id": "C01",
+            "n": 1207,
+            "rmse_mm": 75.97184037681512,
+            "bias_mm": -44.76238608119314,
+            "mae_mm": 45.18293289146653
+          },
+          {
+            "candidate_id": "C02",
+            "n": 1207,
+            "rmse_mm": 75.66299485474657,
+            "bias_mm": -43.92767191383607,
+            "mae_mm": 44.43156586578302
+          },
+          {
+            "candidate_id": "C03",
+            "n": 1207,
+            "rmse_mm": 75.57622312105018,
+            "bias_mm": -43.25633802816913,
+            "mae_mm": 44.41226180613098
+          },
+          {
+            "candidate_id": "C04",
+            "n": 1207,
+            "rmse_mm": 75.61267614430405,
+            "bias_mm": -42.696685998343135,
+            "mae_mm": 44.70099420049716
+          },
+          {
+            "candidate_id": "C05",
+            "n": 1207,
+            "rmse_mm": 75.67502140702996,
+            "bias_mm": -42.27241093620561,
+            "mae_mm": 44.9338856669429
+          },
+          {
+            "candidate_id": "C06",
+            "n": 1207,
+            "rmse_mm": 75.78599737754139,
+            "bias_mm": -41.8856669428336,
+            "mae_mm": 45.15658657829335
+          },
+          {
+            "candidate_id": "C07",
+            "n": 1207,
+            "rmse_mm": 75.83709222242298,
+            "bias_mm": -41.61723280861653,
+            "mae_mm": 45.26097763048889
+          },
+          {
+            "candidate_id": "C08",
+            "n": 1207,
+            "rmse_mm": 48.521032260920514,
+            "bias_mm": -27.88533554266781,
+            "mae_mm": 28.532228666114346
+          },
+          {
+            "candidate_id": "C09",
+            "n": 1207,
+            "rmse_mm": 47.88304845916944,
+            "bias_mm": -26.57315658657834,
+            "mae_mm": 27.46362883181445
+          },
+          {
+            "candidate_id": "C10",
+            "n": 1207,
+            "rmse_mm": 47.93254995808877,
+            "bias_mm": -25.55227837613923,
+            "mae_mm": 27.666280033140033
+          },
+          {
+            "candidate_id": "C11",
+            "n": 1207,
+            "rmse_mm": 48.34464283115812,
+            "bias_mm": -24.69113504556757,
+            "mae_mm": 28.21888980944491
+          },
+          {
+            "candidate_id": "C12",
+            "n": 1207,
+            "rmse_mm": 48.92583027674071,
+            "bias_mm": -23.965534382767245,
+            "mae_mm": 28.758906379453197
+          },
+          {
+            "candidate_id": "C13",
+            "n": 1207,
+            "rmse_mm": 49.58311709889521,
+            "bias_mm": -23.345153272576688,
+            "mae_mm": 29.221043910521956
+          },
+          {
+            "candidate_id": "C14",
+            "n": 1207,
+            "rmse_mm": 50.28805969417072,
+            "bias_mm": -22.798011599005854,
+            "mae_mm": 29.610604805302383
+          },
+          {
+            "candidate_id": "C15",
+            "n": 1207,
+            "rmse_mm": 25.965036079149773,
+            "bias_mm": -12.40513670256835,
+            "mae_mm": 13.694283347141674
+          },
+          {
+            "candidate_id": "C16",
+            "n": 1207,
+            "rmse_mm": 24.25137616846976,
+            "bias_mm": -10.11930405965203,
+            "mae_mm": 12.014913007456503
+          },
+          {
+            "candidate_id": "C17",
+            "n": 1207,
+            "rmse_mm": 25.03970335274306,
+            "bias_mm": -8.542667771333887,
+            "mae_mm": 12.728251864125932
+          },
+          {
+            "candidate_id": "C18",
+            "n": 1207,
+            "rmse_mm": 26.727420609320053,
+            "bias_mm": -7.342170671085337,
+            "mae_mm": 13.652858326429163
+          },
+          {
+            "candidate_id": "C19",
+            "n": 1207,
+            "rmse_mm": 28.752796052934407,
+            "bias_mm": -6.342170671085335,
+            "mae_mm": 14.499585749792875
+          },
+          {
+            "candidate_id": "C20",
+            "n": 1207,
+            "rmse_mm": 30.910446053524325,
+            "bias_mm": -5.472245236122618,
+            "mae_mm": 15.246893123446561
+          },
+          {
+            "candidate_id": "C21",
+            "n": 1207,
+            "rmse_mm": 33.042264115759515,
+            "bias_mm": -4.705882352941177,
+            "mae_mm": 15.890637945318973
+          },
+          {
+            "candidate_id": "C22",
+            "n": 1207,
+            "rmse_mm": 17.690543441558358,
+            "bias_mm": -0.5234465617233008,
+            "mae_mm": 10.818724109362064
+          },
+          {
+            "candidate_id": "C23",
+            "n": 1207,
+            "rmse_mm": 19.28246388358361,
+            "bias_mm": 4.763131731565836,
+            "mae_mm": 11.50099420049711
+          },
+          {
+            "candidate_id": "C24",
+            "n": 1207,
+            "rmse_mm": 23.158077140994845,
+            "bias_mm": 7.559900579950255,
+            "mae_mm": 13.558906379453187
+          },
+          {
+            "candidate_id": "C25",
+            "n": 1207,
+            "rmse_mm": 26.984329430189966,
+            "bias_mm": 9.36835128417561,
+            "mae_mm": 15.200828500414245
+          },
+          {
+            "candidate_id": "C26",
+            "n": 1207,
+            "rmse_mm": 30.52785328212437,
+            "bias_mm": 10.742667771333874,
+            "mae_mm": 16.532891466445722
+          },
+          {
+            "candidate_id": "C27",
+            "n": 1207,
+            "rmse_mm": 33.85292400901628,
+            "bias_mm": 11.888815244407603,
+            "mae_mm": 17.664125932062955
+          },
+          {
+            "candidate_id": "C28",
+            "n": 1207,
+            "rmse_mm": 36.86871758511769,
+            "bias_mm": 12.867937033968508,
+            "mae_mm": 18.63098591549295
+          },
+          {
+            "candidate_id": "C29",
+            "n": 1207,
+            "rmse_mm": 25.570647785478847,
+            "bias_mm": 8.270753935376957,
+            "mae_mm": 15.922120961060477
+          },
+          {
+            "candidate_id": "C30",
+            "n": 1207,
+            "rmse_mm": 31.787545173684197,
+            "bias_mm": 16.454763877381932,
+            "mae_mm": 19.469842584921302
+          },
+          {
+            "candidate_id": "C31",
+            "n": 1207,
+            "rmse_mm": 40.26922652355395,
+            "bias_mm": 21.839933719966858,
+            "mae_mm": 24.141839270919665
+          },
+          {
+            "candidate_id": "C32",
+            "n": 1207,
+            "rmse_mm": 46.62375883766177,
+            "bias_mm": 25.181193040596526,
+            "mae_mm": 27.326512013256036
+          },
+          {
+            "candidate_id": "C33",
+            "n": 1207,
+            "rmse_mm": 50.486160752291426,
+            "bias_mm": 27.144987572493797,
+            "mae_mm": 29.25633802816904
+          },
+          {
+            "candidate_id": "C34",
+            "n": 1207,
+            "rmse_mm": 54.00922954971155,
+            "bias_mm": 28.72717481358743,
+            "mae_mm": 30.83189726594867
+          },
+          {
+            "candidate_id": "C35",
+            "n": 1207,
+            "rmse_mm": 57.05832972394558,
+            "bias_mm": 30.00646230323117,
+            "mae_mm": 32.104556752278405
+          },
+          {
+            "candidate_id": "C36",
+            "n": 1207,
+            "rmse_mm": 33.45745892294839,
+            "bias_mm": 13.52377796188899,
+            "mae_mm": 20.911681855840925
+          },
+          {
+            "candidate_id": "C37",
+            "n": 1207,
+            "rmse_mm": 45.40619955189467,
+            "bias_mm": 25.464208782104368,
+            "mae_mm": 28.276636288318127
+          },
+          {
+            "candidate_id": "C38",
+            "n": 1207,
+            "rmse_mm": 56.884746048981924,
+            "bias_mm": 33.43297431648719,
+            "mae_mm": 35.5420049710025
+          },
+          {
+            "candidate_id": "C39",
+            "n": 1207,
+            "rmse_mm": 66.47323024861333,
+            "bias_mm": 38.90256835128414,
+            "mae_mm": 40.85501242750619
+          },
+          {
+            "candidate_id": "C40",
+            "n": 1207,
+            "rmse_mm": 73.8664701343424,
+            "bias_mm": 42.69444904722446,
+            "mae_mm": 44.61292460646226
+          },
+          {
+            "candidate_id": "C41",
+            "n": 1207,
+            "rmse_mm": 77.96777439584842,
+            "bias_mm": 44.87547638773813,
+            "mae_mm": 46.78732394366192
+          },
+          {
+            "candidate_id": "C42",
+            "n": 1207,
+            "rmse_mm": 81.47411379018249,
+            "bias_mm": 46.62203811101899,
+            "mae_mm": 48.52725766362877
+          },
+          {
+            "candidate_id": "C43",
+            "n": 1207,
+            "rmse_mm": 36.82672114407817,
+            "bias_mm": 15.624855012427505,
+            "mae_mm": 22.807622203811096
+          },
+          {
+            "candidate_id": "C44",
+            "n": 1207,
+            "rmse_mm": 55.711342012482646,
+            "bias_mm": 31.795277547638776,
+            "mae_mm": 34.45890637945322
+          },
+          {
+            "candidate_id": "C45",
+            "n": 1207,
+            "rmse_mm": 70.87085726361154,
+            "bias_mm": 42.593040596520325,
+            "mae_mm": 44.55658657829333
+          },
+          {
+            "candidate_id": "C46",
+            "n": 1207,
+            "rmse_mm": 83.60164018679367,
+            "bias_mm": 50.411184755592394,
+            "mae_mm": 52.218144159072125
+          },
+          {
+            "candidate_id": "C47",
+            "n": 1207,
+            "rmse_mm": 93.59498248116924,
+            "bias_mm": 55.95559237779624,
+            "mae_mm": 57.728583264291686
+          },
+          {
+            "candidate_id": "C48",
+            "n": 1207,
+            "rmse_mm": 101.83126722308094,
+            "bias_mm": 60.15020712510363,
+            "mae_mm": 61.91657000828506
+          },
+          {
+            "candidate_id": "C49",
+            "n": 1207,
+            "rmse_mm": 106.23316151966075,
+            "bias_mm": 62.53620546810278,
+            "mae_mm": 64.29627174813591
+          }
+        ]
+      },
+      {
+        "held_out_snow_year_start": 1994,
+        "training_years": [
+          1992,
+          1993,
+          1995,
+          1996
+        ],
+        "selected_candidate_id": "C16",
+        "training_result": {
+          "candidate_id": "C16",
+          "n": 1196,
+          "rmse_mm": 12.678466786914326,
+          "bias_mm": 0.5564381270903006,
+          "mae_mm": 7.394230769230769
+        },
+        "held_out_result": {
+          "n": 360,
+          "rmse_mm": 41.07882835340962,
+          "bias_mm": -25.231944444444444,
+          "mae_mm": 26.293055555555554
+        },
+        "all_training_candidate_results": [
+          {
+            "candidate_id": "C01",
+            "n": 1196,
+            "rmse_mm": 54.829696809064274,
+            "bias_mm": -31.80903010033449,
+            "mae_mm": 32.8772575250836
+          },
+          {
+            "candidate_id": "C02",
+            "n": 1196,
+            "rmse_mm": 54.128376218395246,
+            "bias_mm": -30.55727424749167,
+            "mae_mm": 32.01797658862877
+          },
+          {
+            "candidate_id": "C03",
+            "n": 1196,
+            "rmse_mm": 53.97301288978909,
+            "bias_mm": -29.919899665551856,
+            "mae_mm": 32.06438127090302
+          },
+          {
+            "candidate_id": "C04",
+            "n": 1196,
+            "rmse_mm": 54.00789418019615,
+            "bias_mm": -29.467976588628773,
+            "mae_mm": 32.242892976588635
+          },
+          {
+            "candidate_id": "C05",
+            "n": 1196,
+            "rmse_mm": 54.11465902202686,
+            "bias_mm": -29.072909698996664,
+            "mae_mm": 32.44481605351171
+          },
+          {
+            "candidate_id": "C06",
+            "n": 1196,
+            "rmse_mm": 54.22784599204042,
+            "bias_mm": -28.741806020066893,
+            "mae_mm": 32.61036789297659
+          },
+          {
+            "candidate_id": "C07",
+            "n": 1196,
+            "rmse_mm": 54.35127447253926,
+            "bias_mm": -28.45334448160536,
+            "mae_mm": 32.73327759197324
+          },
+          {
+            "candidate_id": "C08",
+            "n": 1196,
+            "rmse_mm": 30.202751319887586,
+            "bias_mm": -16.414214046822764,
+            "mae_mm": 18.292809364548475
+          },
+          {
+            "candidate_id": "C09",
+            "n": 1196,
+            "rmse_mm": 29.323982274835217,
+            "bias_mm": -14.123913043478286,
+            "mae_mm": 17.539464882943136
+          },
+          {
+            "candidate_id": "C10",
+            "n": 1196,
+            "rmse_mm": 29.62115871262064,
+            "bias_mm": -12.500668896321086,
+            "mae_mm": 18.026755852842786
+          },
+          {
+            "candidate_id": "C11",
+            "n": 1196,
+            "rmse_mm": 30.347041201721755,
+            "bias_mm": -11.213043478260875,
+            "mae_mm": 18.480936454849488
+          },
+          {
+            "candidate_id": "C12",
+            "n": 1196,
+            "rmse_mm": 31.11852946805458,
+            "bias_mm": -10.317391304347833,
+            "mae_mm": 18.896321070234112
+          },
+          {
+            "candidate_id": "C13",
+            "n": 1196,
+            "rmse_mm": 31.82164118687293,
+            "bias_mm": -9.826170568561881,
+            "mae_mm": 19.227842809364542
+          },
+          {
+            "candidate_id": "C14",
+            "n": 1196,
+            "rmse_mm": 32.6004236999776,
+            "bias_mm": -9.379264214046833,
+            "mae_mm": 19.51571906354514
+          },
+          {
+            "candidate_id": "C15",
+            "n": 1196,
+            "rmse_mm": 13.415254881855603,
+            "bias_mm": -2.714882943143813,
+            "mae_mm": 7.485785953177258
+          },
+          {
+            "candidate_id": "C16",
+            "n": 1196,
+            "rmse_mm": 12.678466786914326,
+            "bias_mm": 0.5564381270903006,
+            "mae_mm": 7.394230769230769
+          },
+          {
+            "candidate_id": "C17",
+            "n": 1196,
+            "rmse_mm": 16.872604499859992,
+            "bias_mm": 3.1346153846153837,
+            "mae_mm": 9.335284280936454
+          },
+          {
+            "candidate_id": "C18",
+            "n": 1196,
+            "rmse_mm": 22.086775882783822,
+            "bias_mm": 5.286789297658863,
+            "mae_mm": 11.209030100334449
+          },
+          {
+            "candidate_id": "C19",
+            "n": 1196,
+            "rmse_mm": 25.601525874257984,
+            "bias_mm": 6.8076923076923075,
+            "mae_mm": 12.575250836120402
+          },
+          {
+            "candidate_id": "C20",
+            "n": 1196,
+            "rmse_mm": 28.689586809578625,
+            "bias_mm": 8.10953177257525,
+            "mae_mm": 13.753344481605351
+          },
+          {
+            "candidate_id": "C21",
+            "n": 1196,
+            "rmse_mm": 31.3686143550394,
+            "bias_mm": 9.259197324414716,
+            "mae_mm": 14.779264214046822
+          },
+          {
+            "candidate_id": "C22",
+            "n": 1196,
+            "rmse_mm": 19.78622371321599,
+            "bias_mm": 7.466889632107016,
+            "mae_mm": 11.870568561872892
+          },
+          {
+            "candidate_id": "C23",
+            "n": 1196,
+            "rmse_mm": 24.05226350260327,
+            "bias_mm": 13.665635451505018,
+            "mae_mm": 14.684531772575248
+          },
+          {
+            "candidate_id": "C24",
+            "n": 1196,
+            "rmse_mm": 29.551538789309305,
+            "bias_mm": 17.44682274247493,
+            "mae_mm": 17.93946488294315
+          },
+          {
+            "candidate_id": "C25",
+            "n": 1196,
+            "rmse_mm": 34.88854267089692,
+            "bias_mm": 20.24573578595319,
+            "mae_mm": 20.57031772575252
+          },
+          {
+            "candidate_id": "C26",
+            "n": 1196,
+            "rmse_mm": 40.22992571552827,
+            "bias_mm": 22.61989966555186,
+            "mae_mm": 22.90183946488296
+          },
+          {
+            "candidate_id": "C27",
+            "n": 1196,
+            "rmse_mm": 45.23476054842016,
+            "bias_mm": 24.678428093645504,
+            "mae_mm": 24.945317725752524
+          },
+          {
+            "candidate_id": "C28",
+            "n": 1196,
+            "rmse_mm": 48.37738007592014,
+            "bias_mm": 26.116053511705704,
+            "mae_mm": 26.370568561872926
+          },
+          {
+            "candidate_id": "C29",
+            "n": 1196,
+            "rmse_mm": 30.988237060542843,
+            "bias_mm": 14.836789297658854,
+            "mae_mm": 19.04113712374582
+          },
+          {
+            "candidate_id": "C30",
+            "n": 1196,
+            "rmse_mm": 39.024384581608,
+            "bias_mm": 23.667056856187287,
+            "mae_mm": 24.584448160535118
+          },
+          {
+            "candidate_id": "C31",
+            "n": 1196,
+            "rmse_mm": 47.856287788925435,
+            "bias_mm": 29.94414715719064,
+            "mae_mm": 30.346488294314376
+          },
+          {
+            "candidate_id": "C32",
+            "n": 1196,
+            "rmse_mm": 54.95169001755949,
+            "bias_mm": 34.25091973244146,
+            "mae_mm": 34.49523411371237
+          },
+          {
+            "candidate_id": "C33",
+            "n": 1196,
+            "rmse_mm": 60.14272489553104,
+            "bias_mm": 37.2264214046823,
+            "mae_mm": 37.436454849498354
+          },
+          {
+            "candidate_id": "C34",
+            "n": 1196,
+            "rmse_mm": 65.20996554993269,
+            "bias_mm": 39.811789297658905,
+            "mae_mm": 40.01513377926425
+          },
+          {
+            "candidate_id": "C35",
+            "n": 1196,
+            "rmse_mm": 69.96651850974563,
+            "bias_mm": 42.06755852842813,
+            "mae_mm": 42.26421404682279
+          },
+          {
+            "candidate_id": "C36",
+            "n": 1196,
+            "rmse_mm": 36.38416861428208,
+            "bias_mm": 18.317224080267543,
+            "mae_mm": 22.475083612040134
+          },
+          {
+            "candidate_id": "C37",
+            "n": 1196,
+            "rmse_mm": 51.28274531024231,
+            "bias_mm": 31.295484949832826,
+            "mae_mm": 32.20250836120405
+          },
+          {
+            "candidate_id": "C38",
+            "n": 1196,
+            "rmse_mm": 62.85730774638493,
+            "bias_mm": 39.86722408026754,
+            "mae_mm": 40.25919732441471
+          },
+          {
+            "candidate_id": "C39",
+            "n": 1196,
+            "rmse_mm": 72.89191716938689,
+            "bias_mm": 46.21488294314379,
+            "mae_mm": 46.448829431438114
+          },
+          {
+            "candidate_id": "C40",
+            "n": 1196,
+            "rmse_mm": 81.08555537806902,
+            "bias_mm": 50.97658862876252,
+            "mae_mm": 51.17625418060198
+          },
+          {
+            "candidate_id": "C41",
+            "n": 1196,
+            "rmse_mm": 86.49432709953491,
+            "bias_mm": 54.16931438127087,
+            "mae_mm": 54.362290969899625
+          },
+          {
+            "candidate_id": "C42",
+            "n": 1196,
+            "rmse_mm": 91.46736355289642,
+            "bias_mm": 56.905685618729024,
+            "mae_mm": 57.091973244147084
+          },
+          {
+            "candidate_id": "C43",
+            "n": 1196,
+            "rmse_mm": 38.73930319507738,
+            "bias_mm": 19.825585284280933,
+            "mae_mm": 23.951337792642132
+          },
+          {
+            "candidate_id": "C44",
+            "n": 1196,
+            "rmse_mm": 58.12319648728606,
+            "bias_mm": 35.74732441471572,
+            "mae_mm": 36.650000000000006
+          },
+          {
+            "candidate_id": "C45",
+            "n": 1196,
+            "rmse_mm": 74.99830165301157,
+            "bias_mm": 47.69581939799331,
+            "mae_mm": 48.08344481605351
+          },
+          {
+            "candidate_id": "C46",
+            "n": 1196,
+            "rmse_mm": 87.61227245244204,
+            "bias_mm": 56.06739130434783,
+            "mae_mm": 56.29698996655518
+          },
+          {
+            "candidate_id": "C47",
+            "n": 1196,
+            "rmse_mm": 98.2048793480203,
+            "bias_mm": 62.47591973244143,
+            "mae_mm": 62.67123745819394
+          },
+          {
+            "candidate_id": "C48",
+            "n": 1196,
+            "rmse_mm": 107.36351575395709,
+            "bias_mm": 67.65133779264207,
+            "mae_mm": 67.83996655518389
+          },
+          {
+            "candidate_id": "C49",
+            "n": 1196,
+            "rmse_mm": 113.01983118374714,
+            "bias_mm": 71.03729096989969,
+            "mae_mm": 71.21956521739133
+          }
+        ]
+      },
+      {
+        "held_out_snow_year_start": 1995,
+        "training_years": [
+          1992,
+          1993,
+          1994,
+          1996
+        ],
+        "selected_candidate_id": "C22",
+        "training_result": {
+          "candidate_id": "C22",
+          "n": 1399,
+          "rmse_mm": 20.71668929036879,
+          "bias_mm": 3.093209435310912,
+          "mae_mm": 13.524374553252299
+        },
+        "held_out_result": {
+          "n": 157,
+          "rmse_mm": 1.0916008229604346,
+          "bias_mm": -0.14394904458598723,
+          "mae_mm": 0.2585987261146496
+        },
+        "all_training_candidate_results": [
+          {
+            "candidate_id": "C01",
+            "n": 1399,
+            "rmse_mm": 72.90028380985106,
+            "bias_mm": -43.70078627591145,
+            "mae_mm": 44.61343817012155
+          },
+          {
+            "candidate_id": "C02",
+            "n": 1399,
+            "rmse_mm": 72.36071488955938,
+            "bias_mm": -42.278413152251694,
+            "mae_mm": 43.5681915654039
+          },
+          {
+            "candidate_id": "C03",
+            "n": 1399,
+            "rmse_mm": 72.27584875379034,
+            "bias_mm": -41.43845604002867,
+            "mae_mm": 43.66804860614729
+          },
+          {
+            "candidate_id": "C04",
+            "n": 1399,
+            "rmse_mm": 72.37917500899093,
+            "bias_mm": -40.805861329521164,
+            "mae_mm": 44.06690493209438
+          },
+          {
+            "candidate_id": "C05",
+            "n": 1399,
+            "rmse_mm": 72.53485263181284,
+            "bias_mm": -40.30150107219451,
+            "mae_mm": 44.40614724803434
+          },
+          {
+            "candidate_id": "C06",
+            "n": 1399,
+            "rmse_mm": 72.72163323218972,
+            "bias_mm": -39.871336669049406,
+            "mae_mm": 44.69478198713369
+          },
+          {
+            "candidate_id": "C07",
+            "n": 1399,
+            "rmse_mm": 72.86664310171072,
+            "bias_mm": -39.549678341672696,
+            "mae_mm": 44.874910650464656
+          },
+          {
+            "candidate_id": "C08",
+            "n": 1399,
+            "rmse_mm": 45.8168629665362,
+            "bias_mm": -25.721086490350267,
+            "mae_mm": 27.32823445318086
+          },
+          {
+            "candidate_id": "C09",
+            "n": 1399,
+            "rmse_mm": 45.15341603102594,
+            "bias_mm": -23.25789849892785,
+            "mae_mm": 26.319799857040746
+          },
+          {
+            "candidate_id": "C10",
+            "n": 1399,
+            "rmse_mm": 45.43571380131208,
+            "bias_mm": -21.456897784131563,
+            "mae_mm": 26.929092208720512
+          },
+          {
+            "candidate_id": "C11",
+            "n": 1399,
+            "rmse_mm": 46.1271079277203,
+            "bias_mm": -19.99563974267337,
+            "mae_mm": 27.67784131522513
+          },
+          {
+            "candidate_id": "C12",
+            "n": 1399,
+            "rmse_mm": 46.95147160850695,
+            "bias_mm": -18.91165117941391,
+            "mae_mm": 28.351250893495333
+          },
+          {
+            "candidate_id": "C13",
+            "n": 1399,
+            "rmse_mm": 47.79290728898661,
+            "bias_mm": -18.215582558970738,
+            "mae_mm": 28.91079342387418
+          },
+          {
+            "candidate_id": "C14",
+            "n": 1399,
+            "rmse_mm": 48.69660034250647,
+            "bias_mm": -17.5969978556112,
+            "mae_mm": 29.393423874195843
+          },
+          {
+            "candidate_id": "C15",
+            "n": 1399,
+            "rmse_mm": 24.748094705762785,
+            "bias_mm": -9.568977841315226,
+            "mae_mm": 13.646175839885633
+          },
+          {
+            "candidate_id": "C16",
+            "n": 1399,
+            "rmse_mm": 23.903225487498936,
+            "bias_mm": -5.992852037169406,
+            "mae_mm": 13.048606147248034
+          },
+          {
+            "candidate_id": "C17",
+            "n": 1399,
+            "rmse_mm": 26.443920188565883,
+            "bias_mm": -3.2308791994281654,
+            "mae_mm": 15.057898498927806
+          },
+          {
+            "candidate_id": "C18",
+            "n": 1399,
+            "rmse_mm": 30.28745414333519,
+            "bias_mm": -0.9199428162973572,
+            "mae_mm": 17.130807719799858
+          },
+          {
+            "candidate_id": "C19",
+            "n": 1399,
+            "rmse_mm": 33.43320397372251,
+            "bias_mm": 0.7869907076483174,
+            "mae_mm": 18.705503931379557
+          },
+          {
+            "candidate_id": "C20",
+            "n": 1399,
+            "rmse_mm": 36.427537812475634,
+            "bias_mm": 2.2626876340243016,
+            "mae_mm": 20.07541100786276
+          },
+          {
+            "candidate_id": "C21",
+            "n": 1399,
+            "rmse_mm": 39.22270133754735,
+            "bias_mm": 3.5782701929949963,
+            "mae_mm": 21.28520371694067
+          },
+          {
+            "candidate_id": "C22",
+            "n": 1399,
+            "rmse_mm": 20.71668929036879,
+            "bias_mm": 3.093209435310912,
+            "mae_mm": 13.524374553252299
+          },
+          {
+            "candidate_id": "C23",
+            "n": 1399,
+            "rmse_mm": 23.665923904488444,
+            "bias_mm": 9.531951393852754,
+            "mae_mm": 15.307791279485345
+          },
+          {
+            "candidate_id": "C24",
+            "n": 1399,
+            "rmse_mm": 29.38482197815116,
+            "bias_mm": 13.638741958541798,
+            "mae_mm": 18.769263759828473
+          },
+          {
+            "candidate_id": "C25",
+            "n": 1399,
+            "rmse_mm": 35.03048830366804,
+            "bias_mm": 16.634596140100076,
+            "mae_mm": 21.62144388849181
+          },
+          {
+            "candidate_id": "C26",
+            "n": 1399,
+            "rmse_mm": 40.728919217365984,
+            "bias_mm": 19.188420300214467,
+            "mae_mm": 24.138813438170157
+          },
+          {
+            "candidate_id": "C27",
+            "n": 1399,
+            "rmse_mm": 46.06080870590404,
+            "bias_mm": 21.40171551107937,
+            "mae_mm": 26.33924231593998
+          },
+          {
+            "candidate_id": "C28",
+            "n": 1399,
+            "rmse_mm": 49.745115312945174,
+            "bias_mm": 23.030879199428192,
+            "mae_mm": 27.957827019299522
+          },
+          {
+            "candidate_id": "C29",
+            "n": 1399,
+            "rmse_mm": 30.352434007484455,
+            "bias_mm": 12.52022873481056,
+            "mae_mm": 19.752251608291647
+          },
+          {
+            "candidate_id": "C30",
+            "n": 1399,
+            "rmse_mm": 37.71590863438433,
+            "bias_mm": 22.014152966404584,
+            "mae_mm": 24.59185132237309
+          },
+          {
+            "candidate_id": "C31",
+            "n": 1399,
+            "rmse_mm": 46.56403954140093,
+            "bias_mm": 28.54395997140816,
+            "mae_mm": 30.49849892780557
+          },
+          {
+            "candidate_id": "C32",
+            "n": 1399,
+            "rmse_mm": 54.22574000601025,
+            "bias_mm": 33.17483917083636,
+            "mae_mm": 34.99428162973555
+          },
+          {
+            "candidate_id": "C33",
+            "n": 1399,
+            "rmse_mm": 59.84979100980283,
+            "bias_mm": 36.37369549678347,
+            "mae_mm": 38.16383130807721
+          },
+          {
+            "candidate_id": "C34",
+            "n": 1399,
+            "rmse_mm": 65.28897823565983,
+            "bias_mm": 39.142387419585475,
+            "mae_mm": 40.92680486061474
+          },
+          {
+            "candidate_id": "C35",
+            "n": 1399,
+            "rmse_mm": 70.40627916470547,
+            "bias_mm": 41.56697641172271,
+            "mae_mm": 43.345675482487515
+          },
+          {
+            "candidate_id": "C36",
+            "n": 1399,
+            "rmse_mm": 37.349506265796705,
+            "bias_mm": 17.676054324517494,
+            "mae_mm": 24.6770550393138
+          },
+          {
+            "candidate_id": "C37",
+            "n": 1399,
+            "rmse_mm": 51.79542427374181,
+            "bias_mm": 31.729664045746937,
+            "mae_mm": 34.1325232308792
+          },
+          {
+            "candidate_id": "C38",
+            "n": 1399,
+            "rmse_mm": 63.67610072975429,
+            "bias_mm": 40.93509649749821,
+            "mae_mm": 42.72323087919944
+          },
+          {
+            "candidate_id": "C39",
+            "n": 1399,
+            "rmse_mm": 73.71023760610547,
+            "bias_mm": 47.5438170121515,
+            "mae_mm": 49.19685489635456
+          },
+          {
+            "candidate_id": "C40",
+            "n": 1399,
+            "rmse_mm": 82.20914940497751,
+            "bias_mm": 52.59185132237312,
+            "mae_mm": 54.21558255897065
+          },
+          {
+            "candidate_id": "C41",
+            "n": 1399,
+            "rmse_mm": 88.06404486020854,
+            "bias_mm": 56.06633309506787,
+            "mae_mm": 57.684345961401014
+          },
+          {
+            "candidate_id": "C42",
+            "n": 1399,
+            "rmse_mm": 93.28647370246067,
+            "bias_mm": 58.99027877055036,
+            "mae_mm": 60.602573266618975
+          },
+          {
+            "candidate_id": "C43",
+            "n": 1399,
+            "rmse_mm": 40.63208378884336,
+            "bias_mm": 19.901358112937764,
+            "mae_mm": 26.72423159399569
+          },
+          {
+            "candidate_id": "C44",
+            "n": 1399,
+            "rmse_mm": 60.99588597430035,
+            "bias_mm": 37.96619013581132,
+            "mae_mm": 40.240671908506116
+          },
+          {
+            "candidate_id": "C45",
+            "n": 1399,
+            "rmse_mm": 78.1588966379372,
+            "bias_mm": 50.83902787705504,
+            "mae_mm": 52.50164403145096
+          },
+          {
+            "candidate_id": "C46",
+            "n": 1399,
+            "rmse_mm": 91.24499622028313,
+            "bias_mm": 59.85604002859188,
+            "mae_mm": 61.38355968548963
+          },
+          {
+            "candidate_id": "C47",
+            "n": 1399,
+            "rmse_mm": 101.74699170815006,
+            "bias_mm": 66.53581129378134,
+            "mae_mm": 68.03402430307366
+          },
+          {
+            "candidate_id": "C48",
+            "n": 1399,
+            "rmse_mm": 110.9460788994339,
+            "bias_mm": 71.95511079342397,
+            "mae_mm": 73.4476054324518
+          },
+          {
+            "candidate_id": "C49",
+            "n": 1399,
+            "rmse_mm": 117.07253178417211,
+            "bias_mm": 75.67433881343827,
+            "mae_mm": 77.16140100071485
+          }
+        ]
+      },
+      {
+        "held_out_snow_year_start": 1996,
+        "training_years": [
+          1992,
+          1993,
+          1994,
+          1995
+        ],
+        "selected_candidate_id": "C22",
+        "training_result": {
+          "candidate_id": "C22",
+          "n": 1213,
+          "rmse_mm": 18.96693699818603,
+          "bias_mm": 1.6260511129431,
+          "mae_mm": 11.546578730420427
+        },
+        "held_out_result": {
+          "n": 343,
+          "rmse_mm": 21.88235707186058,
+          "bias_mm": 6.799999999999961,
+          "mae_mm": 14.446647230320659
+        },
+        "all_training_candidate_results": [
+          {
+            "candidate_id": "C01",
+            "n": 1213,
+            "rmse_mm": 70.39823781801137,
+            "bias_mm": -38.889035449299335,
+            "mae_mm": 39.55713107996705
+          },
+          {
+            "candidate_id": "C02",
+            "n": 1213,
+            "rmse_mm": 69.83488511406962,
+            "bias_mm": -37.3737840065953,
+            "mae_mm": 38.47782357790605
+          },
+          {
+            "candidate_id": "C03",
+            "n": 1213,
+            "rmse_mm": 69.7649489043794,
+            "bias_mm": -36.50354492992587,
+            "mae_mm": 38.69150865622427
+          },
+          {
+            "candidate_id": "C04",
+            "n": 1213,
+            "rmse_mm": 69.89326758766391,
+            "bias_mm": -35.848969497114666,
+            "mae_mm": 39.18697444352846
+          },
+          {
+            "candidate_id": "C05",
+            "n": 1213,
+            "rmse_mm": 70.07337621672407,
+            "bias_mm": -35.32497938994237,
+            "mae_mm": 39.55185490519376
+          },
+          {
+            "candidate_id": "C06",
+            "n": 1213,
+            "rmse_mm": 70.28058346514459,
+            "bias_mm": -34.88326463314105,
+            "mae_mm": 39.83446001648806
+          },
+          {
+            "candidate_id": "C07",
+            "n": 1213,
+            "rmse_mm": 70.43983827464601,
+            "bias_mm": -34.551030502885475,
+            "mae_mm": 40.00758450123663
+          },
+          {
+            "candidate_id": "C08",
+            "n": 1213,
+            "rmse_mm": 45.251675805782675,
+            "bias_mm": -23.49777411376755,
+            "mae_mm": 24.74361088211048
+          },
+          {
+            "candidate_id": "C09",
+            "n": 1213,
+            "rmse_mm": 44.74492238391549,
+            "bias_mm": -20.914097279472426,
+            "mae_mm": 23.842704039571316
+          },
+          {
+            "candidate_id": "C10",
+            "n": 1213,
+            "rmse_mm": 45.1567653208871,
+            "bias_mm": -19.000164880461703,
+            "mae_mm": 24.713602638087387
+          },
+          {
+            "candidate_id": "C11",
+            "n": 1213,
+            "rmse_mm": 45.96201575217625,
+            "bias_mm": -17.440725474031353,
+            "mae_mm": 25.60461665292663
+          },
+          {
+            "candidate_id": "C12",
+            "n": 1213,
+            "rmse_mm": 46.87438898749892,
+            "bias_mm": -16.298928276999217,
+            "mae_mm": 26.30420445177246
+          },
+          {
+            "candidate_id": "C13",
+            "n": 1213,
+            "rmse_mm": 47.78398701107266,
+            "bias_mm": -15.585160758450165,
+            "mae_mm": 26.864633140972785
+          },
+          {
+            "candidate_id": "C14",
+            "n": 1213,
+            "rmse_mm": 48.75467534179086,
+            "bias_mm": -14.946743610882157,
+            "mae_mm": 27.350370981038736
+          },
+          {
+            "candidate_id": "C15",
+            "n": 1213,
+            "rmse_mm": 24.982384560620055,
+            "bias_mm": -9.577081615828526,
+            "mae_mm": 13.295136026380874
+          },
+          {
+            "candidate_id": "C16",
+            "n": 1213,
+            "rmse_mm": 24.84421785362643,
+            "bias_mm": -6.153751030502886,
+            "mae_mm": 13.250206100577081
+          },
+          {
+            "candidate_id": "C17",
+            "n": 1213,
+            "rmse_mm": 27.690924581971828,
+            "bias_mm": -3.3693322341302587,
+            "mae_mm": 15.588623248145094
+          },
+          {
+            "candidate_id": "C18",
+            "n": 1213,
+            "rmse_mm": 31.83138413050309,
+            "bias_mm": -0.9216817807089882,
+            "mae_mm": 17.915086562242376
+          },
+          {
+            "candidate_id": "C19",
+            "n": 1213,
+            "rmse_mm": 35.15158553145367,
+            "bias_mm": 0.8887056883759241,
+            "mae_mm": 19.604286892003298
+          },
+          {
+            "candidate_id": "C20",
+            "n": 1213,
+            "rmse_mm": 38.28819642083913,
+            "bias_mm": 2.464138499587797,
+            "mae_mm": 21.061830173124484
+          },
+          {
+            "candidate_id": "C21",
+            "n": 1213,
+            "rmse_mm": 41.175423480073604,
+            "bias_mm": 3.8639736191261336,
+            "mae_mm": 22.343775762572136
+          },
+          {
+            "candidate_id": "C22",
+            "n": 1213,
+            "rmse_mm": 18.96693699818603,
+            "bias_mm": 1.6260511129431,
+            "mae_mm": 11.546578730420427
+          },
+          {
+            "candidate_id": "C23",
+            "n": 1213,
+            "rmse_mm": 22.476053025482194,
+            "bias_mm": 7.232481450948064,
+            "mae_mm": 13.319538334707332
+          },
+          {
+            "candidate_id": "C24",
+            "n": 1213,
+            "rmse_mm": 28.579229626332214,
+            "bias_mm": 11.10239076669415,
+            "mae_mm": 16.86727122835946
+          },
+          {
+            "candidate_id": "C25",
+            "n": 1213,
+            "rmse_mm": 34.44851326185478,
+            "bias_mm": 14.03116240725474,
+            "mae_mm": 19.78367683429516
+          },
+          {
+            "candidate_id": "C26",
+            "n": 1213,
+            "rmse_mm": 40.66781684929395,
+            "bias_mm": 16.695465787304226,
+            "mae_mm": 22.43726298433639
+          },
+          {
+            "candidate_id": "C27",
+            "n": 1213,
+            "rmse_mm": 46.49639598121071,
+            "bias_mm": 19.05193734542459,
+            "mae_mm": 24.783017312448504
+          },
+          {
+            "candidate_id": "C28",
+            "n": 1213,
+            "rmse_mm": 50.452090355797736,
+            "bias_mm": 20.777576257213546,
+            "mae_mm": 26.500577081615862
+          },
+          {
+            "candidate_id": "C29",
+            "n": 1213,
+            "rmse_mm": 27.249128804606883,
+            "bias_mm": 10.061665292662799,
+            "mae_mm": 16.327782357790614
+          },
+          {
+            "candidate_id": "C30",
+            "n": 1213,
+            "rmse_mm": 34.97463077748546,
+            "bias_mm": 18.32300082440232,
+            "mae_mm": 20.705688375927433
+          },
+          {
+            "candidate_id": "C31",
+            "n": 1213,
+            "rmse_mm": 43.40921143332349,
+            "bias_mm": 23.979884583676867,
+            "mae_mm": 26.06595218466611
+          },
+          {
+            "candidate_id": "C32",
+            "n": 1213,
+            "rmse_mm": 51.11083417590276,
+            "bias_mm": 28.26405605935701,
+            "mae_mm": 30.34765045342129
+          },
+          {
+            "candidate_id": "C33",
+            "n": 1213,
+            "rmse_mm": 56.99637598580498,
+            "bias_mm": 31.383511953833523,
+            "mae_mm": 33.46463314097279
+          },
+          {
+            "candidate_id": "C34",
+            "n": 1213,
+            "rmse_mm": 62.79521040751162,
+            "bias_mm": 34.17081615828529,
+            "mae_mm": 36.24946413849959
+          },
+          {
+            "candidate_id": "C35",
+            "n": 1213,
+            "rmse_mm": 68.48381663555847,
+            "bias_mm": 36.72234130255569,
+            "mae_mm": 38.79851607584502
+          },
+          {
+            "candidate_id": "C36",
+            "n": 1213,
+            "rmse_mm": 33.3299298070041,
+            "bias_mm": 14.47914262159933,
+            "mae_mm": 20.510140148392423
+          },
+          {
+            "candidate_id": "C37",
+            "n": 1213,
+            "rmse_mm": 48.46322519403498,
+            "bias_mm": 27.06850783182191,
+            "mae_mm": 29.24954657873043
+          },
+          {
+            "candidate_id": "C38",
+            "n": 1213,
+            "rmse_mm": 59.77252896161087,
+            "bias_mm": 35.01995053586149,
+            "mae_mm": 36.914097279472394
+          },
+          {
+            "candidate_id": "C39",
+            "n": 1213,
+            "rmse_mm": 68.99705795608396,
+            "bias_mm": 40.72077493816981,
+            "mae_mm": 42.61244847485573
+          },
+          {
+            "candidate_id": "C40",
+            "n": 1213,
+            "rmse_mm": 77.25548284114825,
+            "bias_mm": 45.327617477328914,
+            "mae_mm": 47.216817807089846
+          },
+          {
+            "candidate_id": "C41",
+            "n": 1213,
+            "rmse_mm": 83.31896607119116,
+            "bias_mm": 48.69991755976913,
+            "mae_mm": 50.58664468260508
+          },
+          {
+            "candidate_id": "C42",
+            "n": 1213,
+            "rmse_mm": 88.6815208214314,
+            "bias_mm": 51.560098928276936,
+            "mae_mm": 53.44435284418791
+          },
+          {
+            "candidate_id": "C43",
+            "n": 1213,
+            "rmse_mm": 36.610140545574176,
+            "bias_mm": 16.56422093981857,
+            "mae_mm": 22.41582852431984
+          },
+          {
+            "candidate_id": "C44",
+            "n": 1213,
+            "rmse_mm": 56.52425542143886,
+            "bias_mm": 32.27477328936522,
+            "mae_mm": 34.307749381698294
+          },
+          {
+            "candidate_id": "C45",
+            "n": 1213,
+            "rmse_mm": 73.94668452128212,
+            "bias_mm": 43.965539983512,
+            "mae_mm": 45.714921681780716
+          },
+          {
+            "candidate_id": "C46",
+            "n": 1213,
+            "rmse_mm": 86.0716908189254,
+            "bias_mm": 51.71690024732074,
+            "mae_mm": 53.463808738664476
+          },
+          {
+            "candidate_id": "C47",
+            "n": 1213,
+            "rmse_mm": 95.56166329741326,
+            "bias_mm": 57.45638911788959,
+            "mae_mm": 59.20082440230837
+          },
+          {
+            "candidate_id": "C48",
+            "n": 1213,
+            "rmse_mm": 104.37141838689519,
+            "bias_mm": 62.37460840890365,
+            "mae_mm": 64.1165704863974
+          },
+          {
+            "candidate_id": "C49",
+            "n": 1213,
+            "rmse_mm": 110.5599496052656,
+            "bias_mm": 65.93140972794734,
+            "mae_mm": 67.67122835943945
+          }
+        ]
+      }
+    ],
+    "submitted_configuration": {
+      "candidate_id": "C22",
+      "fresh_density_kg_m3": 120,
+      "maximum_density_kg_m3": 300,
+      "n": 1556,
+      "rmse_mm": 19.646810739570522,
+      "bias_mm": 2.7665809768637315,
+      "mae_mm": 12.185861182519258
+    }
+  },
+  "source_handling": {
+    "row_count": 7305,
+    "continuous_blocks": 2,
+    "block_date_ranges": [
+      [
+        "1992-09-01",
+        "2000-08-31"
+      ],
+      [
+        "2002-09-01",
+        "2014-08-31"
+      ]
+    ],
+    "calibration_observation_count": 1556,
+    "reconstructed_vs_observed": "nh_swe_kuhtai.csv.gz contains reconstructed values only. Calibration observations remain distinct and appear only as the red observed overlay in the figure and as calibration metrics in this record."
+  },
+  "physical_checks": {
+    "finite_nonnegative_count": 7305,
+    "zero_depth_zero_swe_count": 3315,
+    "positive_depth_density_kg_m3": {
+      "minimum": 119.99999999999999,
+      "p05": 144.0,
+      "median": 243.17880794701975,
+      "p95": 300.0,
+      "maximum": 300.0
+    },
+    "density_outside_candidate_physical_envelope_50_600_count": 0,
+    "annual_peak_swe_mm": {
+      "1992": 389.9999999999999,
+      "1993": 318.6,
+      "1994": 468.0,
+      "1995": 272.39999999999975,
+      "1996": 340.2,
+      "1997": 307.2,
+      "1998": 423.0,
+      "1999": 489.0,
+      "2002": 276.00000000000006,
+      "2003": 410.40000000000003,
+      "2004": 286.79999999999995,
+      "2005": 379.20000000000005,
+      "2006": 282.6,
+      "2007": 418.79999999999995,
+      "2008": 398.40000000000003,
+      "2009": 285.59999999999974,
+      "2010": 245.39999999999995,
+      "2011": 377.40000000000003,
+      "2012": 382.8,
+      "2013": 280.8
+    },
+    "nonzero_daily_change_count": 2041,
+    "interpretation": "Density is diagnosed, not hidden by density clipping. The upper bound follows algebraically from the melt capacity. Low diagnosed values, if present, arise just after low-density fresh accumulation and are reported explicitly. Annual peaks and daily changes test temporal non-degeneracy."
+  },
+  "limitations": "Conditional on supplied point snow depth and this two-parameter construction. Calibration agreement is not independent validation, sparse SWE is unavailable outside 1992\u20131996, source flags are not corrected without supplied semantics, and no inference is made across the date gap or beyond K\u00fchtai."
+}

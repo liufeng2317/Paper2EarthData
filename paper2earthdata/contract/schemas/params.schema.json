@@ -1,0 +1,59 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "params.json \u2014 tunable scientific constants with constraints (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "parameters"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "params/v1"
+  },
+  "parameters": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "value",
+     "type"
+    ],
+    "properties": {
+     "value": {},
+     "type": {
+      "enum": [
+       "number",
+       "integer",
+       "string",
+       "boolean",
+       "array",
+       "object"
+      ]
+     },
+     "minimum": {
+      "type": "number"
+     },
+     "maximum": {
+      "type": "number"
+     },
+     "enum": {
+      "type": "array"
+     },
+     "description": {
+      "type": "string"
+     },
+     "stage": {
+      "type": "string"
+     },
+     "source": {
+      "enum": [
+       "literal",
+       "agent",
+       "human"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

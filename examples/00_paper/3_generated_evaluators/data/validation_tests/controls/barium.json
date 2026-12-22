@@ -1,0 +1,36 @@
+{
+ "case": "barium",
+ "form": "points",
+ "unit": "sample_id",
+ "primary": {
+  "file": "product.parquet",
+  "variables": {
+   "barium_nmol_kg": "nmol kg-1"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "input_copy"
+ ],
+ "clip_min": 0.0,
+ "secondary": {
+  "ba_star_nmol_kg": "shifted by the same change as barium (Ba* is barium minus a linear function of silicate)",
+  "barite_saturation": "scaled by the ratio of new to old barium (proportional to [Ba])"
+ },
+ "input_copy": {
+  "source": "the WOA18 silicate of the task input at each key",
+  "variable": "i_an",
+  "as": "barium_nmol_kg",
+  "note": "the article's Ba-Si relation (Ba = 0.54 Si + 39.3): no regression on the training data"
+ },
+ "held_out_method": "each key takes the mean barium of its depth level (no horizontal structure)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

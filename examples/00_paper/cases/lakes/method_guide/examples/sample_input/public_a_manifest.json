@@ -1,0 +1,83 @@
+{
+  "access": "shipped whole-lake sample input",
+  "artifact": {
+    "bytes": 707468,
+    "path": "greenland_lake_method_geometries.zip",
+    "sha256": "b151f864027042f1efebe9569831c6e374f8c6739600c603ea1a1061809eb899"
+  },
+  "case_id": "cryosphere/greenland_lake_inventory_series_v05_sample",
+  "crs": "EPSG:3413",
+  "fields": [
+    "year",
+    "lake_id",
+    "region",
+    "margin",
+    "method",
+    "source",
+    "start_date",
+    "end_date",
+    "temp_aver",
+    "geometry"
+  ],
+  "members": [
+    {
+      "bytes": 259089,
+      "path": "method_geometries_2016.parquet",
+      "sha256": "a4219037a1729874932136c9395f5df5ae4a749bd767eb68b10b0a1934149a31",
+      "year": 2016
+    },
+    {
+      "bytes": 161684,
+      "path": "method_geometries_2017.parquet",
+      "sha256": "18e597be210de87730876cdd8cb992ee244cf59f112f06422353a7a77b588068",
+      "year": 2017
+    },
+    {
+      "bytes": 178059,
+      "path": "method_geometries_2018.parquet",
+      "sha256": "e2c4d46b70ae21c6f6068919a6ff9aa255bfd4010b8c7209d9c0b14d7f675ed9",
+      "year": 2018
+    },
+    {
+      "bytes": 151137,
+      "path": "method_geometries_2019.parquet",
+      "sha256": "5c024f8280121e89b30efaed87ab61407975701bb424f09f365490d5e57fed3a",
+      "year": 2019
+    },
+    {
+      "bytes": 230265,
+      "path": "method_geometries_2020.parquet",
+      "sha256": "e9e0907f8b96c71d7d40b15a9853cb0548d41d34493b3b0ed0d12a010be751b6",
+      "year": 2020
+    },
+    {
+      "bytes": 279601,
+      "path": "method_geometries_2021.parquet",
+      "sha256": "3a54fb0cff666ba06db353e09e399bc8e0f4f5a07e5a13176e73cce6abf3db60",
+      "year": 2021
+    },
+    {
+      "bytes": 108524,
+      "path": "method_geometries_2022.parquet",
+      "sha256": "b764a54a4b8452998de3c65bc058b772a24957d5e12f5d87927f060b97348d52",
+      "year": 2022
+    },
+    {
+      "bytes": 178058,
+      "path": "method_geometries_2023.parquet",
+      "sha256": "87614b3c4b39d539ca6a3b81eca9e40821e2b74af4f094e151a90161ca483730",
+      "year": 2023
+    }
+  ],
+  "schema_version": "1.0",
+  "source_years": [
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ]
+}

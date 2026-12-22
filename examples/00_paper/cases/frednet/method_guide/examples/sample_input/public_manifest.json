@@ -1,0 +1,12 @@
+{
+  "schema_version": "frednet_gnss.sample.v1",
+  "case_id": "frednet_one_station_sample",
+  "dataset_doi": "10.5281/zenodo.8055800",
+  "files_without_this_manifest": [
+    {"path": "positions/LODI.pos", "bytes": 410779, "sha256": "fbc9d9391c785f7e493dae0b4b24c04a5b1cf170d016e65ef0097bd1063ef1bf"},
+    {"path": "input_format_contract.json", "bytes": 2249, "sha256": "2103f218005092de2722a81911abbf4cb2fa3d62deb82a6e3216d6b9a5ba9c19"},
+    {"path": "method_contract.json", "bytes": 2299, "sha256": "3b462dbc7da19701db657786dd49fc548787dd89712a008af59d536006051c33"},
+    {"path": "station_manifest.csv", "bytes": 34, "sha256": "83ebf8d20b890099eff45aa70950aae76d934fd75894c74785aad735a6383022"},
+    {"path": "station_offsets.csv", "bytes": 23, "sha256": "9b29cc7b1749445ab8fbee5a096d1461feade3ef44a4c52c37738d8523d77a5f"}
+  ]
+}

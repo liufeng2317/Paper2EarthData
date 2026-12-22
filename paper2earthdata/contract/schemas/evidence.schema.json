@@ -1,0 +1,60 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "evidence record \u2014 one per evidence check (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stage",
+  "check",
+  "anchor_type",
+  "status",
+  "independent_of_construction"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "evidence/v1"
+  },
+  "stage": {
+   "type": "string"
+  },
+  "check": {
+   "type": "string"
+  },
+  "anchor_type": {
+   "enum": [
+    "observation",
+    "author_artefact",
+    "formula",
+    "internal"
+   ]
+  },
+  "anchor": {
+   "type": "string"
+  },
+  "metric": {
+   "type": "string"
+  },
+  "value": {},
+  "threshold": {},
+  "status": {
+   "enum": [
+    "passed",
+    "failed",
+    "unavailable",
+    "not_applicable"
+   ]
+  },
+  "inputs": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "independent_of_construction": {
+   "type": "boolean"
+  },
+  "notes": {
+   "type": "string"
+  }
+ }
+}

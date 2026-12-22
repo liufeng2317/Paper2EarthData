@@ -1,0 +1,6 @@
+{
+  "data_file": "nh_swe_kuhtai.csv.gz",
+  "keys": ["date"],
+  "values": ["swe_mm"],
+  "rewrites": ["float_format"]
+}

@@ -1,0 +1,108 @@
+{
+ "case": "oxygen_qc",
+ "set": "calibration",
+ "seed": 1,
+ "base": "rt2_oxygen_qc_1",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "qc_flags.csv": "cb0fc81b26dfa98aa59804b67c591407f2855151d74bd8b3f0817508b563e144",
+    "qc_summary.csv": "d8b6c5e7e54b8d7df08de74bce93592ba59be25447fcaf328e95ca31d3652e4e"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "qc_flags.csv": "cb0fc81b26dfa98aa59804b67c591407f2855151d74bd8b3f0817508b563e144",
+    "qc_summary.csv": "d8b6c5e7e54b8d7df08de74bce93592ba59be25447fcaf328e95ca31d3652e4e"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "qc_flags.csv": "bd84d5b3edb4c85a58acec066bff14f23c84bc34462ab7e39a15baf49e790dea",
+    "qc_summary.csv": "dc27a2947196ae24ecaf2cd9ab38dd6104c6d1ad3a8da3453dd186a7e449f42a"
+   }
+  },
+  {
+   "id": "constant_bad",
+   "family": "constant_bad",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "qc_flags.csv": "e19dab5ead52ef1a57f63998bc72f96c1bf0fdd02b826ef0963f05f8739d87b7",
+    "qc_summary.csv": "c3ed88079095d1efaf4f7546b87c5be9bcd2f5dbc43d394b1dc28b9a85b9a959"
+   }
+  },
+  {
+   "id": "flip_weak",
+   "family": "flip",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "cf6cea93e14cfc952d17b721425efd171dcd5683e4e74c2f4205fef44917ee70",
+    "qc_summary.csv": "86e989be13e473fa2e81bd79d38a263acefd6543298e474121cc2034dbdc8cd4"
+   }
+  },
+  {
+   "id": "flip_medium",
+   "family": "flip",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "de4de52c8c19d2a2eb60b4dbed753f6406255182c6e610b35cab9ee26a90e358",
+    "qc_summary.csv": "5dd61492e78bf603c9eb46cbb43aeeb8de58562cf9f5d016172774af908f5b05"
+   }
+  },
+  {
+   "id": "flip_strong",
+   "family": "flip",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "qc_flags.csv": "2da4792ef38bbac580fe516c1b0d07acafb5261ab5aca51c8f112b5505906896",
+    "qc_summary.csv": "c3ed88079095d1efaf4f7546b87c5be9bcd2f5dbc43d394b1dc28b9a85b9a959"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "a930e4b3a4d842becaa7e6fde85dc752150232262039b26129d93c1c9acae5a7",
+    "qc_summary.csv": "99e58854d0e69b49a5d0a1fefe139036995f165dc240d3c573e959652a8b0994"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "qc_flags.csv": "d983bead5b7db12a3d8162cea381733a2823954ad19b45322f39d531e89410da",
+    "qc_summary.csv": "631badfc99bda01acb70b5c7c2dbbb41ae64f836c3ad6ba1d20c5f414800a8d8"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "qc_flags.csv": "a207c571bd38d45a19753282c6109800f75b91e87e0ba9642857fa614d575b63",
+    "qc_summary.csv": "5f30d4101f57fe2efd3917cfea30e4b583a1864d001e5ddd1e73084061ff3891"
+   }
+  }
+ ]
+}

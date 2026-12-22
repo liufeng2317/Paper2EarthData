@@ -1,0 +1,44 @@
+{
+ "case": "rea",
+ "form": "grid",
+ "unit": "pixel",
+ "time": "band (year 2001-2020)",
+ "nodata": -9999,
+ "primary": {
+  "files": [
+   "rea_sos_2001_2020.tif",
+   "rea_eos_2001_2020.tif"
+  ],
+  "variables": {
+   "sos": "day of year",
+   "eos": "day of year"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift",
+  "space_shift"
+ ],
+ "smooth": "5 x 5 pixels",
+ "secondary": {
+  "rea_sos_uncertainty_2001_2020.tif": "unchanged",
+  "rea_eos_uncertainty_2001_2020.tif": "unchanged",
+  "rea_qflag_2001_2020.tif": "unchanged; 255 where a pixel is dropped"
+ },
+ "clip": [
+  1,
+  366
+ ],
+ "held_out_method": "inverse-distance interpolation from a regular 1-in-4 subsample of the cells",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

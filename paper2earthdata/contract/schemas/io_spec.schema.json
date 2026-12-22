@@ -1,0 +1,193 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "io_spec.json \u2014 inputs and outputs of an executable data product (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "inputs",
+  "outputs"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "io_spec/v1"
+  },
+  "inputs": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "format",
+     "source"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+       "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+      },
+      "description": "path relative to the input directory"
+     },
+     "format": {
+      "type": "string"
+     },
+     "description": {
+      "type": "string"
+     },
+     "variables": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "name"
+       ],
+       "properties": {
+        "name": {
+         "type": "string"
+        },
+        "units": {
+         "type": "string"
+        },
+        "dims": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "long_name": {
+         "type": "string"
+        },
+        "standard_name": {
+         "type": "string"
+        },
+        "fill_value": {},
+        "description": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "dimensions": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "integer"
+      }
+     },
+     "source": {
+      "type": "object",
+      "required": [
+       "description"
+      ],
+      "properties": {
+       "description": {
+        "type": "string"
+       },
+       "doi": {
+        "type": "string"
+       },
+       "url": {
+        "type": "string"
+       },
+       "version": {
+        "type": "string"
+       },
+       "accessed": {
+        "type": "string"
+       },
+       "license": {
+        "type": "string"
+       },
+       "redistributable": {
+        "type": "boolean"
+       }
+      }
+     },
+     "sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "sample_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+     },
+     "optional": {
+      "type": "boolean"
+     }
+    }
+   }
+  },
+  "outputs": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "format",
+     "role"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+       "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+      }
+     },
+     "format": {
+      "type": "string"
+     },
+     "role": {
+      "enum": [
+       "data",
+       "figure",
+       "evidence",
+       "auxiliary"
+      ]
+     },
+     "description": {
+      "type": "string"
+     },
+     "variables": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "name"
+       ],
+       "properties": {
+        "name": {
+         "type": "string"
+        },
+        "units": {
+         "type": "string"
+        },
+        "dims": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "long_name": {
+         "type": "string"
+        },
+        "standard_name": {
+         "type": "string"
+        },
+        "fill_value": {},
+        "description": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "crs": {
+      "type": "string"
+     }
+    }
+   }
+  }
+ }
+}

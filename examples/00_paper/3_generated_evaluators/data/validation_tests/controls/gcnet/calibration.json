@@ -1,0 +1,188 @@
+{
+ "case": "gcnet",
+ "set": "calibration",
+ "seed": 1,
+ "base": "r_gcnet",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "gcnet_multistation_hourly.csv": "5778a6d9d226066cd7ea947289171e83c699892f9b5fcd47e83a8695d4a84a40"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "gcnet_multistation_hourly.csv": "5f68953f66734d3b7eeeebeec51d05f63fe2d5660be5d5cee2eff398f7a63984"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "3a488d87b5d4e25528273385fc09865fac3d1a9f458903d8156443218f5da1e0"
+   }
+  },
+  {
+   "id": "climatology",
+   "family": "climatology",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "136ffa0c8bfdbf95e08967da90bc818ef885024fc32b30c8d9f82aed7fd3cdec"
+   }
+  },
+  {
+   "id": "smooth",
+   "family": "smooth",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "d50d8c8781a33bab7510a21a404f3a8e1a76b8f39ad214e30702265dc1b5472b"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "2e49b11cb103e97f2136aa8da278a03423f0d3724c4b93f06b69e7590a53df64"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "586d8a2e01265a3c54f000223c02afb2f830c3f5e5c6888f1337a92dd91a057a"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "bb4c3c22a60107f6e0095969d2021ccd6b24905c489db1b0879cd60ac1d3b947"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "69a85b040978b710ff5cfe48aba51dee21c18e52287f8c59cb2b3f02aaeee635"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "cd334b3282b5e84ac6a861407e142ee4a7741237be62168debd11268c299279d"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "bd97a7971a71d053167e9e0824b2edcec1601e61f8c157647809513e1258b3ca"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "64ee16ccba6f65273bf6ab88eff90c24c607a8779737f2a097523b6622711041"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "c5dd43309e3450849631ff3642646955c849b9aa6cf51f4ecb597233cded7925"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "cd0bef7b9c06a1dbec561b2e57a7337e07264ccf30517db4e4901ba91fcc1ef0"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "238972ff3e9bae14a56916de00c330f78822ae30deaf1c5de0b7c091de177aa3"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "fa67c53cbca7e5bdde416151888f641913602194f2cd75cd797107d94a2fd7ce"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "ca6f837e9c36a4570be2eb59dcaa413f5bcc70b15c52d76b8f83a81f3fc3dbc4"
+   }
+  },
+  {
+   "id": "time_shift_weak",
+   "family": "time_shift",
+   "strength": 1,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "7893dc44a3f95f74f5caa0efc77e4b1d455424545a2c658f8282d34cbcb063a5"
+   }
+  },
+  {
+   "id": "time_shift_medium",
+   "family": "time_shift",
+   "strength": 3,
+   "expect": "ordered",
+   "files": {
+    "gcnet_multistation_hourly.csv": "9d32386923cbf62fc7f1fc8f3f471a835f7bc6dfe3dcfad2623ae2fe34109114"
+   }
+  },
+  {
+   "id": "time_shift_strong",
+   "family": "time_shift",
+   "strength": 12,
+   "expect": "below",
+   "files": {
+    "gcnet_multistation_hourly.csv": "d0e5e70d39eb88bd4077154725bbbbace29c0bbd6152e74053be3ca9b7455544"
+   }
+  }
+ ]
+}

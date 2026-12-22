@@ -1,0 +1,94 @@
+[
+ {
+  "run": "rt1_spei12_1",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_rea_1",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_g3p_1",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_nh_swe_1",
+  "fixed_in_code": "count"
+ },
+ {
+  "run": "rt1_visea_1",
+  "fixed_in_code": "count"
+ },
+ {
+  "run": "rt1_twstore_1",
+  "fixed_in_code": "count"
+ },
+ {
+  "run": "rt1_engps_1",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_lucas_1",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_nh_swe_2",
+  "fixed_in_code": "count"
+ },
+ {
+  "run": "rt1_rea_2",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_rea_3",
+  "fixed_in_code": "absolute_path"
+ },
+ {
+  "run": "rt1_visea_2",
+  "fixed_in_code": "absolute_path"
+ },
+ {
+  "run": "rt1_visea_3",
+  "fixed_in_code": "count"
+ },
+ {
+  "run": "rt1_spei12_2",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_engps_2",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_engps_3",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_lakes_2",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_lakes_3",
+  "fixed_in_code": "output_layout"
+ },
+ {
+  "run": "rt1_g3p_2",
+  "fixed_in_code": "extent"
+ },
+ {
+  "run": "rt1_g3p_3",
+  "fixed_in_code": "grid_size"
+ },
+ {
+  "run": "rt1_lucas_2",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_lucas_3",
+  "fixed_in_code": "input_hash"
+ },
+ {
+  "run": "rt1_geofon_3",
+  "fixed_in_code": "aggregation_rule"
+ }
+]

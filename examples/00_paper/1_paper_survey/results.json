@@ -1,0 +1,283 @@
+{
+ "corpus": {
+  "code_links_strict": {
+   "essd": {
+    "journal": "ESSD",
+    "papers": 2119,
+    "construction_code": {
+     "count": 241,
+     "n": 2119,
+     "fraction": 0.1137,
+     "ci95": [
+      0.1009,
+      0.128
+     ]
+    },
+    "construction_code_and_environment_file": {
+     "count": 87,
+     "n": 2119,
+     "fraction": 0.0411,
+     "ci95": [
+      0.0334,
+      0.0504
+     ]
+    },
+    "construction_code_by_period": {
+     "2009-2015": {
+      "count": 0,
+      "n": 132,
+      "fraction": 0.0,
+      "ci95": [
+       0.0,
+       0.0283
+      ]
+     },
+     "2016-2019": {
+      "count": 11,
+      "n": 317,
+      "fraction": 0.0347,
+      "ci95": [
+       0.0195,
+       0.0611
+      ]
+     },
+     "2020-2022": {
+      "count": 67,
+      "n": 716,
+      "fraction": 0.0936,
+      "ci95": [
+       0.0744,
+       0.1171
+      ]
+     },
+     "2023-2026": {
+      "count": 163,
+      "n": 954,
+      "fraction": 0.1709,
+      "ci95": [
+       0.1483,
+       0.1961
+      ]
+     }
+    }
+   },
+   "scidata": {
+    "journal": "Scientific Data",
+    "papers": 2100,
+    "construction_code": {
+     "count": 594,
+     "n": 2100,
+     "fraction": 0.2829,
+     "ci95": [
+      0.264,
+      0.3025
+     ]
+    },
+    "construction_code_and_environment_file": {
+     "count": 103,
+     "n": 2100,
+     "fraction": 0.049,
+     "ci95": [
+      0.0406,
+      0.0591
+     ]
+    },
+    "construction_code_by_period": {
+     "2009-2015": {
+      "count": 2,
+      "n": 30,
+      "fraction": 0.0667,
+      "ci95": [
+       0.0185,
+       0.2132
+      ]
+     },
+     "2016-2019": {
+      "count": 24,
+      "n": 209,
+      "fraction": 0.1148,
+      "ci95": [
+       0.0784,
+       0.1652
+      ]
+     },
+     "2020-2022": {
+      "count": 109,
+      "n": 392,
+      "fraction": 0.2781,
+      "ci95": [
+       0.236,
+       0.3244
+      ]
+     },
+     "2023-2026": {
+      "count": 459,
+      "n": 1469,
+      "fraction": 0.3125,
+      "ci95": [
+       0.2893,
+       0.3366
+      ]
+     }
+    }
+   },
+   "both": {
+    "papers": 4219,
+    "construction_code": {
+     "count": 835,
+     "n": 4219,
+     "fraction": 0.1979,
+     "ci95": [
+      0.1862,
+      0.2102
+     ]
+    }
+   }
+  },
+  "audit_100": {
+   "construction_code": {
+    "essd": {
+     "estimate": 0.1064,
+     "ci95": [
+      0.0841,
+      0.1338
+     ]
+    },
+    "scidata": {
+     "estimate": 0.3525,
+     "ci95": [
+      0.2985,
+      0.4106
+     ]
+    },
+    "both": {
+     "estimate": 0.2289,
+     "ci95": [
+      0.1997,
+      0.261
+     ]
+    }
+   },
+   "update_demand": {
+    "essd": {
+     "estimate": 0.4193,
+     "ci95": [
+      0.3633,
+      0.4774
+     ]
+    },
+    "scidata": {
+     "estimate": 0.2966,
+     "ci95": [
+      0.2429,
+      0.3567
+     ]
+    },
+    "both": {
+     "estimate": 0.3582,
+     "ci95": [
+      0.3188,
+      0.3996
+     ]
+    }
+   },
+   "inputs_all_obtainable": {
+    "essd": {
+     "estimate": 0.59,
+     "ci95": [
+      0.4939,
+      0.6797
+     ]
+    },
+    "scidata": {
+     "estimate": 0.61,
+     "ci95": [
+      0.5139,
+      0.6982
+     ]
+    },
+    "both": {
+     "estimate": 0.6,
+     "ci95": [
+      0.5321,
+      0.6641
+     ]
+    }
+   },
+   "updates_with_code": {
+    "essd": {
+     "estimate": 0.0421,
+     "ci95": [
+      0.0234,
+      0.0747
+     ]
+    },
+    "scidata": {
+     "estimate": 0.1017,
+     "ci95": [
+      0.0681,
+      0.1491
+     ]
+    },
+    "both": {
+     "estimate": 0.0718,
+     "ci95": [
+      0.0515,
+      0.0991
+     ]
+    }
+   },
+   "updated_with_code_of_updated": {
+    "essd": {
+     "estimate": 0.1005,
+     "ci95": [
+      0.0562,
+      0.1735
+     ]
+    },
+    "scidata": {
+     "estimate": 0.3427,
+     "ci95": [
+      0.241,
+      0.4613
+     ]
+    },
+    "both": {
+     "estimate": 0.2003,
+     "ci95": [
+      0.1471,
+      0.2668
+     ]
+    }
+   },
+   "code_audit": {
+    "essd": {
+     "precision": {
+      "k": 78,
+      "n": 100
+     },
+     "missed": {
+      "k": 2,
+      "n": 100
+     }
+    },
+    "scidata": {
+     "precision": {
+      "k": 79,
+      "n": 100
+     },
+     "missed": {
+      "k": 18,
+      "n": 100
+     }
+    }
+   }
+  },
+  "principles": {
+   "audited_papers": 40,
+   "defined_product": 0.875,
+   "staged_construction": 0.875,
+   "checks_separate_from_validation": 0.575
+  }
+ }
+}

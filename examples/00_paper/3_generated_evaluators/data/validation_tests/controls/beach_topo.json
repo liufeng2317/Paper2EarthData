@@ -1,0 +1,68 @@
+{
+ "case": "beach_topo",
+ "form": "grid",
+ "unit": "beach cell",
+ "nodata": -9999,
+ "primary": {
+  "files": [
+   "NZTM_10km_1310000_4820000.tif",
+   "NZTM_10km_1310000_4830000.tif",
+   "NZTM_10km_1320000_4830000.tif",
+   "NZTM_10km_1330000_4830000.tif",
+   "NZTM_10km_1340000_4830000.tif",
+   "NZTM_10km_1340000_4840000.tif",
+   "NZTM_10km_1350000_4840000.tif",
+   "NZTM_10km_1350000_4850000.tif",
+   "NZTM_10km_1350000_4860000.tif",
+   "NZTM_10km_1360000_4860000.tif",
+   "NZTM_10km_1360000_4870000.tif",
+   "NZTM_10km_1370000_4870000.tif",
+   "NZTM_10km_1370000_4880000.tif",
+   "NZTM_10km_1380000_4880000.tif",
+   "NZTM_10km_1380000_4890000.tif",
+   "NZTM_10km_1400000_4910000.tif",
+   "NZTM_10km_1410000_4910000.tif",
+   "NZTM_10km_1410000_4920000.tif",
+   "NZTM_10km_1410000_4930000.tif",
+   "NZTM_10km_1420000_4910000.tif",
+   "NZTM_10km_1420000_4920000.tif",
+   "NZTM_10km_1420000_4950000.tif",
+   "NZTM_10km_1420000_4960000.tif",
+   "NZTM_10km_1420000_4970000.tif",
+   "NZTM_10km_1420000_4980000.tif",
+   "NZTM_10km_1430000_4960000.tif",
+   "NZTM_10km_1430000_4970000.tif",
+   "NZTM_10km_1430000_4980000.tif",
+   "NZTM_10km_1430000_4990000.tif"
+  ],
+  "variables": {
+   "elevation": "m (EGM2008)"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "smooth",
+  "input_copy"
+ ],
+ "smooth": "5 x 5 cells",
+ "only": "the DeltaDTM-void beach cells (the reconstruction); the DeltaDTM-valid cells keep the task input's values, as the request requires",
+ "secondary": {
+  "run_report.json": "unchanged"
+ },
+ "input_copy": {
+  "source": "the DeltaDTM of the task input",
+  "variable": "DeltaDTM",
+  "as": "elevation",
+  "note": "each void beach cell takes the DeltaDTM of the nearest valid beach cell of its tile (the backshore carried seaward): no label or feature used"
+ },
+ "held_out_method": "each void beach cell takes the median ICESat-2 label of its tile (of all labels where the tile has none): no feature used",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "case": "engps",
+ "form": "station_series",
+ "unit": "station",
+ "time": "timestamp_utc",
+ "primary": {
+  "file": "engps_iwv_product.csv",
+  "variables": {
+   "iwv_kg_m2": "kg m-2"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift"
+ ],
+ "smooth": "1 day per station",
+ "fixed": [
+  "ztd_mm",
+  "ztd_sigma_mm",
+  "era5_zhd_mm",
+  "era5_tm_k",
+  "qc_flag"
+ ],
+ "held_out_method": "each station takes the series of another station (cyclic order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

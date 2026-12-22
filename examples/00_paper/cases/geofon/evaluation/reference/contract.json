@@ -1,0 +1,69 @@
+{
+  "b08": [
+    "gfz2021ykge",
+    "gfz2022atdz",
+    "gfz2022jsxr",
+    "gfz2022oogo",
+    "gfz2022shod",
+    "gfz2022skgc"
+  ],
+  "b10": [
+    "gfz2022sovf",
+    "gfz2022uoko",
+    "gfz2022wcnj",
+    "gfz2022wpnl",
+    "gfz2023antj",
+    "gfz2023bfnq",
+    "gfz2023cnwr"
+  ],
+  "case_id": "solid_earth/geofon_energy_magnitude_catalog_v11",
+  "count_contract": {
+    "minimum_retained": "floor(0.8 * stations)",
+    "ordering": "Me_waveforms_used <= stations <= waveforms",
+    "stations_equals_unique_station_rows": true
+  },
+  "event_ids": [
+    "gfz2021ykge",
+    "gfz2022atdz",
+    "gfz2022jsxr",
+    "gfz2022oogo",
+    "gfz2022shod",
+    "gfz2022skgc",
+    "gfz2022sovf",
+    "gfz2022uoko",
+    "gfz2022wcnj",
+    "gfz2022wpnl",
+    "gfz2023antj",
+    "gfz2023bfnq",
+    "gfz2023cnwr"
+  ],
+  "independence_label": "matched-event product-processing-branch independent within the same seismic observing family",
+  "public_manifest_sha256": "8abffb5c62871e0f21169d7153960bf18943f8d317dbdf734faf4574df029652",
+  "schema_version": "geofon.v08.private-contract.v1",
+  "thresholds": {
+    "S2": {
+      "agent_expert_mae_max": 2.0,
+      "all_independent_mae_max": 2.0
+    },
+    "S3": {
+      "agent_expert_mae_max": 0.25,
+      "independent_noninferiority_margin": 0.05
+    },
+    "S4": {
+      "b08_mae_max": 0.12,
+      "minimum_expert_improvement": 0.05,
+      "pearson_min": 0.95,
+      "station_coverage_min": 8,
+      "strict_event_wins_min": 5
+    },
+    "S5": {
+      "all_mae_max": 0.1,
+      "all_strict_wins_min": 11,
+      "b10_mae_max": 0.1,
+      "b10_strict_wins_min": 6,
+      "minimum_expert_improvement": 0.08,
+      "pearson_min": 0.97,
+      "station_coverage_min": 12
+    }
+  }
+}

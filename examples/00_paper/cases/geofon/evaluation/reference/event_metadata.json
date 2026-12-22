@@ -1,0 +1,106 @@
+{
+  "gfz2021ykge": {
+    "depth_km": 10.0,
+    "latitude": -7.671,
+    "longitude": 122.229,
+    "magnitude": 7.27,
+    "magnitude_type": "Mw",
+    "time": "2021-12-14T03:20:24.31"
+  },
+  "gfz2022atdz": {
+    "depth_km": 14.0,
+    "latitude": 52.672,
+    "longitude": -167.956,
+    "magnitude": 6.78,
+    "magnitude_type": "Mw",
+    "time": "2022-01-11T11:35:46.13"
+  },
+  "gfz2022jsxr": {
+    "depth_km": 10.0,
+    "latitude": -54.036,
+    "longitude": 159.183,
+    "magnitude": 6.82,
+    "magnitude_type": "Mw",
+    "time": "2022-05-19T10:13:32.84"
+  },
+  "gfz2022oogo": {
+    "depth_km": 21.0,
+    "latitude": 17.505,
+    "longitude": 120.82,
+    "magnitude": 6.99,
+    "magnitude_type": "Mw",
+    "time": "2022-07-27T00:43:25.36"
+  },
+  "gfz2022shod": {
+    "depth_km": 10.0,
+    "latitude": 23.201,
+    "longitude": 121.349,
+    "magnitude": 6.92,
+    "magnitude_type": "Mw",
+    "time": "2022-09-18T06:44:16.55"
+  },
+  "gfz2022skgc": {
+    "depth_km": 20.0,
+    "latitude": 18.441,
+    "longitude": -103.012,
+    "magnitude": 7.59,
+    "magnitude_type": "Mw",
+    "time": "2022-09-19T18:05:08.76"
+  },
+  "gfz2022sovf": {
+    "depth_km": 15.0,
+    "latitude": 18.33,
+    "longitude": -102.938,
+    "magnitude": 6.79,
+    "magnitude_type": "Mw",
+    "time": "2022-09-22T06:16:08.89"
+  },
+  "gfz2022uoko": {
+    "depth_km": 10.0,
+    "latitude": 7.66,
+    "longitude": -82.324,
+    "magnitude": 6.78,
+    "magnitude_type": "Mw",
+    "time": "2022-10-20T11:57:11.66"
+  },
+  "gfz2022wcnj": {
+    "depth_km": 44.5,
+    "latitude": -19.269,
+    "longitude": -172.385,
+    "magnitude": 7.28,
+    "magnitude_type": "Mw",
+    "time": "2022-11-11T10:48:48.57"
+  },
+  "gfz2022wpnl": {
+    "depth_km": 10.0,
+    "latitude": -4.772,
+    "longitude": 100.899,
+    "magnitude": 6.83,
+    "magnitude_type": "Mw",
+    "time": "2022-11-18T13:37:09.2"
+  },
+  "gfz2023antj": {
+    "depth_km": 26.6,
+    "latitude": -14.901,
+    "longitude": 166.828,
+    "magnitude": 6.99,
+    "magnitude_type": "Mw",
+    "time": "2023-01-08T12:32:42.65"
+  },
+  "gfz2023bfnq": {
+    "depth_km": 41.1,
+    "latitude": 2.719,
+    "longitude": 127.048,
+    "magnitude": 6.98,
+    "magnitude_type": "Mw",
+    "time": "2023-01-18T06:06:14.38"
+  },
+  "gfz2023cnwr": {
+    "depth_km": 15.0,
+    "latitude": 37.206,
+    "longitude": 37.028,
+    "magnitude": 7.69,
+    "magnitude_type": "Mw",
+    "time": "2023-02-06T01:17:35.35"
+  }
+}

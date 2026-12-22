@@ -1,0 +1,2739 @@
+{
+  "schema_version": "geofon.v06.public_a_manifest.v1",
+  "source_provenance": "public FDSN response manifest frozen for GEOFON v0.6",
+  "source_policy": "Only public GEOFON event/station/dataselect response bytes; no Agent output, C, or B.",
+  "responses": [
+    {
+      "index": 1,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=MNMCX&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A26%3A08.971&endtime=2022-05-19T10%3A30%3A03.971",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5120,
+      "sha256": "0432edb49c4a962e245c61d3751f253caba9cbb889b138886c9e67130b2c507d",
+      "path": "responses/dataselect_0120aedbb3480f587018.mseed"
+    },
+    {
+      "index": 2,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=MNMCX&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A21.375&endtime=2022-09-22T06%3A27%3A16.375",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "50f666b92e0a8dcff068698d6065eda7187cfd0e54f1e20e6d43e621a3f78f60",
+      "path": "responses/dataselect_064954ea30cd92a7b604.mseed"
+    },
+    {
+      "index": 3,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=MNMCX&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A35.302&endtime=2022-10-20T12%3A05%3A30.302",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "17a878ad108560780e17efc38e2e439501bc2700830bba03f678f8523e63dc27",
+      "path": "responses/dataselect_f9a9d197b0d55105ce2f.mseed"
+    },
+    {
+      "index": 4,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=MNMCX&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A18.786&endtime=2022-11-11T11%3A05%3A13.786",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "eceb48fe18cc2e8bcd030120ee87c9941ce74a980cbd595a4fd3946e18fe477e",
+      "path": "responses/dataselect_99629644b683903b5bc7.mseed"
+    },
+    {
+      "index": 5,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB01&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A56.660&endtime=2022-05-19T10%3A29%3A51.660",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "8682a074468fabb9c345731e062d3735f60e7568c00eaeaec022f4b7c761b707",
+      "path": "responses/dataselect_e34995a7d141972ce064.mseed"
+    },
+    {
+      "index": 6,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB01&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A32.939&endtime=2022-09-19T18%3A16%3A57.939",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "0357e79edfbb65d712ccbc2e201f16e0a863a20bae68c1a3e9ca836e752fde5d",
+      "path": "responses/dataselect_9dc610147bcd91c85b7e.mseed"
+    },
+    {
+      "index": 7,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB01&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A32.297&endtime=2022-09-22T06%3A27%3A27.297",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "c6cd3f16647f63ae8a489212f95e04bdf553bf26a0bd58809505c94875f56ada",
+      "path": "responses/dataselect_a9905029d5b5add2cd04.mseed"
+    },
+    {
+      "index": 8,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB01&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A51.193&endtime=2022-10-20T12%3A05%3A46.193",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "c1bbb11603ce7b9c3e6dd478bf5191d86e81771af664c8554f3fb604068f5979",
+      "path": "responses/dataselect_4bf7ca2207d3fab4e2bb.mseed"
+    },
+    {
+      "index": 9,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB01&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A14.072&endtime=2022-11-11T11%3A05%3A09.072",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "625bf2bba5c5b93c1e4e7654781e79dee1036dced05210399d7ac21b8cf3e241",
+      "path": "responses/dataselect_84df77c464d0d043922c.mseed"
+    },
+    {
+      "index": 10,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB02&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A53.586&endtime=2022-05-19T10%3A29%3A48.586",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "dea00ab6415a11f60135827de45b12c643eaa976b738376514139d9bea4a5a35",
+      "path": "responses/dataselect_7d1fe14a445feb915f29.mseed"
+    },
+    {
+      "index": 11,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB02&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A32.586&endtime=2022-09-19T18%3A16%3A57.586",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "2cd0b2640a682aae645b2227b2ffa2762120d830acec35bd68508b94fcab680d",
+      "path": "responses/dataselect_76a8d3d6b03d700f041d.mseed"
+    },
+    {
+      "index": 12,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB02&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A31.942&endtime=2022-09-22T06%3A27%3A26.942",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "b26ee9da4eb66b5e632edb43a5f7cb6df2d504ca482e4ebdd55c0f651bd4ef01",
+      "path": "responses/dataselect_62c7ddecb92770cb8ca2.mseed"
+    },
+    {
+      "index": 13,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB02&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A52.010&endtime=2022-10-20T12%3A05%3A47.010",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "a51328589c791237eb312bbb98d8cfa4fe89b57844096faea202e29efcc1389a",
+      "path": "responses/dataselect_136163cecf6ad41e768b.mseed"
+    },
+    {
+      "index": 14,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB02&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A10.694&endtime=2022-11-11T11%3A05%3A05.694",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "bca636bec3e438563afe960ee7dbc650d81d5cf6135abde0f0c43f71a432bc3d",
+      "path": "responses/dataselect_0deeb3c600175b630a0d.mseed"
+    },
+    {
+      "index": 15,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB03&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A49.206&endtime=2022-05-19T10%3A29%3A44.206",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "e3002517feda4a59a1425b50622e51e0ba7d732fc4d84823036cd4de8717de47",
+      "path": "responses/dataselect_fe4d3b8abf9238ba7519.mseed"
+    },
+    {
+      "index": 16,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB03&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A37.213&endtime=2022-09-19T18%3A17%3A02.213",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "4ef643bc077c419caf2133d57305272f5af2c5628b6843db39da0675a4a23d6b",
+      "path": "responses/dataselect_218975f7c6f6601a561e.mseed"
+    },
+    {
+      "index": 17,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB03&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A36.569&endtime=2022-09-22T06%3A27%3A31.569",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "2feedd01e3f04ecc5ebc6c9c90662a3dac012f0770f78386052432acf3061c64",
+      "path": "responses/dataselect_cc068d62bd8c7788774e.mseed"
+    },
+    {
+      "index": 18,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB03&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A58.344&endtime=2022-10-20T12%3A05%3A53.344",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "6178620481df3499d0bccee7477c427a15201c70664d3cfa282de331c9550cae",
+      "path": "responses/dataselect_2d7e944b4c4aa76f0ad1.mseed"
+    },
+    {
+      "index": 19,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB03&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A09.538&endtime=2022-11-11T11%3A05%3A04.538",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "126133d8ec329bf3755b60958a222cbf82a6221cd1750eb7530801f3992f3d01",
+      "path": "responses/dataselect_f5872865d7efadabdf22.mseed"
+    },
+    {
+      "index": 20,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB06&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A45.406&endtime=2022-05-19T10%3A29%3A40.406",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "7f2647579287db91579c55b6010450a5f311f0fc6df54a77dc49515ee764d6ac",
+      "path": "responses/dataselect_3f2c680a55421e9f60ed.mseed"
+    },
+    {
+      "index": 21,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB06&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A41.627&endtime=2022-09-19T18%3A17%3A06.627",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "b9bf4dde3f3d69b9ba59d533d9842a3d6bfacf24d32dbb85b69a5bb0a74b3666",
+      "path": "responses/dataselect_4edd18cb0423650c1143.mseed"
+    },
+    {
+      "index": 22,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB06&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A40.981&endtime=2022-09-22T06%3A27%3A35.981",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "3dbdd626bd142d9cd7c36090ede83a31fba09efa626530bf35c08bf0807bc8e8",
+      "path": "responses/dataselect_55991e91f62e689ddf54.mseed"
+    },
+    {
+      "index": 23,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB06&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A02%3A04.231&endtime=2022-10-20T12%3A05%3A59.231",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "49516c0741747c843a676afd2aec9493cdd8cade90943b552f085e6daec9c43c",
+      "path": "responses/dataselect_969088c481f2c85e3144.mseed"
+    },
+    {
+      "index": 24,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB06&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A08.812&endtime=2022-11-11T11%3A05%3A03.812",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "65cb0c6c4fbf9dec63e6c20ec3608e4df1b467fd4c915b5c29ec21e3b77c48cd",
+      "path": "responses/dataselect_f5f1fb6b175e5ddccc5b.mseed"
+    },
+    {
+      "index": 25,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB08&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A26%3A03.648&endtime=2022-05-19T10%3A29%3A58.648",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5120,
+      "sha256": "d616d768df9f3d3e59e1a812bf3e9a3af4f260dec0b529b4cbec93376b17a463",
+      "path": "responses/dataselect_e282924f07add2c65db9.mseed"
+    },
+    {
+      "index": 26,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB08&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A29.629&endtime=2022-09-19T18%3A16%3A54.629",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "97efe1672ebc64ce2da3d3233ac5db585b04aa25a333a57739e3410333804328",
+      "path": "responses/dataselect_44544384f03e36e5e352.mseed"
+    },
+    {
+      "index": 27,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB09&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A38.140&endtime=2022-09-19T18%3A17%3A03.140",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 18944,
+      "sha256": "d314aa36de50b897059cdf163ba2d099fd7f40cbc56c2bf88c54b7af5793486e",
+      "path": "responses/dataselect_e6d603d93f2d2ecdaf6d.mseed"
+    },
+    {
+      "index": 28,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB12&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A15.502&endtime=2022-11-11T11%3A05%3A10.502",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "53b64321dd2f1a42cdaf83d121edad9b587d32104ca50d56f684d67b49412da2",
+      "path": "responses/dataselect_f09327496e641bae2b06.mseed"
+    },
+    {
+      "index": 29,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB14&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A30.223&endtime=2022-05-19T10%3A29%3A25.223",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5120,
+      "sha256": "28d969df4aeed8b2d181275bd5dcc3b5aa50064d8f50824742b8ca35ae973ac8",
+      "path": "responses/dataselect_6ed29ff9fada814311ce.mseed"
+    },
+    {
+      "index": 30,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB14&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A48.712&endtime=2022-09-19T18%3A17%3A13.712",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "4be50bc5ede5eb3d7f89a94f191f856b633d0a155e332812470528ed559dcff6",
+      "path": "responses/dataselect_434da4d8b5c574c2a205.mseed"
+    },
+    {
+      "index": 31,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB14&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A48.062&endtime=2022-09-22T06%3A27%3A43.062",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "bc9f766d676f4db49a4238bfa4e925cce14b58954b4a0db9fd2919914d0413fc",
+      "path": "responses/dataselect_b1b90bf805c361924a70.mseed"
+    },
+    {
+      "index": 32,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB14&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A02%3A17.269&endtime=2022-10-20T12%3A06%3A12.269",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "1c2b6e2745f12edeb6497f21f12068ec14f33d5d92095cf17756d248165e9752",
+      "path": "responses/dataselect_acbd266b398335900c0c.mseed"
+    },
+    {
+      "index": 33,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB14&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A00%3A58.184&endtime=2022-11-11T11%3A04%3A53.184",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "67221569ce3b7883c8c4d3e0a05860ad54d5ec180744685674fa0359bb2099cf",
+      "path": "responses/dataselect_e9423556665fe35cd87c.mseed"
+    },
+    {
+      "index": 34,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB15&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A42.383&endtime=2022-05-19T10%3A29%3A37.383",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "61b46d0d8d4745808847de8dbe7b93114ab611d48b25cb6d863701e0ec042edc",
+      "path": "responses/dataselect_79ae1ec5926a44377e2e.mseed"
+    },
+    {
+      "index": 35,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB15&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A44.837&endtime=2022-09-19T18%3A17%3A09.837",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11776,
+      "sha256": "ea6bf7a8d5598fab5d3bb48b995f330bd2c76687a8d744b71d8a42848d9cfd17",
+      "path": "responses/dataselect_905e64de24d781ae6039.mseed"
+    },
+    {
+      "index": 36,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB15&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A44.191&endtime=2022-09-22T06%3A27%3A39.191",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9728,
+      "sha256": "57fda3828088b6fac2d51dc1de21217a4a8380267e182bd51c248d81de2c8556",
+      "path": "responses/dataselect_edd96b0bec6229866ae5.mseed"
+    },
+    {
+      "index": 37,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB15&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A02%3A08.608&endtime=2022-10-20T12%3A06%3A03.608",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "9772cc46c1a42f3e24d39636bc05b3be9547bfafd3c2a0fdb88f95f982c5957f",
+      "path": "responses/dataselect_ce27f70cafeaba7556d7.mseed"
+    },
+    {
+      "index": 38,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB15&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A08.011&endtime=2022-11-11T11%3A05%3A03.011",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "98c082e72525fa8f4764f756e771a47e924a7db684bac98eb7995a968192b94d",
+      "path": "responses/dataselect_5184a146fe9425445779.mseed"
+    },
+    {
+      "index": 39,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB16&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A26%3A14.503&endtime=2022-05-19T10%3A30%3A09.503",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "a0614b6eec2259f3e6ea3be602c123fa872b9f9f4d325f1d5034b6136c3b830c",
+      "path": "responses/dataselect_aa73ca298273206c071f.mseed"
+    },
+    {
+      "index": 40,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB16&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A17.258&endtime=2022-09-22T06%3A27%3A12.258",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 12288,
+      "sha256": "166a85bbfa7189d998f363b51200386334cced6600ccf43fa0538482167b8ae1",
+      "path": "responses/dataselect_b5386adff9678eb496f4.mseed"
+    },
+    {
+      "index": 41,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB16&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A28.830&endtime=2022-10-20T12%3A05%3A23.830",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 13824,
+      "sha256": "1f1000c1c7481e316eeb684fd0cd6e18f86f21bdd0cce5dbd28050ec26e65953",
+      "path": "responses/dataselect_05fb939fbd85ec40594a.mseed"
+    },
+    {
+      "index": 42,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB16&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A21.593&endtime=2022-11-11T11%3A05%3A16.593",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 14848,
+      "sha256": "b159f1a0f4b5e4717b1b5ccd05b86985f688f6cb6969370ccc218c58951a70ba",
+      "path": "responses/dataselect_86ae9cc652eeb3945bfa.mseed"
+    },
+    {
+      "index": 43,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB18&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A26%3A19.516&endtime=2022-05-19T10%3A30%3A14.516",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "376b831b8fb6ec0373d30346a1c19c9ad2bfd8d2342ec26fc4a3bd0b3afeeaf2",
+      "path": "responses/dataselect_bdc210e6f41c78cb4f13.mseed"
+    },
+    {
+      "index": 44,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB18&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A23.866&endtime=2022-11-11T11%3A05%3A18.866",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "86f6371b783e4d8ae228a9ae218b7d88c757fbc561e063bbac508173a4f9763d",
+      "path": "responses/dataselect_e0a01bcf048689b3cd26.mseed"
+    },
+    {
+      "index": 45,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB19&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A25%3A38.309&endtime=2022-05-19T10%3A29%3A33.309",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "e21c743461279ddf45c5b9a21642c0ed4bdf09b4a5c851f1b657342496b6fe85",
+      "path": "responses/dataselect_94a3439398a693b8ac0e.mseed"
+    },
+    {
+      "index": 46,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB19&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A49.468&endtime=2022-09-19T18%3A17%3A14.468",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "8ab24b6ba72966a69170c9bd8ff49059427d8f19b75a25800c1d5e4d3bfff100",
+      "path": "responses/dataselect_a66583cd2c3a6ac1e96e.mseed"
+    },
+    {
+      "index": 47,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB19&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A48.821&endtime=2022-09-22T06%3A27%3A43.821",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "ea7eddedd0349dbebe5dc72074fe50f7f4010949c23c9f2dba64870069a2dd0b",
+      "path": "responses/dataselect_983552b2593e50f4d442.mseed"
+    },
+    {
+      "index": 48,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB19&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A02%3A14.807&endtime=2022-10-20T12%3A06%3A09.807",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "bda41547660ee385efc656511220d710f5385db53856f3ddd7415f2ce1a468e6",
+      "path": "responses/dataselect_63da287cdd07894673fd.mseed"
+    },
+    {
+      "index": 49,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PB19&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A07.141&endtime=2022-11-11T11%3A05%3A02.141",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9728,
+      "sha256": "f07abb9f676f36d3d00d8d967f186b1dc9543a59e5b6834e12be58691a7298cb",
+      "path": "responses/dataselect_df5df6b5dccee86a198b.mseed"
+    },
+    {
+      "index": 50,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PSGCX&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A26%3A04.258&endtime=2022-05-19T10%3A29%3A59.258",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5120,
+      "sha256": "16a33483c22448bcee185a7d7d363b1800fcb42b6d8a4ddacf5b7b61920ddd6c",
+      "path": "responses/dataselect_fbd3919afe2ee5e28004.mseed"
+    },
+    {
+      "index": 51,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PSGCX&location=%2A&channel=BHZ&starttime=2022-09-19T18%3A12%3A22.128&endtime=2022-09-19T18%3A16%3A47.128",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "a6a3fb1f23354be6fb32050885c4e84136a3532a4b3c6ea5fce5785052f240be",
+      "path": "responses/dataselect_bb623b7dd2bb2006b2aa.mseed"
+    },
+    {
+      "index": 52,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PSGCX&location=%2A&channel=BHZ&starttime=2022-09-22T06%3A23%3A21.410&endtime=2022-09-22T06%3A27%3A16.410",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "b5bb8a553d512c208b37d5f1ac94db0e943712891db690431dd6899cc7055071",
+      "path": "responses/dataselect_9359a43d7f9a98b59e23.mseed"
+    },
+    {
+      "index": 53,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PSGCX&location=%2A&channel=BHZ&starttime=2022-10-20T12%3A01%3A37.273&endtime=2022-10-20T12%3A05%3A32.273",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "67aa8e460b9851fd7afdd314275121be1bc1c9db6d1c0703aa887a191ebc4c20",
+      "path": "responses/dataselect_4395a09e603f4a6692d9.mseed"
+    },
+    {
+      "index": 54,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=CX&station=PSGCX&location=%2A&channel=BHZ&starttime=2022-11-11T11%3A01%3A14.084&endtime=2022-11-11T11%3A05%3A09.084",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "54533e6d401dd9a17c210a0a25bb1245372c6b1a247ebdedd6da4cf821f834ae",
+      "path": "responses/dataselect_a2e362108475c02bdfeb.mseed"
+    },
+    {
+      "index": 55,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=ARPR&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A53%3A25.756&endtime=2022-07-27T00%3A57%3A20.756",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "fb8434117b906dfe4beaf8340bde153f3916021fa540289b1efc38e017959762",
+      "path": "responses/dataselect_2a591b07b98ef8d21de8.mseed"
+    },
+    {
+      "index": 56,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=ARPR&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A53%3A57.068&endtime=2022-09-18T06%3A57%3A52.068",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "df82cc4f53582a8c86ce5a9535e428d8c2372b622ebd9b4711a19ad84a5f5bc3",
+      "path": "responses/dataselect_53defec846b5d90eb0c8.mseed"
+    },
+    {
+      "index": 57,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=BBJI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A40%3A57.861&endtime=2023-01-08T12%3A44%3A52.861",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "38a8c5c3f488174fb0ae2e0e7e5b2bc6d7f54eebb51ad2df4125ca0cd7bf6290",
+      "path": "responses/dataselect_bac07d74e4fd5116c496.mseed"
+    },
+    {
+      "index": 58,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=BKB&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A40%3A05.257&endtime=2023-01-08T12%3A44%3A00.257",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "f5cbefd578fec174fab0003fe6d312e6b53ef5466641e053a543d5f14f82b143",
+      "path": "responses/dataselect_2bf85a6dd8de2c0a142d.mseed"
+    },
+    {
+      "index": 59,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=BKNI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A41%3A56.924&endtime=2023-01-08T12%3A45%3A51.924",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "30aacd0edc6ed56119ef471b7c6cf2426719b57211c3696e62acfda41432ad04",
+      "path": "responses/dataselect_cd3810c801eafc52e313.mseed"
+    },
+    {
+      "index": 60,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=BNDI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A23.529&endtime=2022-05-19T10%3A25%3A18.529",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9728,
+      "sha256": "662e99e31d517da149933efcfe819f801a662b1cde73bf9c31c22e7d04406fbd",
+      "path": "responses/dataselect_efedc633b97cc5a710a1.mseed"
+    },
+    {
+      "index": 61,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=BNDI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A01.002&endtime=2022-11-11T11%3A00%3A56.002",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "3165e456a8685bf33f2a845b80399342f294331945b67ab2a9dfd1d09d5487ef",
+      "path": "responses/dataselect_7caedc5bf0c42cfa77ba.mseed"
+    },
+    {
+      "index": 62,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=DAG&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A42%3A53.518&endtime=2022-01-11T11%3A46%3A48.518",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "cc2f10a82fc1c0a9dda913204ab840e37c8366178991cf5897cb110624a536cf",
+      "path": "responses/dataselect_d0e1bbefd211380bb50c.mseed"
+    },
+    {
+      "index": 63,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=EIL&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A46%3A59.523&endtime=2022-11-18T13%3A50%3A54.523",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "071e08231976239a91381b2341f77aba32fd254b36a35e6f04fe916bf5f4aca0",
+      "path": "responses/dataselect_e3964750738cdf8cd9c9.mseed"
+    },
+    {
+      "index": 64,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=FAKI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A28.801&endtime=2022-05-19T10%3A25%3A23.801",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "4572f81e65af334f7579a08a4c958728c4328363be412dd4af265312ccbe2057",
+      "path": "responses/dataselect_918ad5403a37b81902e4.mseed"
+    },
+    {
+      "index": 65,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=FAKI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A56%3A49.128&endtime=2022-11-11T11%3A00%3A44.128",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "504b6d038659d7f04de5ed7aef066f215fcc47b2c7e760c3b4ea856bc3965942",
+      "path": "responses/dataselect_4e47e006975bbaaccff7.mseed"
+    },
+    {
+      "index": 66,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GENI&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A45%3A25.329&endtime=2022-01-11T11%3A49%3A20.329",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "807b35b4910bab1daec6b2a1ba0a1d310736b97bf40c813ab5b5c0690049240f",
+      "path": "responses/dataselect_b9c80dd0d3e53f54e3d1.mseed"
+    },
+    {
+      "index": 67,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GENI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A14.882&endtime=2022-05-19T10%3A25%3A09.882",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "dc12043fd2e8f13ad4620d885fd5d8f4a5344a167b1efc8d2a1fbecd7ca2f19e",
+      "path": "responses/dataselect_227ffb80fed78900114b.mseed"
+    },
+    {
+      "index": 68,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GENI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A55%3A56.147&endtime=2022-11-11T10%3A59%3A51.147",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "7731c714ea706d5ea9c346c2056ff766a9db302e88567106e991d99db75e0500",
+      "path": "responses/dataselect_863f4467ab139703ec16.mseed"
+    },
+    {
+      "index": 69,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GENI&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A42%3A58.184&endtime=2022-11-18T13%3A46%3A53.184",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "b0e1121226533eaf11af6627d5105b060e1eb5e159c1e431877870be3c863ef8",
+      "path": "responses/dataselect_1fff2c3f44a60aac43c8.mseed"
+    },
+    {
+      "index": 70,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GHAJ&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A46%3A59.352&endtime=2022-11-18T13%3A50%3A54.352",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 15872,
+      "sha256": "07885f1c34a36eee522c9cbb138d54d41d99deb8a729e1f6bbbc221db2431d1d",
+      "path": "responses/dataselect_474c12d052135bc9850e.mseed"
+    },
+    {
+      "index": 71,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GSI&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A24%3A15.249&endtime=2021-12-14T03%3A28%3A10.249",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "c7767513e3aa06e95bec89143777015ffb2773ed2eee9b16eb499767fc0d3394",
+      "path": "responses/dataselect_409781a666fea7237028.mseed"
+    },
+    {
+      "index": 72,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=GSI&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A10%3A36.018&endtime=2023-01-18T06%3A14%3A31.018",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "22fedee4a22d86162f602ac206e22eda368f87d34173d03ecf5d754b62ab9fc5",
+      "path": "responses/dataselect_6b68f4831a7f33dcd0b9.mseed"
+    },
+    {
+      "index": 73,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HALK&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A26%3A48.932&endtime=2021-12-14T03%3A30%3A43.932",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "a037dd098276717d9334fe8c4b527ebfb79c20f71e689d97a6817720dd5067a8",
+      "path": "responses/dataselect_75d33a21a89c24ecf6f1.mseed"
+    },
+    {
+      "index": 74,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HALK&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A49%3A27.036&endtime=2022-07-27T00%3A53%3A22.036",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "dee182c96285d6236993f6f2967c85277112fea96e61996fe23e7f68a308ca2e",
+      "path": "responses/dataselect_24c1cc42fef3f2248758.mseed"
+    },
+    {
+      "index": 75,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HALK&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A50%3A33.472&endtime=2022-09-18T06%3A54%3A28.472",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "ee6d75c3da7b0101438b5224fce34da688daafdc79a53767c0087738e510cc32",
+      "path": "responses/dataselect_a081301da774eb4533f0.mseed"
+    },
+    {
+      "index": 76,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HALK&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A12%3A59.014&endtime=2023-01-18T06%3A16%3A54.014",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "33dd39a12bb822df608737417989c0b94e73efd23cf5c653e7b1eb3d393b03a0",
+      "path": "responses/dataselect_24371331ea58189e3832.mseed"
+    },
+    {
+      "index": 77,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HALK&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A24%3A52.892&endtime=2023-02-06T01%3A29%3A17.892",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "295780a22b3ec8aa7c5d482eee093ddca5c646396b7fc02fde12f4355a9b6ff1",
+      "path": "responses/dataselect_f198f05bbbbd49b2a237.mseed"
+    },
+    {
+      "index": 78,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HMDM&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A27%3A46.271&endtime=2021-12-14T03%3A31%3A41.271",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "c6fc31eba3352cb1f2f8086bb4e8ae693e1986adf1b4294b2abb164b9348f257",
+      "path": "responses/dataselect_acffcb49e9553adce37a.mseed"
+    },
+    {
+      "index": 79,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HMDM&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A50%3A21.095&endtime=2022-07-27T00%3A54%3A16.095",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "4f1877cbaf666c61599fdb9729976d9580119d6d91b7e75b2618fa8052df3d40",
+      "path": "responses/dataselect_fec4e60d2578b23361e1.mseed"
+    },
+    {
+      "index": 80,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HMDM&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A51%3A23.809&endtime=2022-09-18T06%3A55%3A18.809",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9728,
+      "sha256": "e9167d0e6ac8528401fd7f5f53e76228a60b97de3cd56a61385cd6d55da3d0b1",
+      "path": "responses/dataselect_989f2842848ec42ecd4c.mseed"
+    },
+    {
+      "index": 81,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=HMDM&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A13%3A55.737&endtime=2023-01-18T06%3A17%3A50.737",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "9760f9f97d875246269ebbd1067dee139792192f0860d00904ec042b78875d08",
+      "path": "responses/dataselect_94712fda8df5eba17066.mseed"
+    },
+    {
+      "index": 82,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=JAGI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A45.980&endtime=2022-05-19T10%3A25%3A40.980",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "601aec7c5cd091e56670aca4c69b3eb5307091a42997552ddde07551e9e8e518",
+      "path": "responses/dataselect_ae5e3dfd04234ac0fcfa.mseed"
+    },
+    {
+      "index": 83,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=JAGI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A40%3A10.385&endtime=2023-01-08T12%3A44%3A05.385",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "6b69f741a2fa99cc1cd3e7fdb4291e31cde35ca30c69f1ed267bfca82fc2e408",
+      "path": "responses/dataselect_bea85b204c341d14e740.mseed"
+    },
+    {
+      "index": 84,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KAAM&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A50%3A39.578&endtime=2022-07-27T00%3A54%3A34.578",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "1572fa282c8e009dec63fcee2b4481c26ab4f45c1665bdb80a2aaccbea2ce2df",
+      "path": "responses/dataselect_1753e98cc1bdd95f9f2e.mseed"
+    },
+    {
+      "index": 85,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KAAM&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A51%3A46.602&endtime=2022-09-18T06%3A55%3A41.602",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "078a6cb373c533a7542376b6b8d968a4e7fd3838ebb24552adb060689169e778",
+      "path": "responses/dataselect_acec6f820cea77c9f0a2.mseed"
+    },
+    {
+      "index": 86,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KAAM&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A13%3A57.671&endtime=2023-01-18T06%3A17%3A52.671",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "2b82cc5d68420360670446f778ea6a8cd054df6323b1d80e222bd9e520bb41f2",
+      "path": "responses/dataselect_b5acb194181836f79d9e.mseed"
+    },
+    {
+      "index": 87,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KAAM&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A24%3A45.664&endtime=2023-02-06T01%3A29%3A10.664",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9728,
+      "sha256": "81d2edc516e042bc3d6dcc097fd6346fda0cc9e8500a5300109dcdba2f54ec78",
+      "path": "responses/dataselect_045a2534ef31b83ed7d4.mseed"
+    },
+    {
+      "index": 88,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KBS&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A53%3A46.500&endtime=2022-07-27T00%3A57%3A41.500",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "6c2d7f69bf147fff3183c42527ffc8466958245d98ec819080b1c3c8aa6d4c0b",
+      "path": "responses/dataselect_716d2d486acdd108ce02.mseed"
+    },
+    {
+      "index": 89,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KBS&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A54%3A00.132&endtime=2022-09-18T06%3A57%3A55.132",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "a1245525c4bdd4b7665f1fc775a93f6c9379c403f258005676e99b4d2186e6d9",
+      "path": "responses/dataselect_fe6b0bb1546e75b39147.mseed"
+    },
+    {
+      "index": 90,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KBU&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A50%3A30.784&endtime=2022-07-27T00%3A54%3A25.784",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11264,
+      "sha256": "5ea3439c3115641c324aa61b977ca980d1624f9210a75575d0aac926521ca9d5",
+      "path": "responses/dataselect_1f6bc76f12686cb3679a.mseed"
+    },
+    {
+      "index": 91,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KBU&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A51%3A04.235&endtime=2022-09-18T06%3A54%3A59.235",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11776,
+      "sha256": "53751db3676cf6e15a00e54315809d5a5df303c29a24650d15aa8539e0e7fd12",
+      "path": "responses/dataselect_0b5b67bdf2c4058f318d.mseed"
+    },
+    {
+      "index": 92,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KBU&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A14%3A57.384&endtime=2023-01-18T06%3A18%3A52.384",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11776,
+      "sha256": "fbf90d907cf7848d4e27a7563c8e16e611feb8cd14415486db450f5f8fa25f49",
+      "path": "responses/dataselect_8b306ba2d45e0d9354ed.mseed"
+    },
+    {
+      "index": 93,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KIBK&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A31%3A37.266&endtime=2021-12-14T03%3A35%3A32.266",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "71db638b35590ebc42f909b945dfa6518d2a2cfa40fa5a36f6922ddeb8b545aa",
+      "path": "responses/dataselect_ee38b9a3dbb99d32a485.mseed"
+    },
+    {
+      "index": 94,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KIBK&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A45%3A56.182&endtime=2022-11-18T13%3A49%3A51.182",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5120,
+      "sha256": "6d82885e0f625f9f4561aff0290b0ccfcbab4af02787a6abeb1d9dbaa7db81b9",
+      "path": "responses/dataselect_251003eb2a1376408471.mseed"
+    },
+    {
+      "index": 95,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KMBO&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A31%3A43.599&endtime=2021-12-14T03%3A35%3A38.599",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 31744,
+      "sha256": "bc2f027efe46794a17f81a54d24793717421f430db476e06e740ff87a1e20552",
+      "path": "responses/dataselect_9c59143ad7897a838d8b.mseed"
+    },
+    {
+      "index": 96,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=KMBO&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A46%3A02.370&endtime=2022-11-18T13%3A49%3A57.370",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 30208,
+      "sha256": "e4ca28755ba7c9a1ff1d18f6157ef02d32b6e4a22feccdc479b6fd7d8de5a689",
+      "path": "responses/dataselect_43db75376eb88070e860.mseed"
+    },
+    {
+      "index": 97,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=LHMI&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A10%3A42.076&endtime=2023-01-18T06%3A14%3A37.076",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "9b28237a9570027ec37c73d61801194b2ea9caa1a3862e074d6f9c596cd28110",
+      "path": "responses/dataselect_26286d85a9f6fd1c9e87.mseed"
+    },
+    {
+      "index": 98,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=LUWI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A56.802&endtime=2022-11-11T11%3A01%3A51.802",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "b09099acc4e00af362bbf294b7476e4fab3ff6de8f3e3415f623a61119be8306",
+      "path": "responses/dataselect_b8144c28948b0caa158f.mseed"
+    },
+    {
+      "index": 99,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=LUWI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A39%3A22.347&endtime=2023-01-08T12%3A43%3A17.347",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "6be8f0d1321d2af5a62cfd4a4e4828383aabc1ae836104a8398db86dd69344b1",
+      "path": "responses/dataselect_4d732f9c867544a5f832.mseed"
+    },
+    {
+      "index": 100,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MALK&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A26%3A55.874&endtime=2021-12-14T03%3A30%3A50.874",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "9500c5d95d439384e8e4205dfa1608345d2e97e1f65efe5e0a3f21c32044f089",
+      "path": "responses/dataselect_b8a2f5fd237f47edf248.mseed"
+    },
+    {
+      "index": 101,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MALK&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A49%3A22.260&endtime=2022-07-27T00%3A53%3A17.260",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6656,
+      "sha256": "d9e74e7ee90448fcb5fdcc511b0b7be1eb961fbae640fdda0489df199f7f6f86",
+      "path": "responses/dataselect_847372d92f1fb67a3ca0.mseed"
+    },
+    {
+      "index": 102,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MALK&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A50%3A26.214&endtime=2022-09-18T06%3A54%3A21.214",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "46c91089584f485a8880b9ad4b945603587d871cd45e00954b96270135a13e14",
+      "path": "responses/dataselect_55a28b3e4227d65816ce.mseed"
+    },
+    {
+      "index": 103,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MALK&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A13%3A01.093&endtime=2023-01-18T06%3A16%3A56.093",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "928708b30a90b02922f11a7997c45a56693638de562d4ed547b601cc15b54e81",
+      "path": "responses/dataselect_74239e32d4cbbfa40a9d.mseed"
+    },
+    {
+      "index": 104,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MALK&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A24%3A39.732&endtime=2023-02-06T01%3A29%3A04.732",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "774bfce71d8408b88bf37933caca6e4458370c97bebd9d91de2cd06ce2554ba8",
+      "path": "responses/dataselect_7f6750d961e0f23512d2.mseed"
+    },
+    {
+      "index": 105,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MMRI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A17.836&endtime=2022-05-19T10%3A25%3A12.836",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "4f779600b4561cf18caea362c298886e6c7970057e2739b5523e0fd5b5dfa44c",
+      "path": "responses/dataselect_839bf7392e8b679a57c3.mseed"
+    },
+    {
+      "index": 106,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MMRI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A43.003&endtime=2022-11-11T11%3A01%3A38.003",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "8023578ec7cb3ef6a886c04475f6ae936d8e9e34cf68f7916671a384019898bd",
+      "path": "responses/dataselect_47572793fbc0ac9983ea.mseed"
+    },
+    {
+      "index": 107,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MMRI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A39%3A09.537&endtime=2023-01-08T12%3A43%3A04.537",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "b9fd8e2fb8b6a2ee51e20cfa188ccad0c2f8ead0f350dcb80c88ed2775781a4c",
+      "path": "responses/dataselect_8d84f7f582e1951562d9.mseed"
+    },
+    {
+      "index": 108,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MNAI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A41%3A35.255&endtime=2023-01-08T12%3A45%3A30.255",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "e0e857620498a47ae47eaf483d109bb92f15792dd36e3125ef46f5043a5920c0",
+      "path": "responses/dataselect_df8cf755a456ee0baeda.mseed"
+    },
+    {
+      "index": 109,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=MSBI&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A47%3A00.543&endtime=2022-11-18T13%3A50%3A55.543",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 5632,
+      "sha256": "42f9e42ac1bf48e139db3610834f2bd4c14f7b8b6fd810c24e65208410f95cbb",
+      "path": "responses/dataselect_4fd03fecea57eb6df826.mseed"
+    },
+    {
+      "index": 110,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=NPW&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A25%3A58.764&endtime=2021-12-14T03%3A29%3A53.764",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "12549946a487e7fa83b99594b95fecec7f1bc413f79f7d5a8f4fbd41d0c628cd",
+      "path": "responses/dataselect_a832acdf38b836395cd2.mseed"
+    },
+    {
+      "index": 111,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=NPW&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A11%3A21.984&endtime=2023-01-18T06%3A15%3A16.984",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "d28b8032d81398aa9d3ce786164c63d1df6d115509990e410ea4ea233c27e6c4",
+      "path": "responses/dataselect_2433e844759e925e862b.mseed"
+    },
+    {
+      "index": 112,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=NPW&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A25%3A18.191&endtime=2023-02-06T01%3A29%3A43.191",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "bd86e659237e31e6c89f64b5f7ac4709be2b09d8b70d1cd7684d1f900948b2c3",
+      "path": "responses/dataselect_6b3f73bad0d0c9eb5fce.mseed"
+    },
+    {
+      "index": 113,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PBUR&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A45%3A30.538&endtime=2022-01-11T11%3A49%3A25.538",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "c7f4631fb2d5af2b4a22b5d0515c89f4f4198116703e31ba99b432ad90cc887d",
+      "path": "responses/dataselect_e37f1a41a29d4df3a315.mseed"
+    },
+    {
+      "index": 114,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PLAI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A31.150&endtime=2022-05-19T10%3A25%3A26.150",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 6144,
+      "sha256": "ef34d0e8b2639590efebd507e23dae12c8beb67536171fe62393d1296cac3581",
+      "path": "responses/dataselect_6e8c42950bea7a70dd2f.mseed"
+    },
+    {
+      "index": 115,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PLAI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A58%3A12.075&endtime=2022-11-11T11%3A02%3A07.075",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "97eca22746c7ef18a6b343cec9b66dbe39baf0d0767d7ce1cb65a81c5e48b4f1",
+      "path": "responses/dataselect_a3405fd925d6fce76886.mseed"
+    },
+    {
+      "index": 116,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PLAI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A39%3A43.246&endtime=2023-01-08T12%3A43%3A38.246",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "a87ae7aa78036e95cdc7167242ff3a264a1db1b1da73ed5283ede6d48484f1fd",
+      "path": "responses/dataselect_0890b87d660670b20366.mseed"
+    },
+    {
+      "index": 117,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PMG&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A48%3A58.056&endtime=2022-07-27T00%3A52%3A53.056",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 43520,
+      "sha256": "3934140ac4187b6d8f66e42c79ce378e8848b4ca1b6a393462891c108488eed9",
+      "path": "responses/dataselect_386fb4a7b2c95d114e4b.mseed"
+    },
+    {
+      "index": 118,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PMG&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A50%3A22.008&endtime=2022-09-18T06%3A54%3A17.008",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 41472,
+      "sha256": "ac269938da2edcdf830e7fc4f39bbd7d7754fc3811da40cdf3c847a476903e13",
+      "path": "responses/dataselect_be3210a4b882f127a269.mseed"
+    },
+    {
+      "index": 119,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PUL&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A44%3A59.862&endtime=2022-01-11T11%3A48%3A54.862",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11776,
+      "sha256": "fd91e82b2859e338b43bca95c655258643393f1ab8eb43d91ae30859de83b936",
+      "path": "responses/dataselect_e4f3a828baf8baa09895.mseed"
+    },
+    {
+      "index": 120,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PUL&location=%2A&channel=BHZ&starttime=2022-07-27T00%3A53%3A38.416&endtime=2022-07-27T00%3A57%3A33.416",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "5591a79c7f203b43a47bba734039c58a03bdee7592f574619f6cc09999f541c8",
+      "path": "responses/dataselect_5b84547f2a4729d4bee9.mseed"
+    },
+    {
+      "index": 121,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=PUL&location=%2A&channel=BHZ&starttime=2022-09-18T06%3A53%3A58.391&endtime=2022-09-18T06%3A57%3A53.391",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "48271df377494214604e894960b4555b899cb49916c6f88916a59e732e17a7f5",
+      "path": "responses/dataselect_0113510563318081cf79.mseed"
+    },
+    {
+      "index": 122,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SANI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A50.728&endtime=2022-05-19T10%3A25%3A45.728",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "c36f8c832ff575e0400d06ecfd652b61efb0da020380b0908a5f137725b7cca5",
+      "path": "responses/dataselect_786291fa71489ce05009.mseed"
+    },
+    {
+      "index": 123,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SANI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A33.255&endtime=2022-11-11T11%3A01%3A28.255",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "e608a6eac7c1fce8119a2779db6299caf019119c5d5f9420c4db094ea16dd568",
+      "path": "responses/dataselect_6b621cca62a8475361da.mseed"
+    },
+    {
+      "index": 124,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SAUI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A56%3A43.232&endtime=2022-11-11T11%3A00%3A38.232",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11264,
+      "sha256": "0eab1dc93fe695695d29047fc04fceb60067ea07be8ed28a97cc5148e0b8822e",
+      "path": "responses/dataselect_645456729e05b60fa03d.mseed"
+    },
+    {
+      "index": 125,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SBV&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A44%3A31.015&endtime=2022-11-18T13%3A48%3A26.015",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "4dd50382cd4996fe5df48312fae7b045cd23b2fa36c114c093c340aab063f03c",
+      "path": "responses/dataselect_f68848a97d012a7d8e1e.mseed"
+    },
+    {
+      "index": 126,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SBV&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A16%3A47.159&endtime=2023-01-18T06%3A20%3A42.159",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "cce004e50370f0cd16291f7516d04946ec77090f748d7102ed727ec61fb1050f",
+      "path": "responses/dataselect_b9462e65f3be33247d1c.mseed"
+    },
+    {
+      "index": 127,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SBV&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A25%3A05.130&endtime=2023-02-06T01%3A29%3A30.130",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10240,
+      "sha256": "94af9289af2c4275c56ac1c96ad431ab80cbd9e41103d6c7c641298ec5b820f9",
+      "path": "responses/dataselect_ae4f6eec15429f551cc1.mseed"
+    },
+    {
+      "index": 128,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SFJD&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A43%3A11.261&endtime=2022-01-11T11%3A47%3A06.261",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 25600,
+      "sha256": "e4ae580dcf55ec45105bbb0525de4bea157e98a7a4885a1998ed9f531ec31ed6",
+      "path": "responses/dataselect_549f585290d9335a8070.mseed"
+    },
+    {
+      "index": 129,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SFJD&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A25%3A28.470&endtime=2023-02-06T01%3A29%3A53.470",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 30720,
+      "sha256": "eb3f8d84f2cc46db33f961f7e6409dfc3942413386168646beceeeb95f52463b",
+      "path": "responses/dataselect_eed362c2fcb34ce959eb.mseed"
+    },
+    {
+      "index": 130,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SLIT&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A45%3A19.318&endtime=2022-01-11T11%3A49%3A14.318",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "99ff677e9e37eb15fe5808e5bbc5e97c70f03e1fc45a5e27e69c0e5d9a9b794b",
+      "path": "responses/dataselect_f9fc1701200b1f2bc889.mseed"
+    },
+    {
+      "index": 131,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SMRI&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A40%3A38.861&endtime=2023-01-08T12%3A44%3A33.861",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "2c605aa6139a8b28203009112d96708580cc0a5fa3d0ad420733b9a65b9ea1d7",
+      "path": "responses/dataselect_1cbb03409b6393d18554.mseed"
+    },
+    {
+      "index": 132,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SNAA&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A14.167&endtime=2022-05-19T10%3A25%3A09.167",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 11776,
+      "sha256": "ebeb0bfc57c144a3e3008bde7e248d60f730eb6eddb7d8277d09b9d1a4a77bce",
+      "path": "responses/dataselect_6f4ffba7441586019d0b.mseed"
+    },
+    {
+      "index": 133,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SOEI&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A21%3A04.165&endtime=2022-05-19T10%3A24%3A59.165",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "70fbbf6d61eec3ea3abb90bdda1e093b7b356dbc5c61071af5100d7fce0e55df",
+      "path": "responses/dataselect_655c2855464ef0c3426a.mseed"
+    },
+    {
+      "index": 134,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SOEI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A27.299&endtime=2022-11-11T11%3A01%3A22.299",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "3d878cd8ddb3737a7986982008584e7279f4b1efed5687d054d300acdb3bd91a",
+      "path": "responses/dataselect_2aae278626d9cc0633ab.mseed"
+    },
+    {
+      "index": 135,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SUMG&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A43%3A00.400&endtime=2022-01-11T11%3A46%3A55.400",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 18432,
+      "sha256": "28c4ca8a91416423a31feee890ef4b5fddcea69a3a021419d2c1fc3a7f8eb770",
+      "path": "responses/dataselect_be4d6656ea9e6ac6b7a9.mseed"
+    },
+    {
+      "index": 136,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=SUMG&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A24%3A53.143&endtime=2023-02-06T01%3A29%3A18.143",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "8a41d215de353ff8568ec74ec8770a065b50f26c4f63da2c5e6ff9957737a2f3",
+      "path": "responses/dataselect_5aeb4830d13ccd8160cf.mseed"
+    },
+    {
+      "index": 137,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=TNTI&location=%2A&channel=BHZ&starttime=2022-11-11T10%3A57%3A31.514&endtime=2022-11-11T11%3A01%3A26.514",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "cd12b65756ff61da5cae5f02ff96d8cab61d1015cb1d7dce482d2e3c6439d772",
+      "path": "responses/dataselect_b58224bd808954f835b0.mseed"
+    },
+    {
+      "index": 138,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=UGM&location=%2A&channel=BHZ&starttime=2022-05-19T10%3A22%3A02.506&endtime=2022-05-19T10%3A25%3A57.506",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "9a9f69c674f83a1863e65d3fb11d80e4cf8ca62a2f88189650072c48d634e358",
+      "path": "responses/dataselect_33428c82f4d099ce0973.mseed"
+    },
+    {
+      "index": 139,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=UGM&location=%2A&channel=BHZ&starttime=2023-01-08T12%3A40%3A36.865&endtime=2023-01-08T12%3A44%3A31.865",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8192,
+      "sha256": "32b297c4c22e3f6c20d1e2b85935a5277575cdf8aa2fd15fd8eca25a84f7e080",
+      "path": "responses/dataselect_24ab8c54d6524c29f07a.mseed"
+    },
+    {
+      "index": 140,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=VOI&location=%2A&channel=BHZ&starttime=2021-12-14T03%3A30%3A27.343&endtime=2021-12-14T03%3A34%3A22.343",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 8704,
+      "sha256": "ab12c3c6af66cf47beb142c2b9fc27f18f2b2471ab682bce2f3889b1ea5e1016",
+      "path": "responses/dataselect_2ae9971283a28653dc27.mseed"
+    },
+    {
+      "index": 141,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=VOI&location=%2A&channel=BHZ&starttime=2022-11-18T13%3A45%3A00.588&endtime=2022-11-18T13%3A48%3A55.588",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "925919d50740a74e8ac80c5246198862651de7b89b95ca16f40b1676b254e970",
+      "path": "responses/dataselect_c61afe073a838809915e.mseed"
+    },
+    {
+      "index": 142,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=VOI&location=%2A&channel=BHZ&starttime=2023-01-18T06%3A17%3A13.342&endtime=2023-01-18T06%3A21%3A08.342",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 9216,
+      "sha256": "460aee44e5c8ec5878c079c36c8e9c83d279c94c194be8be1d6259a3c4707a08",
+      "path": "responses/dataselect_dea055629d5f53fdefc7.mseed"
+    },
+    {
+      "index": 143,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=VOI&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A26%3A01.545&endtime=2023-02-06T01%3A30%3A26.545",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 10752,
+      "sha256": "647aa16bb88416a8add30098ac043972f70c80a937f9f0307a52296847b16cdb",
+      "path": "responses/dataselect_ee5c4ab87f7555ef9b69.mseed"
+    },
+    {
+      "index": 144,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=VSU&location=%2A&channel=BHZ&starttime=2022-01-11T11%3A45%3A11.233&endtime=2022-01-11T11%3A49%3A06.233",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7168,
+      "sha256": "43a2044ef5069eb4f7aa5d7200585c8e7de3a52fa66a10821680faf8956d76ed",
+      "path": "responses/dataselect_888839ccdcded98428b1.mseed"
+    },
+    {
+      "index": 145,
+      "kind": "dataselect",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/dataselect/1/query?network=GE&station=WIN&location=%2A&channel=BHZ&starttime=2023-02-06T01%3A26%3A21.422&endtime=2023-02-06T01%3A30%3A46.422",
+      "query_keys": [
+        "channel",
+        "endtime",
+        "location",
+        "network",
+        "starttime",
+        "station"
+      ],
+      "bytes": 7680,
+      "sha256": "f90945b2be86c44b20a8339390e8b7c429cd3909e4a3020af1385b9e976638e6",
+      "path": "responses/dataselect_f6764b69e2764e6ff856.mseed"
+    },
+    {
+      "index": 146,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2021ykge",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 233,
+      "sha256": "d6c90d81336e8a299cd18ce9bf664feb404d4b5fb8d19397891a5e4f8b37f7b1",
+      "path": "responses/event_3157de3005e627f8ce01.txt"
+    },
+    {
+      "index": 147,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022atdz",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 253,
+      "sha256": "6b9d34089949ac5e3b58ddd7e63086b48a25e4ba4752b25c49c956d02d36a523",
+      "path": "responses/event_85313ad130c83617528b.txt"
+    },
+    {
+      "index": 148,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022jsxr",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 247,
+      "sha256": "c7dc819adf2d5cbebe5b57ccd3b1137cbfd3a09774d4d5f6e7d520d329cff77b",
+      "path": "responses/event_8919a6dceb151c8ad945.txt"
+    },
+    {
+      "index": 149,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022oogo",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 240,
+      "sha256": "1fe97ef24345f1e1ced70daace0acc091c6b8667f9418249aa2b7e79112b999c",
+      "path": "responses/event_86428c91feddbca80ed8.txt"
+    },
+    {
+      "index": 150,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022shod",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 229,
+      "sha256": "f4c7bb10f92bf7cd576f30973c09f14b2505791123ce8a1455cbdea908a9bc07",
+      "path": "responses/event_bc4d9c1f08f4c07802fb.txt"
+    },
+    {
+      "index": 151,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022skgc",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 255,
+      "sha256": "0f597b616478cccecf1e3caff9ccb04074e69377c363b03d3987b630038cc0f5",
+      "path": "responses/event_077c9f0135efe69c7562.txt"
+    },
+    {
+      "index": 152,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022sovf",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 240,
+      "sha256": "89bcb01800a923c737ec6589ac89a75f86f5a68055b32029531b412719b96dbb",
+      "path": "responses/event_a7282b204e5b196d0262.txt"
+    },
+    {
+      "index": 153,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022uoko",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 236,
+      "sha256": "dbb51fba58e3d5c6395813a0820a682dd13d8e2b7d3f40554255727c222ae7c7",
+      "path": "responses/event_710fb7622d56299ece23.txt"
+    },
+    {
+      "index": 154,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022wcnj",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 245,
+      "sha256": "6b8e1bb36b072bc7893e62b029ddeb977a072945e9dadbcf8153ccabd611bcb8",
+      "path": "responses/event_7a4e0dffd40f3f6a3961.txt"
+    },
+    {
+      "index": 155,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2022wpnl",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 253,
+      "sha256": "b23abd07c5edb8bdaa0acb0ec061a7bb23a8b4df4dba577bca42c41925fff71e",
+      "path": "responses/event_0a32ea90ef10d85f097c.txt"
+    },
+    {
+      "index": 156,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2023antj",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 239,
+      "sha256": "49e48d015f8b2fd839d2baa171db0433335b8f3fd35bfd470c56143418843b20",
+      "path": "responses/event_0046d6ecf2cdf7e6955f.txt"
+    },
+    {
+      "index": 157,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2023bfnq",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 242,
+      "sha256": "179eb3e0afeca436fae6ea54408be55df194710ffbc04031bdeaecc84f542bfc",
+      "path": "responses/event_84a4d30c44eaeef74dce.txt"
+    },
+    {
+      "index": 158,
+      "kind": "event",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/event/1/query?format=text&eventid=gfz2023cnwr",
+      "query_keys": [
+        "eventid",
+        "format"
+      ],
+      "bytes": 228,
+      "sha256": "eb09133e1eaaf7b578c9443a7d05837749289344bb61f21ac2724f844a7b0afe",
+      "path": "responses/event_297eef9056c9ffba49c5.txt"
+    },
+    {
+      "index": 159,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2021-12-14T03%3A20%3A24.31&endafter=2021-12-14T03%3A20%3A24.31&latitude=-7.671&longitude=122.229&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 11392,
+      "sha256": "ed4683ecef3b4885c2534f5f5871a78f9a78a7fc72cfdb4c867295925c4fadde",
+      "path": "responses/station_6195fbb284d7da11645a.txt"
+    },
+    {
+      "index": 160,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-01-11T11%3A35%3A46.13&endafter=2022-01-11T11%3A35%3A46.13&latitude=52.672&longitude=-167.956&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 29874,
+      "sha256": "a756b7198c7c7d8cdaf377a4ce2d9f83548add9d1f055ced360a60019efa68dc",
+      "path": "responses/station_24d70cf384f2eda7bce2.txt"
+    },
+    {
+      "index": 161,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-05-19T10%3A13%3A32.84&endafter=2022-05-19T10%3A13%3A32.84&latitude=-54.036&longitude=159.183&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 8073,
+      "sha256": "e1c9ae2a8f1af3a2bf187bb857aa017cf6a8fa7c93029a604b5a9583c9b317ff",
+      "path": "responses/station_58fb21328e2da6e6a11c.txt"
+    },
+    {
+      "index": 162,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-07-27T00%3A43%3A25.36&endafter=2022-07-27T00%3A43%3A25.36&latitude=17.505&longitude=120.82&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 28762,
+      "sha256": "c660c601929846fbbd2b93286a28d94a43098322de78b59e91f64ba7c581bb4e",
+      "path": "responses/station_967d10a23f9cfbe3f5c1.txt"
+    },
+    {
+      "index": 163,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-09-18T06%3A44%3A16.55&endafter=2022-09-18T06%3A44%3A16.55&latitude=23.201&longitude=121.349&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 30362,
+      "sha256": "4e3e8604932bdd03da5cf123e8a078f6c5a8b69a1fb424d4c74e900aacf385bd",
+      "path": "responses/station_64c2172d6a10e9e1588d.txt"
+    },
+    {
+      "index": 164,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-09-19T18%3A05%3A08.76&endafter=2022-09-19T18%3A05%3A08.76&latitude=18.441&longitude=-103.012&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 21632,
+      "sha256": "3383a754983f1908d2acf7ef37201cfd6252ec69a55b8d6d07d17d099271b6b6",
+      "path": "responses/station_5fa71a6712a55a264d31.txt"
+    },
+    {
+      "index": 165,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-09-22T06%3A16%3A08.89&endafter=2022-09-22T06%3A16%3A08.89&latitude=18.33&longitude=-102.938&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 21632,
+      "sha256": "3383a754983f1908d2acf7ef37201cfd6252ec69a55b8d6d07d17d099271b6b6",
+      "path": "responses/station_5e6396314a2eca0efb38.txt"
+    },
+    {
+      "index": 166,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-10-20T11%3A57%3A11.66&endafter=2022-10-20T11%3A57%3A11.66&latitude=7.66&longitude=-82.324&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 23738,
+      "sha256": "4ebf9c76d3d0aebfdbe830dbef51674c9ed51db036e633bda34007db24dfbf99",
+      "path": "responses/station_0905d49dba74e619ddfd.txt"
+    },
+    {
+      "index": 167,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-11-11T10%3A48%3A48.57&endafter=2022-11-11T10%3A48%3A48.57&latitude=-19.269&longitude=-172.385&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 7706,
+      "sha256": "20fa3e764d6f4376c3742d566a8d2cb5e157decbbcbbeefd701f6a9d44b6e2a1",
+      "path": "responses/station_7348c4ea6befff0d5b59.txt"
+    },
+    {
+      "index": 168,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2022-11-18T13%3A37%3A09.2&endafter=2022-11-18T13%3A37%3A09.2&latitude=-4.772&longitude=100.899&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 25281,
+      "sha256": "ebc9c99d0ee58b676296adefbd0d0b85ad16899c7a2a5a6dedf617f4014aeeab",
+      "path": "responses/station_962e8a9e9c64ae9e9a63.txt"
+    },
+    {
+      "index": 169,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2023-01-08T12%3A32%3A42.65&endafter=2023-01-08T12%3A32%3A42.65&latitude=-14.901&longitude=166.828&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 4107,
+      "sha256": "1c3622278e48f28379226d96f98b7f7d05bfe58536c6a548cb02d7d08bedf675",
+      "path": "responses/station_9c15b7f042c740bea5bc.txt"
+    },
+    {
+      "index": 170,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2023-01-18T06%3A06%3A14.38&endafter=2023-01-18T06%3A06%3A14.38&latitude=2.719&longitude=127.048&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 12684,
+      "sha256": "edcebaaaedcc75b0daa21db0e295a097bef119239df0ec471d1bff22f928295a",
+      "path": "responses/station_2e83d758a4273c385e19.txt"
+    },
+    {
+      "index": 171,
+      "kind": "station",
+      "url": "https://geofon.gfz-potsdam.de/fdsnws/station/1/query?format=text&level=channel&channel=BHZ&startbefore=2023-02-06T01%3A17%3A35.35&endafter=2023-02-06T01%3A17%3A35.35&latitude=37.206&longitude=37.028&minradius=20&maxradius=98",
+      "query_keys": [
+        "channel",
+        "endafter",
+        "format",
+        "latitude",
+        "level",
+        "longitude",
+        "maxradius",
+        "minradius",
+        "startbefore"
+      ],
+      "bytes": 22203,
+      "sha256": "7fd4d47f44a672999acfc92f1f864abc1675b84255a61433cca2bb515501ecf4",
+      "path": "responses/station_497ce2dee6c8de7d48f4.txt"
+    }
+  ],
+  "summary": {
+    "response_count": 171,
+    "by_kind": {
+      "event": 13,
+      "station": 13,
+      "dataselect": 145
+    },
+    "total_bytes": 1630938
+  }
+}

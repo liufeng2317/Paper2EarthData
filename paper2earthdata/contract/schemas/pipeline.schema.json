@@ -1,0 +1,198 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "pipeline.json \u2014 stages, order, reproduction rules and sample (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "stages",
+  "reproduction",
+  "sample"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "pipeline/v1"
+  },
+  "stages": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "type": "object",
+    "required": [
+     "name",
+     "script",
+     "role",
+     "outputs"
+    ],
+    "properties": {
+     "name": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$"
+     },
+     "script": {
+      "type": "string",
+      "minLength": 1,
+      "not": {
+       "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+      },
+      "pattern": "^stages/[^/]+\\.py$"
+     },
+     "role": {
+      "enum": [
+       "construct",
+       "evidence"
+      ]
+     },
+     "depends_on": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "outputs": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1,
+       "not": {
+        "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+       }
+      }
+     },
+     "description": {
+      "type": "string"
+     },
+     "output_group": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9_.-]+$",
+      "description": "stages with the same group share one output directory, addressed as upstream_path(<group>, ...); default: the stage name"
+     },
+     "code_copies": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1,
+       "not": {
+        "pattern": "^(/|[A-Za-z]:\\\\)|(^|/)\\.\\.(/|$)"
+       }
+      },
+      "description": "declared code deliverables: after the stage succeeds the runner writes each as a copy of the stage script"
+     }
+    }
+   }
+  },
+  "reproduction": {
+   "type": "object",
+   "required": [
+    "tolerance"
+   ],
+   "properties": {
+    "tolerance": {
+     "type": "object",
+     "properties": {
+      "default": {
+       "$ref": "#/$defs/tol"
+      },
+      "per_output": {
+       "type": "object",
+       "additionalProperties": {
+        "$ref": "#/$defs/tol"
+       }
+      }
+     }
+    },
+    "seed": {
+     "type": [
+      "integer",
+      "null"
+     ]
+    },
+    "threads": {
+     "type": [
+      "integer",
+      "null"
+     ],
+     "minimum": 1
+    }
+   }
+  },
+  "sample": {
+   "type": "object",
+   "required": [
+    "locality_preserving",
+    "description"
+   ],
+   "properties": {
+    "locality_preserving": {
+     "type": "boolean"
+    },
+    "description": {
+     "type": "string"
+    },
+    "input_subset": {
+     "type": "object"
+    },
+    "output_subset": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/subset"
+     }
+    },
+    "max_bytes": {
+     "type": "integer"
+    },
+    "shipped": {
+     "type": "boolean"
+    }
+   }
+  },
+  "resources": {
+   "type": "object"
+  }
+ },
+ "$defs": {
+  "tol": {
+   "type": "object",
+   "properties": {
+    "rtol": {
+     "type": "number",
+     "minimum": 0
+    },
+    "atol": {
+     "type": "number",
+     "minimum": 0
+    }
+   }
+  },
+  "subset": {
+   "type": "object",
+   "properties": {
+    "dims": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     }
+    },
+    "rows": {
+     "type": "object",
+     "required": [
+      "column",
+      "values"
+     ],
+     "properties": {
+      "column": {
+       "type": "string"
+      },
+      "values": {
+       "type": "array"
+      }
+     }
+    }
+   }
+  }
+ }
+}

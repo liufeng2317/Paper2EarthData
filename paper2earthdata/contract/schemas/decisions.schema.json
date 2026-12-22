@@ -1,0 +1,66 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "decisions.json \u2014 method decisions with alternatives (contract v1)",
+ "type": "object",
+ "required": [
+  "schema_version",
+  "decisions"
+ ],
+ "properties": {
+  "schema_version": {
+   "const": "decisions/v1"
+  },
+  "decisions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "stage",
+     "choice",
+     "alternatives",
+     "justification",
+     "source"
+    ],
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "stage": {
+      "type": "string"
+     },
+     "choice": {
+      "type": "string"
+     },
+     "alternatives": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "justification": {
+      "type": "string"
+     },
+     "sensitivity": {
+      "enum": [
+       "unknown",
+       "low",
+       "medium",
+       "high"
+      ]
+     },
+     "parameter": {
+      "type": "string"
+     },
+     "source": {
+      "enum": [
+       "agent",
+       "framework",
+       "human"
+      ]
+     }
+    }
+   }
+  }
+ }
+}

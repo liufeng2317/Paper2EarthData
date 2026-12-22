@@ -1,0 +1,8 @@
+{
+  "schema_version": "decisions/v1",
+  "decisions": [
+    {"id": "method", "stage": "construct", "choice": "Mass-conserving depth-increment bucket with density capacity", "alternatives": ["Independent daily bulk-density regression", "Full published ΔSNOW implementation"], "justification": "Preserves temporal evolution and explicitly represents fresh snow, settlement, and melt with variables and information supplied; original code/site climate parameters are outside the permitted production bundle.", "sensitivity": "high", "source": "agent"},
+    {"id": "parameter_selection", "stage": "construct", "choice": "Fixed 7x7 density grid, RMSE selection, leave-one-snow-year-out check", "alternatives": ["Use article Alpine defaults without local checking", "Continuous numerical optimisation"], "justification": "Finite predeclared candidates make every searched configuration auditable and held-out behaviour explicit while remaining within published physical ranges.", "sensitivity": "high", "source": "agent"},
+    {"id": "state_boundary", "stage": "construct", "choice": "Carry state on adjacent days and reset at discontinuous blocks only", "alternatives": ["Reset each snow year", "Carry across the two-year gap"], "justification": "Matches the supplied continuous blocks and prevents prohibited leakage across the gap without imposing artificial annual discontinuities.", "sensitivity": "high", "source": "agent"}
+  ]
+}

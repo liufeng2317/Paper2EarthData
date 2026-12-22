@@ -1,0 +1,46 @@
+{
+ "oxygen_qc": {
+  "source": "contract product",
+  "origin": "p1c",
+  "status": "admitted",
+  "level": "L3",
+  "regeneration": "ok_exact",
+  "score": 0.6,
+  "product_id": "p1c_oxygen_qc_1.0.0",
+  "input_dir": "examples/00_paper/2_reproduction/runs/data/contract_single/runs/oxygen_qc/work/input",
+  "code_python": "<conda_envs>/seismoagent/bin/python"
+ },
+ "gcnet": {
+  "source": "method-description product, scope parameterised",
+  "origin": "scope_gcnet",
+  "status": "admitted",
+  "level": "L3",
+  "regeneration": "ok_exact",
+  "score": 0.6,
+  "product_id": "p1c_gcnet_1.0.0",
+  "input_dir": "examples/00_paper/4_extension/data/served_products/runs/scope_gcnet/work/input",
+  "code_python": "<conda_envs>/seismoagent/bin/python"
+ },
+ "nh_swe": {
+  "source": "contract product, scope parameterised",
+  "origin": "scope_nh_swe",
+  "status": "admitted",
+  "level": "L3",
+  "regeneration": "ok_exact",
+  "score": 0.8,
+  "product_id": "p1c_nh_swe_1.0.0",
+  "input_dir": "examples/00_paper/4_extension/data/served_products/runs/scope_nh_swe/work/input/input_open",
+  "code_python": "<conda_envs>/seismoagent/bin/python"
+ },
+ "lucas": {
+  "source": "contract product, scope parameterised",
+  "origin": "scope_lucas",
+  "status": "admitted",
+  "level": "L3",
+  "regeneration": "ok_exact",
+  "score": 0.6,
+  "product_id": "p1c_lucas_1.0.0",
+  "input_dir": "examples/00_paper/4_extension/data/served_products/runs/scope_lucas/work/input",
+  "code_python": "<conda_envs>/seismoagent/bin/python"
+ }
+}

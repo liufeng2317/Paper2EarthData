@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022wcnj|2022-11-11T10:48:48.57|-19.269|-172.385|44.5|||GFZ|gfz2022wcnj|Mw|7.28||Tonga Islands Region|

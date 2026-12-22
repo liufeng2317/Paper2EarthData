@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022shod|2022-09-18T06:44:16.55|23.201|121.349|10.0|||GFZ|gfz2022shod|Mw|6.92||Taiwan|

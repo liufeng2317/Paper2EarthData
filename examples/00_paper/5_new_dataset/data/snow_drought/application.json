@@ -1,0 +1,172 @@
+{
+ "run": "sd_nh_swe_1",
+ "min_stations": 50,
+ "threshold": -1.0,
+ "regional_threshold": 0.25,
+ "years_with_series": {
+  "apr1": [
+   1960,
+   2025,
+   66
+  ],
+  "feb1": [
+   1960,
+   2025,
+   66
+  ],
+  "mar1": [
+   1960,
+   2025,
+   66
+  ]
+ },
+ "regional_snow_drought_years_mar1": [
+  1967,
+  1980,
+  1983,
+  1985,
+  1987,
+  1991,
+  1992,
+  1999,
+  2001,
+  2016,
+  2023
+ ],
+ "top_years_mar1": [
+  [
+   1987,
+   0.496
+  ],
+  [
+   1980,
+   0.444
+  ],
+  [
+   1999,
+   0.43
+  ],
+  [
+   2023,
+   0.342
+  ],
+  [
+   2001,
+   0.336
+  ],
+  [
+   1983,
+   0.333
+  ],
+  [
+   1967,
+   0.333
+  ],
+  [
+   1992,
+   0.296
+  ]
+ ],
+ "documented_droughts": {
+  "1961": {
+   "snow_year": 1960,
+   "share": 0.017,
+   "percentile": 13.6
+  },
+  "1977": {
+   "snow_year": 1976,
+   "share": 0.229,
+   "percentile": 81.8
+  },
+  "1988": {
+   "snow_year": 1987,
+   "share": 0.496,
+   "percentile": 100.0
+  },
+  "2001": {
+   "snow_year": 2000,
+   "share": 0.161,
+   "percentile": 69.7
+  },
+  "2002": {
+   "snow_year": 2001,
+   "share": 0.336,
+   "percentile": 93.9
+  }
+ },
+ "merra2_regional_snow_drought_years_mar1": [
+  1987,
+  1997,
+  1999,
+  2000,
+  2001,
+  2002,
+  2005,
+  2011,
+  2015,
+  2016
+ ],
+ "merra2_vs_index_regional_share_mar1_corr": 0.711,
+ "periods": {
+  "1960-1989": {
+   "station_years": 2790,
+   "drought_share": 0.147,
+   "by_province": {
+    "AB": {
+     "station_years": 1095,
+     "drought_share": 0.111
+    },
+    "MB": {
+     "station_years": 626,
+     "drought_share": 0.157
+    },
+    "SK": {
+     "station_years": 1069,
+     "drought_share": 0.177
+    }
+   }
+  },
+  "1990-2019": {
+   "station_years": 3593,
+   "drought_share": 0.127,
+   "by_province": {
+    "AB": {
+     "station_years": 1233,
+     "drought_share": 0.118
+    },
+    "MB": {
+     "station_years": 951,
+     "drought_share": 0.135
+    },
+    "SK": {
+     "station_years": 1409,
+     "drought_share": 0.129
+    }
+   }
+  }
+ },
+ "per_station_change": {
+  "stations": 39,
+  "more": 15,
+  "fewer": 17,
+  "same": 7,
+  "median_difference": 0.0
+ },
+ "kendall_tau_mar1": {
+  "tau": 0.063,
+  "p": 0.455,
+  "years": 66
+ },
+ "spells_mar1": {
+  "1960-1989": {
+   "drought_years": 409,
+   "in_spells_of_2_or_more": 132,
+   "share_in_spells": 0.323
+  },
+  "1990-2019": {
+   "drought_years": 455,
+   "in_spells_of_2_or_more": 131,
+   "share_in_spells": 0.288
+  }
+ }
+}

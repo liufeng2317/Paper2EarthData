@@ -1,0 +1,32 @@
+{
+ "case": "visea",
+ "form": "points",
+ "unit": "site",
+ "time": "time (one day)",
+ "primary": {
+  "file": "visea_et.nc",
+  "variables": {
+   "et": "mm d-1"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units"
+ ],
+ "clip_min": 0.0,
+ "fixed": [
+  "site_id",
+  "igbp",
+  "latitude",
+  "longitude"
+ ],
+ "held_out_method": "each unit takes the value of its nearest other unit (by coordinates where given, else by order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

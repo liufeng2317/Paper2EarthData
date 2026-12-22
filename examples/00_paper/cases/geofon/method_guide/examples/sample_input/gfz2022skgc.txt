@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022skgc|2022-09-19T18:05:08.76|18.441|-103.012|20.0|||GFZ|gfz2022skgc|Mw|7.59||Near Coast of Michoacan, Mexico|

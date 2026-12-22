@@ -1,0 +1,67 @@
+{
+  "gfz2021ykge": {
+    "bb": 7.59,
+    "hf": 7.44,
+    "partition": "B08"
+  },
+  "gfz2022atdz": {
+    "bb": 6.73,
+    "hf": 6.85,
+    "partition": "B08"
+  },
+  "gfz2022jsxr": {
+    "bb": 6.8,
+    "hf": 6.78,
+    "partition": "B08"
+  },
+  "gfz2022oogo": {
+    "bb": 6.82,
+    "hf": 6.85,
+    "partition": "B08"
+  },
+  "gfz2022shod": {
+    "bb": 7.09,
+    "hf": 7.12,
+    "partition": "B08"
+  },
+  "gfz2022skgc": {
+    "bb": 7.39,
+    "hf": 7.1,
+    "partition": "B08"
+  },
+  "gfz2022sovf": {
+    "bb": 6.56,
+    "hf": 6.5,
+    "partition": "B10"
+  },
+  "gfz2022uoko": {
+    "bb": 6.48,
+    "hf": 6.38,
+    "partition": "B10"
+  },
+  "gfz2022wcnj": {
+    "bb": 7.63,
+    "hf": 7.47,
+    "partition": "B10"
+  },
+  "gfz2022wpnl": {
+    "bb": 6.55,
+    "hf": 6.44,
+    "partition": "B10"
+  },
+  "gfz2023antj": {
+    "bb": 6.77,
+    "hf": 7.05,
+    "partition": "B10"
+  },
+  "gfz2023bfnq": {
+    "bb": 7.64,
+    "hf": 7.73,
+    "partition": "B10"
+  },
+  "gfz2023cnwr": {
+    "bb": 7.85,
+    "hf": 7.79,
+    "partition": "B10"
+  }
+}

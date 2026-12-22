@@ -1,0 +1,45 @@
+dataset	study	version	controls	C1	C2	C3	C4	C5	lines_changed	corrected_from	outcome
+spei12	study	generated	calibration	False	True	True	True	True			corrected
+spei12	study	reviewed	calibration	False	True	True	True	True			corrected
+spei12	study	corrected	calibration	True	True	True	True	True	2	reviewed	corrected
+visea	study	generated	calibration	False	True	True	True	True			open
+visea	study	reviewed	calibration	True	True	False	True	True			open
+bec	study	generated	calibration	True	True	True	True	True			as delivered
+bec	study	reviewed	calibration	True	True	True	True	True			as delivered
+nh_swe	study	generated	calibration	True	True	True	True	True			as delivered
+nh_swe	study	reviewed	calibration	True	True	True	True	True			as delivered
+sea_ice	study	generated	calibration	True	True	False	True	True			as delivered
+sea_ice	study	reviewed	calibration	True	True	True	True	True			as delivered
+engps	study	generated	calibration	True	True	True	True	True			as delivered
+engps	study	reviewed	calibration	True	True	True	True	True			as delivered
+rea	study	generated	calibration	False	True	True	True	True			corrected
+rea	study	reviewed	calibration	False	True	True	True	True			corrected
+rea	study	corrected	calibration	True	True	True	True	True	2	reviewed	corrected
+oxygen_qc	study	generated	calibration	True	True	True	True	True			as delivered
+oxygen_qc	study	reviewed	calibration	True	True	True	True	True			as delivered
+gcnet	study	generated	calibration	True	True	True	True	True			corrected
+gcnet	study	reviewed	calibration	False	True	True	True	True			corrected
+gcnet	study	corrected	calibration	True	True	True	True	True	1	reviewed	corrected
+lakes	study	generated	calibration	True	True	True	True	True			as delivered
+lakes	study	reviewed	calibration	True	True	True	True	True			as delivered
+frednet	study	generated	calibration	True	True	True	True	True			as delivered
+frednet	study	reviewed	calibration	True	True	True	True	True			as delivered
+g3p	study	generated	calibration	True	True	True	True	True			as delivered
+g3p	study	reviewed	calibration	True	True	True	True	True			as delivered
+twstore	study	generated	calibration	True	True	True	False	True			corrected
+twstore	study	reviewed	calibration	True	True	False	True	True			corrected
+twstore	study	corrected	calibration	True	True	True	True	True	4	generated	corrected
+lucas	study	generated	calibration	False	True	True	True	True			corrected
+lucas	study	reviewed	calibration	False	True	True	True	True			corrected
+lucas	study	corrected	calibration	True	True	True	True	True	5	reviewed	corrected
+geofon	study	generated	calibration	True	True	True	True	True			as delivered
+geofon	study	reviewed	calibration	True	True	True	True	True			as delivered
+fluxnet_et	outside	generated	calibration	True	True	True	True	True			as delivered
+fluxnet_et	outside	reviewed	calibration	True	True	True	True	True			as delivered
+fluxnet_et	outside	reviewed	held_out	True	True	True	True	True			as delivered
+barium	outside	generated	calibration	True	True	True	True	True			as delivered
+barium	outside	reviewed	calibration	True	True	True	True	True			as delivered
+barium	outside	reviewed	held_out	True	True	True	True	True			as delivered
+beach_topo	outside	generated	calibration	True	True	True	True	True			as delivered
+beach_topo	outside	reviewed	calibration	True	True	True	True	True			as delivered
+beach_topo	outside	reviewed	held_out	True	True	True	True	True			as delivered

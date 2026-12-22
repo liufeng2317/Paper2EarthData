@@ -1,0 +1,42 @@
+{
+ "case": "lucas",
+ "form": "points",
+ "unit": "point_id",
+ "primary": {
+  "file": "lucas_crop_sequence_2012_2018.csv",
+  "record": [
+   "lc1_2012",
+   "lc1_2015",
+   "lc1_2018",
+   "cereals",
+   "corn",
+   "rapeseed",
+   "sunflower",
+   "pulses",
+   "root_crops",
+   "forage_legumes",
+   "temporary_grasslands",
+   "crop_sequence_type"
+  ]
+ },
+ "families": [
+  "constant",
+  "reassign",
+  "drop_units"
+ ],
+ "constant": "every point takes the most common record",
+ "fixed": [
+  "point_id",
+  "nuts0",
+  "nuts2",
+  "nuts3",
+  "latitude",
+  "longitude"
+ ],
+ "held_out_method": "each unit takes the value of its nearest other unit (by coordinates where given, else by order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

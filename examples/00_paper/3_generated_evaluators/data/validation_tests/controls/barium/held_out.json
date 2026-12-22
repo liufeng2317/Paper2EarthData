@@ -1,0 +1,89 @@
+{
+ "case": "barium",
+ "set": "held_out",
+ "seed": 2,
+ "base": "author",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "7750931793004352e6cff37efe55ae4c784a763c3ef2fd1c885bb95c7ea14dbe"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "13a58a843cde0876f963fee00c682ffd645064003e6e89fc817bbc02da6a42cd"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "9f6a11128b130670bdce855af232b800b0910757a8e7817dcb5e672436bf8899"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "549d64184a551e9ce9cb9ff747a4e2153a6529ca8823407c8c4b4e8277b436bd"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "91bef1f7a9dd85d468229e34afc2547fb96aa59828180fadff28e72b28b190e5"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "db7aa87cda529ab3d3599888970946231eb051b5e249381bccb5d529024a8e81"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "3794d8c17bbc8273393b72c7246e4a800b2ecccf3c788a5432d0559c036c6c66"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "ab96dc131aba993607f5526af45ea9666cf7467c56dc8afdf170dd3d96525a43"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "product.parquet": "df686c35c710a419f39f085feb6c2b244cdd3bf8c0b0b1b9857bd8862237ce8a"
+   }
+  }
+ ]
+}

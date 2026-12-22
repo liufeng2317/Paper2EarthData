@@ -1,0 +1,151 @@
+{
+ "case": "g3p",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_g3p_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "156ce6beb4a0e61d9ab5664bec0380cd328d37bb5b30a33698bf6488e29b99d8",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "4b436994d82626c1692fcbf383d8303439c44c8fba3ec6b88c3f98d4ccbebb5f",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "e43fe8dc3c2e9d57cdac4b02678fb75f980ad841df0adec59dfdd13c50bcd598",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "0baaf97e5c4d1c5824150a57607a51d094dd0239065c04983d3eff7b82a669e6",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "17028f092054f4cd742e002cf9e18479ff26d842ff9892c72f33b135cf6a0e33",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "f7eeec044e270a49ea9c8747aa2f2abf250ecf039730daa403ebbacfe9cd493f",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "1dadc6bcc800ee0c0d3120836e3539bd5c9f1abf3de410da2b7212c8892b8ea0",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "a76febddaa9d855227685ce28d772897d4bfa0cc027c265bf0b1a9b5f893e2ab",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "6f3721d29be1d6a91a20db095ddc950fc4565c522dc4114d3692c56b789719f0",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 5,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "fc8fc5c82277978ccad738dd6fe75237758d1390b8678dbb1cb8965bc296fdac",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "space_shift_weak_medium",
+   "family": "space_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "ab3a78c95578c01a62e5e62236f5eb63b245888970a79a224b43fa013d74ac3e",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "space_shift_medium_strong",
+   "family": "space_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "45b061ff310917b6cc076cab05639ef36faef0c4d9b1f2bfbabb7afa05e430b3",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "in_situ_validation_summary.csv": "b71be788f2ba93e2eaeb02863349fcadfe6dd3c5cee29f4e1004803f4daa84ff",
+    "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc": "fffed2ec3406f3bc0e674ae2402f61ea0eb2599d5afd4590c1126d788270e989",
+    "validation_against_official_g3p.csv": "f1c8f26a48e78bbfd07a41b451eeea96b377590cbd9729498bd13550d3fc9290"
+   }
+  }
+ ]
+}

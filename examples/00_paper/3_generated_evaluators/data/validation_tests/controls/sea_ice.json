@@ -1,0 +1,41 @@
+{
+ "case": "sea_ice",
+ "form": "grid",
+ "unit": "cell",
+ "space": [
+  "y",
+  "x"
+ ],
+ "primary": {
+  "file": "sea_ice_age_2020-10-01.nc",
+  "variables": {
+   "conc_2yi": "1"
+  }
+ },
+ "derived": "conc_1yi = (conc_1yi + conc_2yi of the base product) - conc_2yi, both clipped to [0, the total], so that the classes still sum to the observed concentration",
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "smooth",
+  "space_shift"
+ ],
+ "smooth": "5 x 5 cells",
+ "clip": [
+  0.0,
+  1.0
+ ],
+ "fixed": [
+  "sea_ice_age",
+  "status_flag",
+  "Lambert_Azimuthal_Equal_Area"
+ ],
+ "held_out_method": "inverse-distance interpolation from a regular 1-in-4 subsample of the cells",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

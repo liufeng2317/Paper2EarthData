@@ -1,0 +1,39 @@
+{
+ "case": "oxygen_qc",
+ "form": "profiles",
+ "unit": "profile_id and level_index",
+ "primary": {
+  "file": "qc_flags.csv",
+  "flags": [
+   "qc_1",
+   "qc_2",
+   "qc_3",
+   "qc_4",
+   "qc_5",
+   "qc_6",
+   "qc_7",
+   "qc_8",
+   "qc_9",
+   "qc_10",
+   "iap_bad"
+  ]
+ },
+ "families": [
+  "constant",
+  "flip",
+  "drop_units"
+ ],
+ "constant": "all levels good (0) and, as a second control, all bad (1)",
+ "derived": "iap_bad = qc_2 or qc_3 or qc_4 or qc_7 or qc_8 or qc_9 (the task's definition) after flipping",
+ "secondary": {
+  "qc_summary.csv": "recomputed from the perturbed flags"
+ },
+ "held_out_method": "flags of one profile copied to the other",
+ "exemptions": {
+  "families": [],
+  "controls": [
+   "constant"
+  ],
+  "reason": "the public set's bad levels fall under checks that need a local climatology the task does not supply: all-good flags reach the ceiling 0.6; detection is not assessable"
+ }
+}

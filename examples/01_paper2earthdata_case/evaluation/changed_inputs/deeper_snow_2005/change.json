@@ -1,0 +1,10 @@
+{
+ "kind": "modified",
+ "description": "snow depth x1.2 in the snow year 2005 (1 September 2005 to 31 August 2006)",
+ "between": {
+  "date": [
+   "2005-09-01",
+   "2006-08-31"
+  ]
+ }
+}

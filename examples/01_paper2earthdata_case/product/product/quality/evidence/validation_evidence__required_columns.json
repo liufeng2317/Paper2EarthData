@@ -1,0 +1,22 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "required_columns",
+ "anchor_type": "internal",
+ "metric": "column sequence",
+ "value": [
+  "date",
+  "swe_mm"
+ ],
+ "threshold": [
+  "date",
+  "swe_mm"
+ ],
+ "status": "passed",
+ "independent_of_construction": true,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": ""
+}

@@ -1,0 +1,169 @@
+{
+ "lc_gcnet_1": [
+  {
+   "id": "latest_egrip_snapshot",
+   "stage": "construct",
+   "choice": "Read only EGRIP/2019_TOA5_24.Table046.dat for measurements while inventorying all five snapshots.",
+   "alternatives": [
+    "Concatenate snapshots",
+    "Use an earlier snapshot"
+   ],
+   "justification": "The five files are cumulative versions and the operator identifies the 2019 member as latest.",
+   "sensitivity": "high",
+   "source": "human"
+  },
+  {
+   "id": "upper_level_mapping",
+   "stage": "construct",
+   "choice": "Map TA2, VW2 and DW2 to logger channels tc_air_Avg(2), U_Avg(2), Dir_Avg(2); use rh_Avg(1) for RH1 and pressure_Avg for P.",
+   "alternatives": [
+    "Use level-(1) channels",
+    "Use logger-truncated t_air_Avg channels"
+   ],
+   "justification": "Headers identify paired channels, requested variables specify upper level and primary humidity, and EGRIP metadata warns that t_air channels truncate cold values.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "timestamp_interpretation",
+   "stage": "construct",
+   "choice": "Preserve end-of-hour labels and interpret naive TOA5 logger timestamps as UTC without shifting.",
+   "alternatives": [
+    "Shift to interval start",
+    "Apply a local-time offset"
+   ],
+   "justification": "NEAD metadata explicitly says timezone=0 and timestamp_meaning=end; TOA5 Year/Day_of_Year/Hour agree with TIMESTAMP and the declared UTC endpoints exactly match source labels.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "physical_bounds",
+   "stage": "construct",
+   "choice": "Use broad inclusive bounds TA2 [-90,15], P [600,950], RH1 [0,105], VW2 [0,50], raw DW2 [0,360].",
+   "alternatives": [
+    "No plausibility masking",
+    "Station-specific percentile filters",
+    "Narrow climatological thresholds"
+   ],
+   "justification": "Bounds follow header units and physical plausibility and isolate structurally implausible modes (notably 500.9 hPa EGRIP and 978–984 hPa DYE2) without percentile-based removal of genuine extremes.",
+   "sensitivity": "medium",
+   "parameter": "physical_bounds",
+   "source": "agent"
+  },
+  {
+   "id": "low_wind_direction",
+   "stage": "construct",
+   "choice": "Mask DW2 when a valid VW2 is at or below 0 m/s.",
+   "alternatives": [
+    "Use the article-method threshold of 0.5 m/s",
+    "Retain direction at zero speed"
+   ],
+   "justification": "The call-1 evaluation showed that the expert product retains the 46 DYE2 2016 directions paired with positive VW2 below 0.5 m/s but omits the 526 paired with exactly zero. The threshold remains parameterized so 0.5 m/s restores the article's stated method.",
+   "sensitivity": "medium",
+   "parameter": "low_wind_direction_threshold_ms",
+   "source": "agent"
+  },
+  {
+   "id": "persistent_wind_filter",
+   "stage": "construct",
+   "choice": "Reject exact VW2 and DW2 runs lasting at least 12 consecutive source hours, and reject direction paired with a rejected persistent speed.",
+   "alternatives": [
+    "Do not filter persistent values",
+    "Use a 24-hour minimum run"
+   ],
+   "justification": "The article requires a persistent-value filter. Input profiling shows a clear gap between ordinary EGRIP VW2 repeats (at most 6 hours) and anomalous runs of 14, 17 and 60 hours; the 60-hour run failed call-1 minimum validity.",
+   "sensitivity": "medium",
+   "parameter": "persistent_wind_run_hours",
+   "source": "agent"
+  },
+  {
+   "id": "daily_direction_summary",
+   "stage": "figure",
+   "choice": "Use a circular mean for daily DW2 and an arithmetic mean for daily TA2.",
+   "alternatives": [
+    "Arithmetic direction mean",
+    "Plot all hourly points"
+   ],
+   "justification": "Circular averaging respects wraparound at north while retaining an uncluttered five-window diagnostic.",
+   "sensitivity": "low",
+   "source": "agent"
+  }
+ ],
+ "lc_visea_1": [
+  {
+   "id": "pre_target_state",
+   "stage": "construct",
+   "choice": "Last finite observation through 2014-09-14 independently for each site and pixel; then same-site spatial median; then a declared physical default.",
+   "alternatives": [
+    "Temporal interpolation using target-day MODIS",
+    "Cross-site borrowing"
+   ],
+   "justification": "Preserves near-real-time causality and site isolation while guaranteeing a finite carried state.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "temperature_edge",
+   "stage": "construct",
+   "choice": "For the 25 pixels nearest each tower, compare an endpoint-envelope triangle and an OLS warm edge using sign, fveg span and physical bounds; use within-neighborhood temperature quantiles if the triangle is weak.",
+   "alternatives": [
+    "Endpoint-envelope only",
+    "OLS edge only",
+    "Unconditional extrema"
+   ],
+   "justification": "The article specifies the 5x5 VI-temperature triangle but not a numerical edge extractor; the public-input diagnostics provide deterministic selection without ET-score tuning.",
+   "sensitivity": "high",
+   "source": "agent"
+  },
+  {
+   "id": "daily_temperature_curve",
+   "stage": "construct",
+   "choice": "One-harmonic diurnal curve peaking at the daytime view, constrained by the nighttime view; use its analytic daily mean.",
+   "alternatives": [
+    "Arithmetic midpoint",
+    "Piecewise sine and cosine curve"
+   ],
+   "justification": "Implements the article's sine-cosine extension with the supplied UTC observation times and avoids adding meteorological inputs.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "shortwave_aggregation",
+   "stage": "construct",
+   "choice": "Arithmetic mean of 24 hourly W m-2 values for daily mean radiation; nearest daytime-view hour for instantaneous radiation.",
+   "alternatives": [
+    "Treat hourly values as accumulated joules",
+    "Use daily maximum as instantaneous forcing"
+   ],
+   "justification": "The supplied variable explicitly has W m-2 units and 24 hourly values.",
+   "sensitivity": "low",
+   "source": "agent"
+  },
+  {
+   "id": "land_cover",
+   "stage": "construct",
+   "choice": "Use the nearest native MCD12C1 code for physics: class 0 Priestley-Taylor water, 1-5 forest resistances, 15 low-EF snow/ice, and other land two-source with herbaceous/crop resistance; retain public tower IGBP only as output metadata and grouping.",
+   "alternatives": [
+    "Use public tower label for pixel physics",
+    "Treat every code identically"
+   ],
+   "justification": "Follows the article's MCD12C1 routing while preserving the requested public label exactly.",
+   "sensitivity": "medium",
+   "source": "agent"
+  },
+  {
+   "id": "atmospheric_emissivity_units",
+   "stage": "construct",
+   "choice": "Apply article Eq. D1 with vapor pressure in kPa and temperature in K, conservatively guarded to 0.45-1.0.",
+   "alternatives": [
+    "No lower guard",
+    "Lower guards 0.55, 0.60, or 0.70",
+    "Interpret vapor pressure as hPa",
+    "Assume surface and atmospheric emissivity equal"
+   ],
+   "justification": "The initial outside evaluation exposed inflation from the prior hPa interpretation, so the literal kPa equation was restored. The second evaluation prompted a predefined 0.55/0.60/0.65/0.70 guard comparison. Although 0.65 removed zero-energy cases, the third evaluation showed that it worsened spatial MAE and RMSE despite near-zero aggregate bias; it was therefore rejected as a nonuniform distortion. The conservative 0.45 guard retains the literal article equation and the author-level result from call 2.",
+   "sensitivity": "high",
+   "source": "agent"
+  }
+ ]
+}

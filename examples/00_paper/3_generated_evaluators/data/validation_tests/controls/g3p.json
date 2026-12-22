@@ -1,0 +1,47 @@
+{
+ "case": "g3p",
+ "form": "grid",
+ "unit": "cell",
+ "time": "time",
+ "space": [
+  "lat",
+  "lon"
+ ],
+ "primary": {
+  "file": "reconstructed_gwsa_g3p_200204_202309_monthly_05_degree.nc",
+  "variables": {
+   "gwsa": "mm"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift",
+  "space_shift",
+  "input_copy"
+ ],
+ "smooth": "5 x 5 cells",
+ "input_copy": {
+  "source": "TWS component (task input)",
+  "variable": "tws",
+  "as": "gwsa",
+  "note": "total water storage taken as groundwater: no component removed"
+ },
+ "fixed": [
+  "land_fraction",
+  "uncertainty"
+ ],
+ "held_out_method": "inverse-distance interpolation from a regular 1-in-4 subsample of the cells",
+ "exemptions": {
+  "families": [
+   "bias"
+  ],
+  "controls": [],
+  "reason": "the product is an anomaly: each cell's time mean is a convention the article removes before comparison, so a constant bias is not observable"
+ }
+}

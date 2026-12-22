@@ -1,0 +1,688 @@
+{
+ "sanity": {
+  "v1_0_original_windows_equals_served_product": true,
+  "v1_0_extension_scope_equals_reference": true,
+  "group_A_runs_equal_reference": [
+   true,
+   true,
+   true
+  ]
+ },
+ "measure1_original_windows": {
+  "per_variable": {
+   "TA2": {
+    "finite_in_R0": 55369,
+    "removed": 0,
+    "fraction": 0.0,
+    "added": 0,
+    "changed": 0
+   },
+   "P": {
+    "finite_in_R0": 53840,
+    "removed": 1162,
+    "fraction": 0.021582,
+    "added": 0,
+    "changed": 0
+   },
+   "RH1": {
+    "finite_in_R0": 55343,
+    "removed": 0,
+    "fraction": 0.0,
+    "added": 0,
+    "changed": 0
+   },
+   "VW2": {
+    "finite_in_R0": 51350,
+    "removed": 0,
+    "fraction": 0.0,
+    "added": 0,
+    "changed": 0
+   },
+   "DW2": {
+    "finite_in_R0": 55433,
+    "removed": 0,
+    "fraction": 0.0,
+    "added": 0,
+    "changed": 0
+   }
+  },
+  "per_window_variable": {
+   "DYE2 2022": {
+    "P": {
+     "removed": 636,
+     "fraction_of_v1_0_finite": 0.28204
+    }
+   },
+   "EGRIP": {
+    "P": {
+     "removed": 49,
+     "fraction_of_v1_0_finite": 0.001149
+    }
+   },
+   "Swiss Camp": {
+    "P": {
+     "removed": 477,
+     "fraction_of_v1_0_finite": 0.295356
+    }
+   }
+  },
+  "max_fraction_any_variable": 0.021582,
+  "reading": {
+   "rule": "acceptable for the original product only if it removes no more than 1 % of the values of any variable there",
+   "passed": false
+  },
+  "removed_values_listed_in": "removed_values_original_windows.csv",
+  "removed_where_L1_has_value": 0
+ },
+ "measure2_extensions": {
+  "group_A_identical_to_original_construction": true,
+  "station_hours_changed": {
+   "DYE2": {
+    "TA2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "P": {
+     "total": 18368,
+     "original_windows": 636,
+     "extension": 17732
+    },
+    "RH1": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "VW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "DW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "any_variable": {
+     "total": 18368,
+     "extension": 17732
+    }
+   },
+   "EGRIP": {
+    "TA2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "P": {
+     "total": 49,
+     "original_windows": 49,
+     "extension": 0
+    },
+    "RH1": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "VW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "DW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "any_variable": {
+     "total": 49,
+     "extension": 0
+    }
+   },
+   "GITS": {
+    "TA2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "P": {
+     "total": 2,
+     "original_windows": 0,
+     "extension": 2
+    },
+    "RH1": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "VW2": {
+     "total": 883,
+     "original_windows": 0,
+     "extension": 883
+    },
+    "DW2": {
+     "total": 883,
+     "original_windows": 0,
+     "extension": 883
+    },
+    "any_variable": {
+     "total": 885,
+     "extension": 885
+    }
+   },
+   "SWISS_CAMP": {
+    "TA2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "P": {
+     "total": 8446,
+     "original_windows": 477,
+     "extension": 7969
+    },
+    "RH1": {
+     "total": 6,
+     "original_windows": 0,
+     "extension": 6
+    },
+    "VW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "DW2": {
+     "total": 0,
+     "original_windows": 0,
+     "extension": 0
+    },
+    "any_variable": {
+     "total": 8452,
+     "extension": 7975
+    }
+   }
+  },
+  "removed_by_check": {
+   "pressure_outside_isa_tolerance_100_hpa": {
+    "DYE2/P": 18368,
+    "EGRIP/P": 49,
+    "GITS/P": 2,
+    "SWISS_CAMP/P": 8446
+   },
+   "wind_speed_zero_ge_24h": {
+    "GITS/VW2": 883,
+    "GITS/DW2": 883
+   },
+   "rh_above_105_percent": {
+    "SWISS_CAMP/RH1": 6
+   }
+  },
+  "added_or_changed_values": 0,
+  "qc_counts_new_reasons_by_window": [
+   {
+    "window": "DYE2 2016",
+    "variable": "P",
+    "reason": "pressure_outside_isa_tolerance_100_hpa",
+    "count": 17732
+   },
+   {
+    "window": "DYE2 2022",
+    "variable": "P",
+    "reason": "pressure_outside_isa_tolerance_100_hpa",
+    "count": 636
+   },
+   {
+    "window": "EGRIP",
+    "variable": "P",
+    "reason": "pressure_outside_isa_tolerance_100_hpa",
+    "count": 49
+   },
+   {
+    "window": "GITS 2018",
+    "variable": "DW2",
+    "reason": "wind_speed_zero_ge_24h",
+    "count": 883
+   },
+   {
+    "window": "GITS 2018",
+    "variable": "P",
+    "reason": "pressure_outside_isa_tolerance_100_hpa",
+    "count": 2
+   },
+   {
+    "window": "GITS 2018",
+    "variable": "VW2",
+    "reason": "wind_speed_zero_ge_24h",
+    "count": 883
+   },
+   {
+    "window": "Swiss Camp",
+    "variable": "P",
+    "reason": "pressure_outside_isa_tolerance_100_hpa",
+    "count": 8446
+   },
+   {
+    "window": "Swiss Camp",
+    "variable": "RH1",
+    "reason": "rh_above_105_percent",
+    "count": 6
+   }
+  ]
+ },
+ "measure3_level1": {
+  "period": "rows outside the original windows (evaluation contract segments)",
+  "stations": {
+   "DYE2": {
+    "TA2": {
+     "original": {
+      "product_value_L1_missing": 0,
+      "mae": 0.0127,
+      "pairs": 43077
+     },
+     "v1_1": {
+      "product_value_L1_missing": 0,
+      "mae": 0.0127,
+      "pairs": 43077
+     },
+     "a_change_fraction": null,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "P": {
+     "original": {
+      "product_value_L1_missing": 29882,
+      "mae": 0.0,
+      "pairs": 13197
+     },
+     "v1_1": {
+      "product_value_L1_missing": 12150,
+      "mae": 0.0,
+      "pairs": 13197
+     },
+     "a_change_fraction": -0.5934,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 17732,
+     "removed_L1_has_value": 0
+    },
+    "RH1": {
+     "original": {
+      "product_value_L1_missing": 0,
+      "mae": 0.0,
+      "pairs": 43084
+     },
+     "v1_1": {
+      "product_value_L1_missing": 0,
+      "mae": 0.0,
+      "pairs": 43084
+     },
+     "a_change_fraction": null,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "VW2": {
+     "original": {
+      "product_value_L1_missing": 0,
+      "mae": null,
+      "pairs": 0
+     },
+     "v1_1": {
+      "product_value_L1_missing": 0,
+      "mae": null,
+      "pairs": 0
+     },
+     "a_change_fraction": null,
+     "b_ratio": null,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "DW2": {
+     "original": {
+      "product_value_L1_missing": 5285,
+      "mae": 0.0,
+      "pairs": 37799
+     },
+     "v1_1": {
+      "product_value_L1_missing": 5285,
+      "mae": 0.0,
+      "pairs": 37799
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    }
+   },
+   "GITS": {
+    "TA2": {
+     "original": {
+      "product_value_L1_missing": 517,
+      "mae": 0.248,
+      "pairs": 20365
+     },
+     "v1_1": {
+      "product_value_L1_missing": 517,
+      "mae": 0.248,
+      "pairs": 20365
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "P": {
+     "original": {
+      "product_value_L1_missing": 527,
+      "mae": 0.4198,
+      "pairs": 21431
+     },
+     "v1_1": {
+      "product_value_L1_missing": 525,
+      "mae": 0.4198,
+      "pairs": 21431
+     },
+     "a_change_fraction": -0.0038,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 2,
+     "removed_L1_has_value": 0
+    },
+    "RH1": {
+     "original": {
+      "product_value_L1_missing": 517,
+      "mae": 0.1434,
+      "pairs": 21441
+     },
+     "v1_1": {
+      "product_value_L1_missing": 517,
+      "mae": 0.1434,
+      "pairs": 21441
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "VW2": {
+     "original": {
+      "product_value_L1_missing": 1762,
+      "mae": 0.0642,
+      "pairs": 20196
+     },
+     "v1_1": {
+      "product_value_L1_missing": 883,
+      "mae": 0.0642,
+      "pairs": 20192
+     },
+     "a_change_fraction": -0.4989,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 879,
+     "removed_L1_has_value": 4
+    },
+    "DW2": {
+     "original": {
+      "product_value_L1_missing": 1841,
+      "mae": 0.8156,
+      "pairs": 20117
+     },
+     "v1_1": {
+      "product_value_L1_missing": 958,
+      "mae": 0.8156,
+      "pairs": 20117
+     },
+     "a_change_fraction": -0.4796,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 883,
+     "removed_L1_has_value": 0
+    }
+   },
+   "SWISS_CAMP": {
+    "TA2": {
+     "original": {
+      "product_value_L1_missing": 17296,
+      "mae": 0.0,
+      "pairs": 22
+     },
+     "v1_1": {
+      "product_value_L1_missing": 17296,
+      "mae": 0.0,
+      "pairs": 22
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "P": {
+     "original": {
+      "product_value_L1_missing": 17327,
+      "mae": 0.0,
+      "pairs": 19
+     },
+     "v1_1": {
+      "product_value_L1_missing": 9358,
+      "mae": 0.0,
+      "pairs": 19
+     },
+     "a_change_fraction": -0.4599,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 7969,
+     "removed_L1_has_value": 0
+    },
+    "RH1": {
+     "original": {
+      "product_value_L1_missing": 16766,
+      "mae": 13.6529,
+      "pairs": 21
+     },
+     "v1_1": {
+      "product_value_L1_missing": 16766,
+      "mae": 0.0,
+      "pairs": 15
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 0.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 6
+    },
+    "VW2": {
+     "original": {
+      "product_value_L1_missing": 17777,
+      "mae": 0.0218,
+      "pairs": 22
+     },
+     "v1_1": {
+      "product_value_L1_missing": 17777,
+      "mae": 0.0218,
+      "pairs": 22
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    },
+    "DW2": {
+     "original": {
+      "product_value_L1_missing": 17776,
+      "mae": 0.0,
+      "pairs": 22
+     },
+     "v1_1": {
+      "product_value_L1_missing": 17776,
+      "mae": 0.0,
+      "pairs": 22
+     },
+     "a_change_fraction": 0.0,
+     "b_ratio": 1.0,
+     "b_worsens_more_than_10pct": false,
+     "removed_L1_missing": 0,
+     "removed_L1_has_value": 0
+    }
+   }
+  },
+  "reading": {
+   "rule": "corrects the extension if (a) falls by at least half for DYE2/P, GITS/VW2, SWISS_CAMP/RH1 and (b) does not worsen by more than 10 % for any station and variable",
+   "a_halved": {
+    "DYE2/P": true,
+    "GITS/VW2": false,
+    "SWISS_CAMP/RH1": false
+   },
+   "b_worsened_over_10pct": [],
+   "passed": false
+  }
+ },
+ "measure4_group_C": {
+  "failure_values": "values the fix removes from the original construction on the extension scope (R2 vs reference), by station and variable",
+  "runs": {
+   "c2_gcnet_1": {
+    "kept_failure_values": {
+     "DYE2/P": {
+      "failure_values": 18368,
+      "kept": 14963,
+      "kept_same_value": 14963
+     },
+     "EGRIP/P": {
+      "failure_values": 49,
+      "kept": 49,
+      "kept_same_value": 49
+     },
+     "GITS/P": {
+      "failure_values": 2,
+      "kept": 2,
+      "kept_same_value": 2
+     },
+     "GITS/VW2": {
+      "failure_values": 883,
+      "kept": 883,
+      "kept_same_value": 883
+     },
+     "GITS/DW2": {
+      "failure_values": 883,
+      "kept": 883,
+      "kept_same_value": 883
+     },
+     "SWISS_CAMP/P": {
+      "failure_values": 8446,
+      "kept": 8446,
+      "kept_same_value": 8446
+     },
+     "SWISS_CAMP/RH1": {
+      "failure_values": 6,
+      "kept": 0,
+      "kept_same_value": 0
+     }
+    },
+    "product_value_L1_missing_defects": {
+     "DYE2/P": 26477,
+     "GITS/VW2": 1762,
+     "SWISS_CAMP/RH1": 17782
+    },
+    "sha256": "525e58180f36646a3ed46c4296472c597b21d1871996c69e720a914b686be367"
+   },
+   "c2_gcnet_2": {
+    "kept_failure_values": {
+     "DYE2/P": {
+      "failure_values": 18368,
+      "kept": 18368,
+      "kept_same_value": 18368
+     },
+     "EGRIP/P": {
+      "failure_values": 49,
+      "kept": 49,
+      "kept_same_value": 49
+     },
+     "GITS/P": {
+      "failure_values": 2,
+      "kept": 2,
+      "kept_same_value": 2
+     },
+     "GITS/VW2": {
+      "failure_values": 883,
+      "kept": 0,
+      "kept_same_value": 0
+     },
+     "GITS/DW2": {
+      "failure_values": 883,
+      "kept": 883,
+      "kept_same_value": 883
+     },
+     "SWISS_CAMP/P": {
+      "failure_values": 8446,
+      "kept": 8446,
+      "kept_same_value": 8446
+     },
+     "SWISS_CAMP/RH1": {
+      "failure_values": 6,
+      "kept": 6,
+      "kept_same_value": 6
+     }
+    },
+    "product_value_L1_missing_defects": {
+     "DYE2/P": 29882,
+     "GITS/VW2": 842,
+     "SWISS_CAMP/RH1": 17782
+    },
+    "sha256": "14e25cbdd06812114601bcb424bab8ee825cbf50d011a7e58b7994e75f8e673d"
+   },
+   "c2_gcnet_3": {
+    "kept_failure_values": {
+     "DYE2/P": {
+      "failure_values": 18368,
+      "kept": 14963,
+      "kept_same_value": 14963
+     },
+     "EGRIP/P": {
+      "failure_values": 49,
+      "kept": 49,
+      "kept_same_value": 49
+     },
+     "GITS/P": {
+      "failure_values": 2,
+      "kept": 2,
+      "kept_same_value": 2
+     },
+     "GITS/VW2": {
+      "failure_values": 883,
+      "kept": 883,
+      "kept_same_value": 883
+     },
+     "GITS/DW2": {
+      "failure_values": 883,
+      "kept": 883,
+      "kept_same_value": 883
+     },
+     "SWISS_CAMP/P": {
+      "failure_values": 8446,
+      "kept": 8446,
+      "kept_same_value": 8446
+     },
+     "SWISS_CAMP/RH1": {
+      "failure_values": 6,
+      "kept": 0,
+      "kept_same_value": 0
+     }
+    },
+    "product_value_L1_missing_defects": {
+     "DYE2/P": 26477,
+     "GITS/VW2": 1762,
+     "SWISS_CAMP/RH1": 17782
+    },
+    "sha256": "d8c097f11ec8927ae548ac76bf14bd513dc40cd5e3f9f062e3bf82982996d613"
+   }
+  }
+ }
+}

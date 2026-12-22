@@ -1,0 +1,107 @@
+{
+ "case": "nh_swe",
+ "set": "held_out",
+ "seed": 2,
+ "base": "rt2_nh_swe_1",
+ "controls": [
+  {
+   "id": "bias_weak_medium",
+   "family": "bias",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "df2ca3f875036a2284fcb963656b5c7d91f616ff8785f28f832170681f7243c9"
+   }
+  },
+  {
+   "id": "bias_medium_strong",
+   "family": "bias",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "5013b7808a78d669d626dadd838bcf301b8293326b47de4e2ac39d509c70982d"
+   }
+  },
+  {
+   "id": "noise_weak_medium",
+   "family": "noise",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "6fb01e3d5f282081c7f56c231aff96de98ed724b3a7f8c73b7de2cdd34eb3009"
+   }
+  },
+  {
+   "id": "noise_medium_strong",
+   "family": "noise",
+   "strength": 1.0,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "7a11acf9d2aaa921fdb8ddd919d9bfd539856f65715482af153c9c900ef07c93"
+   }
+  },
+  {
+   "id": "scale_weak_medium",
+   "family": "scale",
+   "strength": 1.05,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "4af3427e3245886cf57961f8fc1b0614509931618970f7398b53aa373d731f29"
+   }
+  },
+  {
+   "id": "scale_medium_strong",
+   "family": "scale",
+   "strength": 1.25,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "53d0f4d2d46196129dfff2b320ebe9638ecee1a712334b10074b1329ad0b2db2"
+   }
+  },
+  {
+   "id": "drop_units_weak_medium",
+   "family": "drop_units",
+   "strength": 0.2,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "9f1d4601612b01d506e540214527b488033a6a6ed54f52e94301785bdb467176"
+   }
+  },
+  {
+   "id": "drop_units_medium_strong",
+   "family": "drop_units",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "77f806de316c47948a061b954359859e15715cab8d277c2cdfb34afd67d64c37"
+   }
+  },
+  {
+   "id": "time_shift_weak_medium",
+   "family": "time_shift",
+   "strength": 2,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "2295842de944512d8b1e2c4c98a84713c40c4e05f7511372d9a8b5fd46a11861"
+   }
+  },
+  {
+   "id": "time_shift_medium_strong",
+   "family": "time_shift",
+   "strength": 6,
+   "expect": "ordered",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "80058891601e0b018cfd9ecf3950118cfbaec3d36f487c17c84a3db718dea237"
+   }
+  },
+  {
+   "id": "simple_method",
+   "family": "held_out_method",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "nh_swe_kuhtai.csv.gz": "1c9797df42753cb0c66651cfb6a00deca5033b6b427f1230a6d92b0b81e903a5"
+   }
+  }
+ ]
+}

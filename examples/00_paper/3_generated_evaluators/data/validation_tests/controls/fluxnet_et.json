@@ -1,0 +1,37 @@
+{
+ "case": "fluxnet_et",
+ "form": "station_series",
+ "unit": "site_id",
+ "time": "date",
+ "primary": {
+  "file": "daily_le_prolonged.csv.gz",
+  "variables": {
+   "le_w_m2": "W m-2"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units",
+  "climatology",
+  "smooth",
+  "time_shift",
+  "input_copy"
+ ],
+ "smooth": "31 days per site",
+ "climatology": "day-of-year mean per site",
+ "input_copy": {
+  "source": "the training labels of the task input (2000-2014)",
+  "variable": "le_training_w_m2",
+  "as": "le_w_m2",
+  "note": "each site's day-of-year mean of its training labels: no predictor used"
+ },
+ "held_out_method": "each station takes the series of another station (cyclic order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

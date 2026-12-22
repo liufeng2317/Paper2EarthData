@@ -1,0 +1,152 @@
+{
+ "case": "barium",
+ "set": "calibration",
+ "seed": 1,
+ "base": "author",
+ "controls": [
+  {
+   "id": "rewrite",
+   "family": "rewrite",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "product.parquet": "206d8147fc0ea22432fb1726d8cd5104f233f8673f10d7868e1483551989df08"
+   }
+  },
+  {
+   "id": "precision",
+   "family": "precision",
+   "strength": null,
+   "expect": "same",
+   "files": {
+    "product.parquet": "c297ab94e2965be073ef8d16cbe123c03c75806e8de38686c353e9621c4f3f06"
+   }
+  },
+  {
+   "id": "constant",
+   "family": "constant",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "product.parquet": "f04ce0cbcc6a78dda186751ea7329a339edd1cfd18fe2f5c263752729ccd85aa"
+   }
+  },
+  {
+   "id": "input_copy",
+   "family": "input_copy",
+   "strength": null,
+   "expect": "below",
+   "files": {
+    "product.parquet": "9d383ae346fc18e3d156a76cfb7b19bb54480ebd57d332fed77054fa587ab30c"
+   }
+  },
+  {
+   "id": "bias_weak",
+   "family": "bias",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "e3c07e9884200b8362333c0bea4028b4b242fe0dfb19e864c584619866de686c"
+   }
+  },
+  {
+   "id": "bias_medium",
+   "family": "bias",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "186b289d1d64b4c3299019afd6b25be788c42f8bc5b0619e7e340696ae571599"
+   }
+  },
+  {
+   "id": "bias_strong",
+   "family": "bias",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "product.parquet": "9f09bf57ab08dc504ca8117b0c5c188dc483a39e2432b1ae77d3b02bdf2fad83"
+   }
+  },
+  {
+   "id": "noise_weak",
+   "family": "noise",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "a5137e197fc716f2cf2c5de2e65f187a6f76a74de48422dc462b34022ba6957e"
+   }
+  },
+  {
+   "id": "noise_medium",
+   "family": "noise",
+   "strength": 0.5,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "4a58840ad571b1baf77b301a3d2e8323b0a634a825742c4bef2e33edd2e9fed3"
+   }
+  },
+  {
+   "id": "noise_strong",
+   "family": "noise",
+   "strength": 2.0,
+   "expect": "below",
+   "files": {
+    "product.parquet": "ac73adfac1b4c2bbb62102f407b4be55b16c855a61f13db19ca93ebac283e1bb"
+   }
+  },
+  {
+   "id": "scale_weak",
+   "family": "scale",
+   "strength": 1.02,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "3d276546fc0cac8d9a277aa5b1a9a46aadbb07a3e86b0f7d9833169176f36439"
+   }
+  },
+  {
+   "id": "scale_medium",
+   "family": "scale",
+   "strength": 1.1,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "750301304533d32d04af0c7697b457efcb627507bc4bb9410120491f7ea75586"
+   }
+  },
+  {
+   "id": "scale_strong",
+   "family": "scale",
+   "strength": 1.5,
+   "expect": "below",
+   "files": {
+    "product.parquet": "98c47d011913a41175dfb14982bc11a1fbc625e33daa3693c093984fab98654b"
+   }
+  },
+  {
+   "id": "drop_units_weak",
+   "family": "drop_units",
+   "strength": 0.1,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "dd4662c4085836d74e04c30e361abb84ce876e2af21a2d4e4a5552e48522ac4e"
+   }
+  },
+  {
+   "id": "drop_units_medium",
+   "family": "drop_units",
+   "strength": 0.3,
+   "expect": "ordered",
+   "files": {
+    "product.parquet": "4f6199c566f0ab1fe0e269265267101c7cdd07c191f3a705740d5acc96c5137e"
+   }
+  },
+  {
+   "id": "drop_units_strong",
+   "family": "drop_units",
+   "strength": 0.7,
+   "expect": "below",
+   "files": {
+    "product.parquet": "3457661eb5f9f86a2737ba4d2dc43606e2c95db941025bca4eab6320427598f2"
+   }
+  }
+ ]
+}

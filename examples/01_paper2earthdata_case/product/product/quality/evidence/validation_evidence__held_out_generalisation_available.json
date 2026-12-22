@@ -1,0 +1,16 @@
+{
+ "schema_version": "evidence/v1",
+ "stage": "validate",
+ "check": "held_out_generalisation_available",
+ "anchor_type": "observation",
+ "metric": "held-out folds with finite RMSE",
+ "value": 5,
+ "threshold": 5,
+ "status": "passed",
+ "independent_of_construction": false,
+ "inputs": [
+  "kuhtai_daily_input.csv.gz",
+  "nh_swe_kuhtai.csv.gz"
+ ],
+ "notes": "Uses public calibration observations, so this is held-out checking within calibration years, not independent site validation."
+}

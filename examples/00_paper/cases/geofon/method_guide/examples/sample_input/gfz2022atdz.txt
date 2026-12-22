@@ -1,0 +1,2 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+gfz2022atdz|2022-01-11T11:35:46.13|52.672|-167.956|14.0|||GFZ|gfz2022atdz|Mw|6.78||Fox Islands, Aleutian Islands|

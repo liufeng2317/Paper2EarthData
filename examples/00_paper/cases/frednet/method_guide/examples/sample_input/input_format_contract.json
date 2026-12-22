@@ -1,0 +1,90 @@
+{
+  "data_rows": {
+    "blank_lines_allowed": true,
+    "columns": [
+      "YYYYMMDD",
+      "HHMMSS",
+      "JJJJJ.JJJJ",
+      "X",
+      "Y",
+      "Z",
+      "Sx",
+      "Sy",
+      "Sz",
+      "Rxy",
+      "Rxz",
+      "Ryz",
+      "NLat",
+      "Elong",
+      "Height",
+      "dN",
+      "dE",
+      "dU",
+      "Sn",
+      "Se",
+      "Su",
+      "Rne",
+      "Rnu",
+      "Reu",
+      "Soln"
+    ],
+    "comment_prefix": "#",
+    "delimiter": "ASCII whitespace",
+    "exact_field_count": 25,
+    "field_indices_zero_based": {
+      "date_yyyymmdd": 0,
+      "east_m": 16,
+      "east_sigma_m": 19,
+      "modified_julian_date": 2,
+      "north_m": 15,
+      "north_sigma_m": 18,
+      "solution": 24,
+      "time_hhmmss": 1,
+      "up_m": 17,
+      "up_sigma_m": 20
+    },
+    "minimal_complete_example": "20180101 000000 58119.00000 0 0 0 0 0 0 0 0 0 0 0 0 0.000000000000 0.000000000000 0.000000000000 0.001000000000 0.001000000000 0.001000000000 0 0 0 orbit",
+    "validation": {
+      "date_regex": "^[0-9]{8}$",
+      "modified_julian_date_tolerance_days": 0.001,
+      "numeric_field_indices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "observed_public_solution_tokens": [
+        "orbit"
+      ],
+      "solution_regex": "^[A-Za-z][A-Za-z0-9_-]*$",
+      "time_regex": "^[0-9]{6}$"
+    }
+  },
+  "encoding": "UTF-8 ASCII subset",
+  "glob": "positions/*.pos",
+  "header": {
+    "data_begin_rule": "The first non-empty line after exact_line is the first data row.",
+    "exact_line": "*YYYYMMDD HHMMSS JJJJJ.JJJJ         X             Y             Z            Sx        Sy       Sz     Rxy   Rxz    Ryz            NLat         Elong         Height         dN        dE        dU         Sn       Se       Su      Rne    Rnu    Reu  Soln",
+    "required_marker": "*YYYYMMDD"
+  },
+  "schema_version": "frednet_gnss.public_pos_format.v1",
+  "symmetry_guarantee": "Every public production .pos and every hidden synthetic .pos uses this same header/data-row grammar. Hidden values and row counts may differ."
+}

@@ -1,0 +1,29 @@
+{
+ "case": "frednet",
+ "form": "points",
+ "unit": "station_id",
+ "primary": {
+  "file": "velocity_estimates.csv",
+  "variables": {
+   "north_mm_per_year": "mm/yr",
+   "east_mm_per_year": "mm/yr",
+   "up_mm_per_year": "mm/yr"
+  }
+ },
+ "families": [
+  "constant",
+  "bias",
+  "noise",
+  "scale",
+  "drop_units"
+ ],
+ "secondary": {
+  "method.json": "copied unchanged"
+ },
+ "held_out_method": "each unit takes the value of its nearest other unit (by coordinates where given, else by order)",
+ "exemptions": {
+  "families": [],
+  "controls": [],
+  "reason": ""
+ }
+}

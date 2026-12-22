@@ -1,0 +1,48 @@
+{
+  "schema_version": "params/v1",
+  "parameters": {
+    "scope_archive_members": {
+      "value": [
+        "EGRIP/2015_TOA5_24.Table046.dat",
+        "EGRIP/2016_TOA5_24.Table046.dat",
+        "EGRIP/2017_TOA5_24.Table046.dat",
+        "EGRIP/2018_TOA5_24.Table046.dat",
+        "EGRIP/2019_TOA5_24.Table046.dat",
+        "SWISS_CAMP/transmission_v1.0.csv",
+        "DYE2/transmission_v1.2.csv",
+        "DYE2_2016/2017_TOA5_8.Table046.dat",
+        "GITS/2019_TOA5_4.Table046.dat",
+        "GITS/2019_TOA5_4.Table048.dat"
+      ],
+      "type": "array",
+      "description": "Exact ordered ZIP member inventory expected for the selected input archive; change with the input files.",
+      "stage": "construct",
+      "source": "human"
+    },
+    "scope_windows": {
+      "value": [
+        {"station_id":"EGRIP","label":"EGRIP","profile":"egrip_toa5","start":"2014-05-17T20:00:00Z","end":"2019-05-21T18:00:00Z","sources":{"primary":"EGRIP/2019_TOA5_24.Table046.dat"}},
+        {"station_id":"SWISS_CAMP","label":"Swiss Camp","profile":"swiss_nead","start":"2021-05-27T00:00:00Z","end":"2021-08-05T14:00:00Z","sources":{"primary":"SWISS_CAMP/transmission_v1.0.csv"}},
+        {"station_id":"DYE2","label":"DYE2 2016","profile":"dye2_2016_toa5","start":"2016-04-28T03:00:00Z","end":"2016-10-15T13:00:00Z","sources":{"primary":"DYE2_2016/2017_TOA5_8.Table046.dat"}},
+        {"station_id":"DYE2","label":"DYE2 2022","profile":"dye2_2022_nead","start":"2022-06-16T00:00:00Z","end":"2022-10-07T05:00:00Z","sources":{"primary":"DYE2/transmission_v1.2.csv"}},
+        {"station_id":"GITS","label":"GITS 2018","profile":"gits_toa5","start":"2018-05-25T18:00:00Z","end":"2018-10-07T11:00:00Z","sources":{"table046":"GITS/2019_TOA5_4.Table046.dat","table048":"GITS/2019_TOA5_4.Table048.dat"}}
+      ],
+      "type": "array",
+      "description": "Ordered output scope. Each item declares station ID, unique display label, supported parsing/QC profile, inclusive UTC bounds, and archive member bindings.",
+      "stage": "construct",
+      "source": "human"
+    },
+    "marker_low": {"value":23.15,"type":"number","description":"Lower closed corrupted-packet marker bound.","stage":"construct","source":"human"},
+    "marker_high": {"value":23.65,"type":"number","description":"Upper closed corrupted-packet marker bound.","stage":"construct","source":"human"},
+    "packet_temperature_low": {"value":-50.0,"type":"number","description":"Packet-associated TA2 lower bound in degrees C.","stage":"construct","source":"human"},
+    "packet_temperature_high": {"value":10.0,"type":"number","description":"Packet-associated TA2 upper bound in degrees C.","stage":"construct","source":"human"},
+    "sustained_hours": {"value":24,"type":"integer","minimum":1,"description":"Minimum consecutive hourly run for sustained-state QC.","stage":"construct","source":"human"},
+    "pressure_min_hpa": {"value":600.0,"type":"number","description":"Minimum accepted corrected EGRIP pressure.","stage":"construct","source":"human"},
+    "daily_support_fraction": {"value":0.75,"type":"number","minimum":0,"maximum":1,"description":"Required finite fraction for daily figure statistics.","stage":"construct","source":"human"},
+    "gits_temperature_factor": {"value":1.00018,"type":"number","description":"GITS TA2 multiplicative calibration.","stage":"construct","source":"human"},
+    "gits_wind_factor": {"value":1.0302,"type":"number","description":"GITS VW2 multiplicative calibration.","stage":"construct","source":"human"},
+    "pressure_tolerance_hpa": {"value":100.0,"type":"number","minimum":0,"description":"v1.1, every station: P is set missing when it differs by more than this from the International Standard Atmosphere pressure at the station elevation, 1013.25*(1-2.25577e-5*z)^5.25588 hPa.","stage":"construct","source":"human"},
+    "rh_max_percent": {"value":105.0,"type":"number","description":"v1.1, every station: RH1 above this value is set missing.","stage":"construct","source":"human"},
+    "station_elevation_m": {"value":{"EGRIP":2653.0,"SWISS_CAMP":1138.0,"DYE2":2165.0,"GITS":1887.0},"type":"object","description":"v1.1: station elevation (m a.s.l.) per station_id, for the ISA pressure of the pressure plausibility check; every station in scope_windows must be listed.","sources":{"EGRIP":"Table 1 of the case article (EastGRIP, 2653 m); the TOA5 input carries no location","SWISS_CAMP":"NEAD header of SWISS_CAMP/transmission_v1.0.csv: # geometry = POINTZ (-49.36472 69.55556 1138)","DYE2":"NEAD header of DYE2/transmission_v1.2.csv: # geometry = POINTZ (-46.29078 66.48197 2165)","GITS":"Table 1 of the case article (GITS, 1887 m); the TOA5 input carries no location"},"stage":"construct","source":"human"}
+  }
+}
